@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="480" viewBox="0 0 1200 480" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', Inter, 'Segoe UI', Helvetica, Arial, sans-serif">
+  <rect width="1200" height="480" rx="24" fill="#0E0E11"/>
+  <rect x="0.5" y="0.5" width="1199" height="479" rx="23.5" fill="none" stroke="#FFFFFF" stroke-opacity="0.09"/>
+  <text x="48" y="64" font-size="28" font-weight="700" fill="#F5F5F7" letter-spacing="-0.7">Everything you use. Built together.</text>
+  <text x="48" y="92" font-size="16" fill="#98989F">One cohesive native app replacing dozens of disconnected Windows utilities.</text>
+  <rect x="48" y="112" width="354" height="152" rx="18" fill="#17171B" stroke="#FFFFFF" stroke-opacity="0.09"/>
+  <circle cx="76" cy="146" r="6" fill="#0A84FF"/>
+  <text x="92" y="151" font-size="16" font-weight="600" fill="#F5F5F7">Menu Bar &amp; Control Center</text>
+  <text x="72" y="190" font-size="13.5" fill="#98989F">Frosted top bar, Dynamic Island, live mic &amp; camera</text>
+  <text x="72" y="212" font-size="13.5" fill="#98989F">privacy counts, and quick controls for Wi-Fi, sound, and display.</text>
+  <rect x="423" y="112" width="354" height="152" rx="18" fill="#17171B" stroke="#FFFFFF" stroke-opacity="0.09"/>
+  <circle cx="451" cy="146" r="6" fill="#FF9F0A"/>
+  <text x="467" y="151" font-size="16" font-weight="600" fill="#F5F5F7">Spotlight &amp; Voice Commands</text>
+  <text x="447" y="190" font-size="13.5" fill="#98989F">Type events, reminders, timers, math, or 1,400+ actions</text>
+  <text x="447" y="212" font-size="13.5" fill="#98989F">in natural English — or speak one-breath commands.</text>
+  <rect x="798" y="112" width="354" height="152" rx="18" fill="#17171B" stroke="#FFFFFF" stroke-opacity="0.09"/>
+  <circle cx="826" cy="146" r="6" fill="#30D158"/>
+  <text x="842" y="151" font-size="16" font-weight="600" fill="#F5F5F7">31 Desktop Widgets</text>
+  <text x="822" y="190" font-size="13.5" fill="#98989F">Apple-style Notes with file embeds &amp; Windows Hello locks,</text>
+  <text x="822" y="212" font-size="13.5" fill="#98989F">Calendar, Up Next, Weather, Clocks, Media, and App Launcher.</text>
+  <rect x="48" y="284" width="354" height="152" rx="18" fill="#17171B" stroke="#FFFFFF" stroke-opacity="0.09"/>
+  <circle cx="76" cy="318" r="6" fill="#FF453A"/>
+  <text x="92" y="323" font-size="16" font-weight="600" fill="#F5F5F7">OBS-Grade Screen Recorder</text>
+  <text x="72" y="362" font-size="13.5" fill="#98989F">Zero-copy GPU capture, H.264 / HEVC / AV1, 3 separate</text>
+  <text x="72" y="384" font-size="13.5" fill="#98989F">audio tracks, zoom-on-click, and capture-excluded control pill.</text>
+  <rect x="423" y="284" width="354" height="152" rx="18" fill="#17171B" stroke="#FFFFFF" stroke-opacity="0.09"/>
+  <circle cx="451" cy="318" r="6" fill="#AF52DE"/>
+  <text x="467" y="323" font-size="16" font-weight="600" fill="#F5F5F7">Live Mic Cleanup &amp; Soundboard</text>
+  <text x="447" y="362" font-size="13.5" fill="#98989F">Adaptive noise removal with Hold-for-Raw A/B, custom</text>
+  <text x="447" y="384" font-size="13.5" fill="#98989F">delay slider, system-wide mute, and synced virtual mic.</text>
+  <rect x="798" y="284" width="354" height="152" rx="18" fill="#17171B" stroke="#FFFFFF" stroke-opacity="0.09"/>
+  <circle cx="826" cy="318" r="6" fill="#64D2FF"/>
+  <text x="842" y="323" font-size="16" font-weight="600" fill="#F5F5F7">Wallpapers &amp; Shortcuts</text>
+  <text x="822" y="362" font-size="13.5" fill="#98989F">Steam Wallpaper Engine Workshop sync, live shaders,</text>
+  <text x="822" y="384" font-size="13.5" fill="#98989F">playlists, and 600+ visual no-code desktop automations.</text>
+</svg>

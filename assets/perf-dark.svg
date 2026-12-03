@@ -1,0 +1,79 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="620" viewBox="0 0 1200 620" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', Inter, 'Segoe UI', Helvetica, Arial, sans-serif">
+  <rect width="1200" height="620" rx="24" fill="#0E0E11"/>
+  <rect x="0.5" y="0.5" width="1199" height="619" rx="23.5" fill="none" stroke="#FFFFFF" stroke-opacity="0.09"/>
+
+  <text x="48" y="64" font-size="28" font-weight="700" fill="#F5F5F7" letter-spacing="-0.7">Engineered to stay invisible.</text>
+  <text x="48" y="94" font-size="16" font-weight="400" fill="#98989F">Native Win32 C++ footprint compared against running separate desktop tools side by side.</text>
+
+  <!-- 4 Apple-style KPI cards -->
+  <g>
+    <rect x="48" y="122" width="260" height="122" rx="18" fill="#17171B" stroke="#FFFFFF" stroke-opacity="0.09"/>
+    <text x="72" y="172" font-size="36" font-weight="700" fill="#F5F5F7" letter-spacing="-1.1">~25 MB</text>
+    <text x="72" y="200" font-size="14" font-weight="600" fill="#F5F5F7">Idle memory</text>
+    <text x="72" y="222" font-size="12.5" fill="#98989F">Smaller than one browser tab</text>
+
+    <rect x="329" y="122" width="260" height="122" rx="18" fill="#17171B" stroke="#FFFFFF" stroke-opacity="0.09"/>
+    <text x="353" y="172" font-size="36" font-weight="700" fill="#F5F5F7" letter-spacing="-1.1">11 MB</text>
+    <text x="353" y="200" font-size="14" font-weight="600" fill="#F5F5F7">Single portable .exe</text>
+    <text x="353" y="222" font-size="12.5" fill="#98989F">No installer or background services</text>
+
+    <rect x="610" y="122" width="260" height="122" rx="18" fill="#17171B" stroke="#FFFFFF" stroke-opacity="0.09"/>
+    <text x="634" y="172" font-size="36" font-weight="700" fill="#F5F5F7" letter-spacing="-1.1">0.0%</text>
+    <text x="634" y="200" font-size="14" font-weight="600" fill="#F5F5F7">Idle CPU usage</text>
+    <text x="634" y="222" font-size="12.5" fill="#98989F">Sleeps completely when paused</text>
+
+    <rect x="891" y="122" width="261" height="122" rx="18" fill="#17171B" stroke="#FFFFFF" stroke-opacity="0.09"/>
+    <text x="915" y="172" font-size="36" font-weight="700" fill="#F5F5F7" letter-spacing="-1.1">&lt; 3%</text>
+    <text x="915" y="200" font-size="14" font-weight="600" fill="#F5F5F7">1080p60 recording CPU</text>
+    <text x="915" y="222" font-size="12.5" fill="#98989F">Zero-copy GPU capture &amp; encode</text>
+  </g>
+
+  <!-- Apple Keynote-style Benchmark Graph Card -->
+  <rect x="48" y="266" width="1104" height="306" rx="18" fill="#17171B" stroke="#FFFFFF" stroke-opacity="0.09"/>
+
+  <!-- Subtle vertical gridlines -->
+  <line x1="250" y1="292" x2="250" y2="548" stroke="#FFFFFF" stroke-opacity="0.06"/>
+  <line x1="462" y1="292" x2="462" y2="548" stroke="#FFFFFF" stroke-opacity="0.06"/>
+  <line x1="674" y1="292" x2="674" y2="548" stroke="#FFFFFF" stroke-opacity="0.06"/>
+  <line x1="886" y1="292" x2="886" y2="548" stroke="#FFFFFF" stroke-opacity="0.06"/>
+
+  <!-- Row 1: RAM -->
+  <text x="76" y="324" font-size="15" font-weight="600" fill="#F5F5F7">Memory in use</text>
+  <text x="76" y="346" font-size="12.5" fill="#98989F">Lower is better</text>
+
+  <rect x="250" y="308" width="24" height="14" rx="7" fill="#0A84FF"/>
+  <text x="284" y="320" font-size="13" font-weight="600" fill="#0A84FF">TopBar  25 MB</text>
+
+  <rect x="250" y="330" width="636" height="14" rx="7" fill="#3A3A42"/>
+  <text x="896" y="342" font-size="12.5" fill="#98989F">Separate apps  ~900 MB</text>
+
+  <text x="1124" y="332" font-size="22" font-weight="700" fill="#F5F5F7" text-anchor="end" letter-spacing="-0.5">36&#215; less</text>
+
+  <line x1="76" y1="368" x2="1124" y2="368" stroke="#FFFFFF" stroke-opacity="0.06"/>
+
+  <!-- Row 2: Disk Size -->
+  <text x="76" y="410" font-size="15" font-weight="600" fill="#F5F5F7">Disk footprint</text>
+  <text x="76" y="432" font-size="12.5" fill="#98989F">All 24 apps included</text>
+
+  <rect x="250" y="394" width="14" height="14" rx="7" fill="#30D158"/>
+  <text x="274" y="406" font-size="13" font-weight="600" fill="#30D158">TopBar  11 MB</text>
+
+  <rect x="250" y="416" width="636" height="14" rx="7" fill="#3A3A42"/>
+  <text x="896" y="428" font-size="12.5" fill="#98989F">Separate apps  ~1.5 GB</text>
+
+  <text x="1124" y="418" font-size="22" font-weight="700" fill="#F5F5F7" text-anchor="end" letter-spacing="-0.5">130&#215; smaller</text>
+
+  <line x1="76" y1="454" x2="1124" y2="454" stroke="#FFFFFF" stroke-opacity="0.06"/>
+
+  <!-- Row 3: Screen Recording CPU -->
+  <text x="76" y="496" font-size="15" font-weight="600" fill="#F5F5F7">1080p60 capture</text>
+  <text x="76" y="518" font-size="12.5" fill="#98989F">CPU load while gaming</text>
+
+  <rect x="250" y="480" width="54" height="14" rx="7" fill="#64D2FF"/>
+  <text x="314" y="492" font-size="13" font-weight="600" fill="#64D2FF">TopBar GPU Zero-Copy  ~2.5%</text>
+
+  <rect x="250" y="502" width="510" height="14" rx="7" fill="#3A3A42"/>
+  <text x="770" y="514" font-size="12.5" fill="#98989F">CPU copy &amp; encode  ~25&#8211;35%</text>
+
+  <text x="1124" y="504" font-size="22" font-weight="700" fill="#F5F5F7" text-anchor="end" letter-spacing="-0.5">10&#215; lighter</text>
+</svg>

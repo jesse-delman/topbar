@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="248" viewBox="0 0 1200 248" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', Inter, 'Segoe UI', Helvetica, Arial, sans-serif">
+  <rect width="1200" height="248" rx="24" fill="#0E0E11"/>
+  <rect x="0.5" y="0.5" width="1199" height="247" rx="23.5" fill="none" stroke="#FFFFFF" stroke-opacity="0.09"/>
+  <text x="48" y="56" font-size="22" font-weight="700" fill="#F5F5F7" letter-spacing="-0.5">Private by design. Verified end to end.</text>
+  <rect x="48" y="82" width="354" height="126" rx="16" fill="#17171B" stroke="#FFFFFF" stroke-opacity="0.09"/>
+  <rect x="70" y="106" width="10" height="10" rx="5" fill="#30D158"/>
+  <text x="90" y="116" font-size="15.5" font-weight="600" fill="#F5F5F7">100% Local Data</text>
+  <text x="70" y="148" font-size="13.5" fill="#98989F">All settings, notes, calendars, and media stay</text>
+  <text x="70" y="170" font-size="13.5" fill="#98989F">on your PC in %APPDATA%\TopBar. Zero accounts.</text>
+  <rect x="423" y="82" width="354" height="126" rx="16" fill="#17171B" stroke="#FFFFFF" stroke-opacity="0.09"/>
+  <rect x="445" y="106" width="10" height="10" rx="5" fill="#0A84FF"/>
+  <text x="465" y="116" font-size="15.5" font-weight="600" fill="#F5F5F7">ECDSA P-256 Signed Updates</text>
+  <text x="445" y="148" font-size="13.5" fill="#98989F">Every release and announcement is verified with</text>
+  <text x="445" y="170" font-size="13.5" fill="#98989F">an embedded public key before TopBar trusts it.</text>
+  <rect x="798" y="82" width="354" height="126" rx="16" fill="#17171B" stroke="#FFFFFF" stroke-opacity="0.09"/>
+  <rect x="820" y="106" width="10" height="10" rx="5" fill="#64D2FF"/>
+  <text x="840" y="116" font-size="15.5" font-weight="600" fill="#F5F5F7">Encrypted Feedback Replies</text>
+  <text x="820" y="148" font-size="13.5" fill="#98989F">Developer replies are end-to-end encrypted per</text>
+  <text x="820" y="170" font-size="13.5" fill="#98989F">device with AES-256-GCM and blinded IDs.</text>
+</svg>

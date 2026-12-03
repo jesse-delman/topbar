@@ -1,0 +1,41 @@
+name: Publish Release Asset
+
+on:
+  push:
+    branches: [ main ]
+    paths:
+      - 'TopBar.exe'
+      - 'update.txt'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  release:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Read version from update.txt
+        id: meta
+        run: |
+          VER=$(grep -m1 '^version=' update.txt | cut -d'=' -f2 | tr -d '\r\n ')
+          NOTES=$(grep -m1 '^notes=' update.txt | cut -d'=' -f2- | tr -d '\r\n')
+          echo "tag=v${VER}" >> "$GITHUB_OUTPUT"
+          echo "ver=${VER}" >> "$GITHUB_OUTPUT"
+          echo "notes=${NOTES}" >> "$GITHUB_OUTPUT"
+
+      - name: Create or update GitHub Release with TopBar.exe
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          TAG="${{ steps.meta.outputs.tag }}"
+          TITLE="TopBar ${{ steps.meta.outputs.ver }}"
+          NOTES="${{ steps.meta.outputs.notes }}"
+          if gh release view "$TAG" >/dev/null 2>&1; then
+            gh release upload "$TAG" TopBar.exe --clobber
+          else
+            gh release create "$TAG" TopBar.exe --title "$TITLE" --notes "$NOTES" --latest
+          fi
