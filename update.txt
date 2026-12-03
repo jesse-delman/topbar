@@ -1,7 +1,7 @@
 version=11.0.91
 mandatory=1
 reason=Security hardening (rotated live announcement channel and server-side feedback relay support), notification click fix, low-latency microphone routing fix, and the redesigned Apple-clean Screen Recorder.
-exe=https://raw.githubusercontent.com/jesse-delman/topbar/f998e25bd13081da21f391a135c4c1944a49faeb/TopBar.exe
+exe=https://raw.githubusercontent.com/jesse-delman/topbar/661e8d987134eeaf8fa88e9cc6c2d97bef9d7921/TopBar.exe
 sha256=67526be1198a7fd0ad062249212b5d5d9f7208aef4490b142f30996c367239d6
 sig=a3696c0a05344318ad6f5592c4c0c5aad598764d7e20e164587c89f5fabdb2f02577884ea95b80039475d5d531621ff0289012d98d8b387019f00ecf77096f0d
 notes=Apple-clean Screen Recorder (Simple + Advanced), fixed notification clicks, fixed Discord mic processing & low latency, forced-update notes, and rotated security channels
