@@ -1,9 +1,11 @@
-version=12.1.6
+version=12.1.7
 mandatory=0
-exe=https://raw.githubusercontent.com/jesse-delman/topbar/8e3a1616e18f2ce46eed46eb7579dddc10a054f2/TopBar.exe
-sha256=988a1fc01ab46dec324d9673659b59fc0b8ff623a765d82c8bac518ea5c80aa1
-sig=32e64ec364172ff37dd0d599421e51d0de037f002abe8661f5604856fbb00c38083a3d087ab73bd0eb85c215615f7e597dfeba59eeef0390a3d0b81f1927b0cc
-notes=Updated Xbox & Store in Game Library to display the real Windows Microsoft Store app icon directly from your PC.
+exe=https://raw.githubusercontent.com/jesse-delman/topbar/d2bdc6918a362eb53c8fb575b4994b3ca01eb5ad/TopBar.exe
+sha256=01c78a5fe36df27622a6e4171c273655b1d41226e132017d3a2b200d2698baff
+sig=b5295867ec081ee4f7bd2b3588a755feba71fa2a3454e80bee50a11b3a8c20a868806f6c13c978b444bf7c03a9a03f213050795727d81a6dbee82e57b1b365cf
+notes=Added 85+ individual game launchers, stores, Minecraft clients, and emulators — each with its own real launcher icon from Start Menu, Registry, or official domain (never borrowing a game logo).
+new=85+ Individual Game Launchers with Authentic Launcher Icons
+n2=12.1.7|85+ Individual Game Launchers with Authentic Launcher Icons
 new=Windows Microsoft Store App Icon for Xbox & Store
 n2=12.1.6|Windows Microsoft Store App Icon for Xbox & Store
 new=Real Microsoft Store Icon for Xbox & Store
