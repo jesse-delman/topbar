@@ -1,9 +1,11 @@
-version=12.1.3
+version=12.1.4
 mandatory=0
-exe=https://raw.githubusercontent.com/jesse-delman/topbar/6c93d3ff55ce6f8149eeaed245c17bfd5e4f03e1/TopBar.exe
-sha256=caf58d3d361f4dea8d75d36755666a2dd35dd2b2628017b4339d82b93e68067e
-sig=cd010c790dad089c8d49913cd051e4540734e74e1ee9c7b4b96b37dd1d679dcefa87cc56866d5b9fd5ac8626769babd09f577807c4b575359cd74645af057ca9
-notes=Rebuilt Game Library visuals in pure TopBar Liquid Glass (frosted monochrome glass cards, real GlassButton controls, zero neon gradients) and fixed Steam hash-subfolder cover loading, Steam Fastly CDN fallback, and trademark-stripped title lookups.
+exe=https://raw.githubusercontent.com/jesse-delman/topbar/724f4928df1ce0981e1ba453a9d97fbfa5a4c5dd/TopBar.exe
+sha256=dc8fd9ca626e3024e77ab05410f13cfc11705a169823cc848f850e5a49b0795e
+sig=a5e3c396c5dd3e4fde60aa153b7fad61ffe02c8a396ba956276442839005eb086458575f169e553fcf7d47a22d7ba6c332578fe343bd0c0f12766fd5973e0f9f
+notes=Full Game Library icon & Liquid Glass rework: real launcher icons across the sidebar, spotlight banner, and cards, plus crisp icons on the header, sort bar, playtime stats, and every action button.
+new=Full Icon & Liquid Glass Rework Across Sidebar, Header, Buttons & Cards
+n2=12.1.4|Full Icon & Liquid Glass Rework Across Sidebar, Header, Buttons & Cards
 new=Authentic TopBar Liquid Glass Game Library & Fixed Steam/Epic Cover Art
 n2=12.1.3|Authentic TopBar Liquid Glass Game Library & Fixed Steam/Epic Cover Art
 new=Instant Startup Game Indexing & 6-Thread Parallel Cover Loading
