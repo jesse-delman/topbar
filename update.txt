@@ -1,9 +1,11 @@
-version=12.2.0
+version=12.2.1
 mandatory=0
-exe=https://raw.githubusercontent.com/jesse-delman/topbar/595bc0510726d0957790ea3446e8fc71ca13c26c/TopBar.exe
-sha256=e7b64285de1e4f0c74aeb7ac5f2392e5007f33c945badc4162b46277b8ee1584
-sig=85c3ec571898c9f251e1f9ec0d8aab6c74fa649c25a76732d6c40e6ae33e566f78ace3a593e8f7b4eef6f7e12bbe91e74d9c68f9c13ca05149cbd0c175845807
-notes=Massive polish update: Apple Music + Spotify unified Music integration, buttery-smooth 240Hz Game Library scrolling, Shake menu exit animation, Game Overlay off by default + right-click menu, right-click any menu bar item for settings, bigger Spotlight keycaps + typo search, feedback spam cooldown timer, full Share TopBar (widget locations + taskbar + Liquid Glass), normal Alt+Tab/Win+D dialogs, zero typing mouse flicker, and fixed disappearing widgets and desktop menubar.
+exe=https://raw.githubusercontent.com/jesse-delman/topbar/5423a41361c46469be5a2863eaa09975de88413e/TopBar.exe
+sha256=4630cb0c7298876da30de1fb83f6376ffc1f9df1d791dae6475bb776432d0b19
+sig=afacc379f707c3230fb462b9289df993d938492f677e857b6d306253f67a4446d7d6da44405c22fe22d78102ae58d8e5517d39c4a644c53db3304bca0a2bac27
+notes=Hotfix: fixed TopBar taskbar becoming unclickable after region clipping on layered windows, and stopped window-focus switching from ever leaving external apps stuck Always-On-Top.
+new=Fixed Unclickable Taskbar & Apps Getting Stuck Always-On-Top
+n2=12.2.1|Fixed Unclickable Taskbar & Apps Getting Stuck Always-On-Top
 new=Massive Polish Update: Apple Music, Smooth 240Hz Game Library, Fuzzy Spotlight, Widget & Menubar Fixes
 n2=12.2.0|Massive Polish Update: Apple Music, Smooth 240Hz Game Library, Fuzzy Spotlight, Widget & Menubar Fixes
 new=85+ Individual Game Launchers with Authentic Launcher Icons
