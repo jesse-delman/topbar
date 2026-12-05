@@ -1,9 +1,11 @@
-version=12.1.5
+version=12.1.6
 mandatory=0
-exe=https://raw.githubusercontent.com/jesse-delman/topbar/e2bc94816110f6409ff42a942ed7946f1863e170/TopBar.exe
-sha256=5152fd20f0933a27d212e46087dfe8a403472591b07a887a7b951402179d441c
-sig=6310bc653c238881d0410c85a2b2eca481bbc0f5b4cb657bca1514d2452f545f3c9d644b596f6d3cd067b0bd3148ac301198efdea1a477ebda9fbb28198ee1f6
-notes=Updated Xbox & Store in Game Library to use the real Microsoft Store icon.
+exe=https://raw.githubusercontent.com/jesse-delman/topbar/8e3a1616e18f2ce46eed46eb7579dddc10a054f2/TopBar.exe
+sha256=988a1fc01ab46dec324d9673659b59fc0b8ff623a765d82c8bac518ea5c80aa1
+sig=32e64ec364172ff37dd0d599421e51d0de037f002abe8661f5604856fbb00c38083a3d087ab73bd0eb85c215615f7e597dfeba59eeef0390a3d0b81f1927b0cc
+notes=Updated Xbox & Store in Game Library to display the real Windows Microsoft Store app icon directly from your PC.
+new=Windows Microsoft Store App Icon for Xbox & Store
+n2=12.1.6|Windows Microsoft Store App Icon for Xbox & Store
 new=Real Microsoft Store Icon for Xbox & Store
 n2=12.1.5|Real Microsoft Store Icon for Xbox & Store
 new=Full Icon & Liquid Glass Rework Across Sidebar, Header, Buttons & Cards
