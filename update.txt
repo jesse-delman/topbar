@@ -1,9 +1,11 @@
-version=12.1.0
+version=12.1.1
 mandatory=0
-exe=https://raw.githubusercontent.com/jesse-delman/topbar/cb3a4639b76ad4228ddc5e83eddf494a65c33c6e/TopBar.exe
-sha256=e0331ed02628ab5e5ca3fc260f53f284535d79315e1d6bb3eb1f127dd2621d5f
-sig=0466b1c8394ee797cbee188fc62afc70fca4306eecb8ab9addc676b4dd5ef74de060a58a3b00b5427362448b77ab2ae613a26a2126c7e8c62dd78097f6d1b4db
-notes=All-new Apple-style Game Library with cover-art hero spotlight, Favorites, Recently Played, Search and Sort, automatic detection across all major launchers, + Add Game, custom cover art, and live playtime tracking.
+exe=https://raw.githubusercontent.com/jesse-delman/topbar/637bdc1f0753bb0c012e3661fb59dbf97e044f1d/TopBar.exe
+sha256=5183b248fed2a1a5fb0479f64144d611c238387c48b6e152e1f1e19ec31570cc
+sig=ae4c7f050b7924af04a807d0195d458894c701b7f3bf964e0e12343a21ead83fc82761164bdf6cb57db85dfe9346b1af897fbfd6d303aef8ed6bd0cd57f6b5fd
+notes=Fixed Alt+Tab switcher interference, Win+D Show Desktop glitches, maximized windows sliding behind TopBar or the Taskbar, invisible click-blocking beside the floating taskbar, and TopBar app windows refusing to minimize on Win+D.
+new=Rock-Solid Alt+Tab, Win+D (Show Desktop) & Work Area Handling
+n2=12.1.1|Rock-Solid Alt+Tab, Win+D (Show Desktop) & Work Area Handling
 new=All-New Apple-Style Game Library with Hero Banner, Smart Detection & Playtime Tracking
 n2=12.1.0|All-New Apple-Style Game Library with Hero Banner, Smart Detection & Playtime Tracking
 new=Desktop Widgets Permanently Locked Below All Windows
