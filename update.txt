@@ -1,9 +1,11 @@
-version=12.0.5
+version=12.1.0
 mandatory=0
-exe=https://raw.githubusercontent.com/jesse-delman/topbar/e20096f2b2b7ad6cdd13c06d0890fdf3825df45a/TopBar.exe
-sha256=a14ecec70b4fe9d5e61c3a1ee1b93c539b0521cf1a3042127791b6e12f3fcdc6
-sig=e85a5d78e6f56c03075d37ebaca71ab83229b15d6b5b21bbb0cf595856841206912a78ebe616496e2479fd2269fab7d4ca20b72adf743684a2b62813281f1436
-notes=Fixed desktop widgets occasionally appearing above app windows by locking them permanently to the desktop layer strictly below every app, dialog, and popup.
+exe=https://raw.githubusercontent.com/jesse-delman/topbar/cb3a4639b76ad4228ddc5e83eddf494a65c33c6e/TopBar.exe
+sha256=e0331ed02628ab5e5ca3fc260f53f284535d79315e1d6bb3eb1f127dd2621d5f
+sig=0466b1c8394ee797cbee188fc62afc70fca4306eecb8ab9addc676b4dd5ef74de060a58a3b00b5427362448b77ab2ae613a26a2126c7e8c62dd78097f6d1b4db
+notes=All-new Apple-style Game Library with cover-art hero spotlight, Favorites, Recently Played, Search and Sort, automatic detection across all major launchers, + Add Game, custom cover art, and live playtime tracking.
+new=All-New Apple-Style Game Library with Hero Banner, Smart Detection & Playtime Tracking
+n2=12.1.0|All-New Apple-Style Game Library with Hero Banner, Smart Detection & Playtime Tracking
 new=Desktop Widgets Permanently Locked Below All Windows
 n2=12.0.5|Desktop Widgets Permanently Locked Below All Windows
 new=Instant Spotlight Indexing on Launch & Direct Open-Location for Files
