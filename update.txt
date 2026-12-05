@@ -1,9 +1,11 @@
-version=12.1.2
+version=12.1.3
 mandatory=0
-exe=https://raw.githubusercontent.com/jesse-delman/topbar/cf841a25d619fbae32ae24ee85144e4a319f7ed6/TopBar.exe
-sha256=dd911d041b2e11bce2090549d3be7370ff85a96d35d33fa77bae331f164dbed2
-sig=6a2719d48c2b6dab688ada91316f49d07affae425c927ded5d286ebfb16dcd2f542d916d43fa30dba6a0111d2769b39933b7f523b68c0b2deec55eeeb452a8e2
-notes=Game Library now pre-indexes your games and covers automatically when TopBar launches, shows local covers and icons immediately, downloads high-res artwork across 6 parallel workers with permanent caching, and keeps covers ready in memory.
+exe=https://raw.githubusercontent.com/jesse-delman/topbar/6c93d3ff55ce6f8149eeaed245c17bfd5e4f03e1/TopBar.exe
+sha256=caf58d3d361f4dea8d75d36755666a2dd35dd2b2628017b4339d82b93e68067e
+sig=cd010c790dad089c8d49913cd051e4540734e74e1ee9c7b4b96b37dd1d679dcefa87cc56866d5b9fd5ac8626769babd09f577807c4b575359cd74645af057ca9
+notes=Rebuilt Game Library visuals in pure TopBar Liquid Glass (frosted monochrome glass cards, real GlassButton controls, zero neon gradients) and fixed Steam hash-subfolder cover loading, Steam Fastly CDN fallback, and trademark-stripped title lookups.
+new=Authentic TopBar Liquid Glass Game Library & Fixed Steam/Epic Cover Art
+n2=12.1.3|Authentic TopBar Liquid Glass Game Library & Fixed Steam/Epic Cover Art
 new=Instant Startup Game Indexing & 6-Thread Parallel Cover Loading
 n2=12.1.2|Instant Startup Game Indexing & 6-Thread Parallel Cover Loading
 new=Rock-Solid Alt+Tab, Win+D (Show Desktop) & Work Area Handling
