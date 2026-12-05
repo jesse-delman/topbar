@@ -1,9 +1,11 @@
-version=12.1.1
+version=12.1.2
 mandatory=0
-exe=https://raw.githubusercontent.com/jesse-delman/topbar/637bdc1f0753bb0c012e3661fb59dbf97e044f1d/TopBar.exe
-sha256=5183b248fed2a1a5fb0479f64144d611c238387c48b6e152e1f1e19ec31570cc
-sig=ae4c7f050b7924af04a807d0195d458894c701b7f3bf964e0e12343a21ead83fc82761164bdf6cb57db85dfe9346b1af897fbfd6d303aef8ed6bd0cd57f6b5fd
-notes=Fixed Alt+Tab switcher interference, Win+D Show Desktop glitches, maximized windows sliding behind TopBar or the Taskbar, invisible click-blocking beside the floating taskbar, and TopBar app windows refusing to minimize on Win+D.
+exe=https://raw.githubusercontent.com/jesse-delman/topbar/cf841a25d619fbae32ae24ee85144e4a319f7ed6/TopBar.exe
+sha256=dd911d041b2e11bce2090549d3be7370ff85a96d35d33fa77bae331f164dbed2
+sig=6a2719d48c2b6dab688ada91316f49d07affae425c927ded5d286ebfb16dcd2f542d916d43fa30dba6a0111d2769b39933b7f523b68c0b2deec55eeeb452a8e2
+notes=Game Library now pre-indexes your games and covers automatically when TopBar launches, shows local covers and icons immediately, downloads high-res artwork across 6 parallel workers with permanent caching, and keeps covers ready in memory.
+new=Instant Startup Game Indexing & 6-Thread Parallel Cover Loading
+n2=12.1.2|Instant Startup Game Indexing & 6-Thread Parallel Cover Loading
 new=Rock-Solid Alt+Tab, Win+D (Show Desktop) & Work Area Handling
 n2=12.1.1|Rock-Solid Alt+Tab, Win+D (Show Desktop) & Work Area Handling
 new=All-New Apple-Style Game Library with Hero Banner, Smart Detection & Playtime Tracking
