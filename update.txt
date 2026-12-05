@@ -1,9 +1,11 @@
-version=12.1.4
+version=12.1.5
 mandatory=0
-exe=https://raw.githubusercontent.com/jesse-delman/topbar/724f4928df1ce0981e1ba453a9d97fbfa5a4c5dd/TopBar.exe
-sha256=dc8fd9ca626e3024e77ab05410f13cfc11705a169823cc848f850e5a49b0795e
-sig=a5e3c396c5dd3e4fde60aa153b7fad61ffe02c8a396ba956276442839005eb086458575f169e553fcf7d47a22d7ba6c332578fe343bd0c0f12766fd5973e0f9f
-notes=Full Game Library icon & Liquid Glass rework: real launcher icons across the sidebar, spotlight banner, and cards, plus crisp icons on the header, sort bar, playtime stats, and every action button.
+exe=https://raw.githubusercontent.com/jesse-delman/topbar/e2bc94816110f6409ff42a942ed7946f1863e170/TopBar.exe
+sha256=5152fd20f0933a27d212e46087dfe8a403472591b07a887a7b951402179d441c
+sig=6310bc653c238881d0410c85a2b2eca481bbc0f5b4cb657bca1514d2452f545f3c9d644b596f6d3cd067b0bd3148ac301198efdea1a477ebda9fbb28198ee1f6
+notes=Updated Xbox & Store in Game Library to use the real Microsoft Store icon.
+new=Real Microsoft Store Icon for Xbox & Store
+n2=12.1.5|Real Microsoft Store Icon for Xbox & Store
 new=Full Icon & Liquid Glass Rework Across Sidebar, Header, Buttons & Cards
 n2=12.1.4|Full Icon & Liquid Glass Rework Across Sidebar, Header, Buttons & Cards
 new=Authentic TopBar Liquid Glass Game Library & Fixed Steam/Epic Cover Art
