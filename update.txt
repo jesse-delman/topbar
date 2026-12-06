@@ -1,9 +1,11 @@
-version=12.2.1
+version=12.2.2
 mandatory=0
-exe=https://raw.githubusercontent.com/jesse-delman/topbar/5423a41361c46469be5a2863eaa09975de88413e/TopBar.exe
-sha256=4630cb0c7298876da30de1fb83f6376ffc1f9df1d791dae6475bb776432d0b19
-sig=afacc379f707c3230fb462b9289df993d938492f677e857b6d306253f67a4446d7d6da44405c22fe22d78102ae58d8e5517d39c4a644c53db3304bca0a2bac27
-notes=Hotfix: fixed TopBar taskbar becoming unclickable after region clipping on layered windows, and stopped window-focus switching from ever leaving external apps stuck Always-On-Top.
+exe=https://raw.githubusercontent.com/jesse-delman/topbar/3b17ee9c78e1d146b05bf1c65cf64203c73ba319/TopBar.exe
+sha256=ef62c78f3206a7e0ae3c106f2b9e740ad45f0f02dcadefadabc96d950ad13d3f
+sig=dc45baa752a8187b529d50bf21d377ea74c4fc959047728f069a95efa029abfabb20fa10288edd16e361e51ef76d9963311630fc5832a73e6d0ff6c74bdd33b7
+notes=Fixed widgets getting unorganized: stopped TopBar from re-snapping or shifting existing widgets on startup, settings changes, taskbar toggles, or monitor wakeups.
+new=Locked Widget Positions Against Accidental Scrambling
+n2=12.2.2|Locked Widget Positions Against Accidental Scrambling
 new=Fixed Unclickable Taskbar & Apps Getting Stuck Always-On-Top
 n2=12.2.1|Fixed Unclickable Taskbar & Apps Getting Stuck Always-On-Top
 new=Massive Polish Update: Apple Music, Smooth 240Hz Game Library, Fuzzy Spotlight, Widget & Menubar Fixes
