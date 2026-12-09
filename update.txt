@@ -1,9 +1,11 @@
-version=12.3.0
+version=12.4.0
 mandatory=0
-exe=https://raw.githubusercontent.com/jesse-delman/topbar/86afa6021d51d3b8d68a79e63574f2a2a6cd5fad/TopBar.exe
-sha256=2a365aecb7433ae7b110664f6ea7ff1dafa195f1dd2a08de766f231d16503c58
-sig=4196848e1be7e75ee27965b58fb2bec5bdd3f0271f90748b74b3f93e38ced7d5add5a3950468b34877808e8e07edd64837ebee2debf5a94c4ab98aa7abd509af
-notes=All-new lossless FLAC Background Sounds (12 studio-mastered soundscapes with 1-minute spectrogram loops, 4-track Guitar with 15s random-start fade-in, uniform -20 LUFS loudness, on-demand download & right-click uninstall rings, global volume scaling, zero-compression Upload Sound, Organize mode), fixed Control Center Sounds label, and redesigned Sound Panel.
+exe=https://raw.githubusercontent.com/jesse-delman/topbar/05659b96123f733c26ba7c0b8cb0168f33f86119/TopBar.exe
+sha256=74b94c61ba07fb9f7cccc68c68802360d51e87e97235439b48f982327d227c95
+sig=2c6e66cdc9ca52c0dd9756fd6cfda42aad664fc87c2f1a2c32acd32f8407b4719fc5033e2afa87f3c13b418231c2ccbc4ceadb2641ec196c1f1109b7f81c37bf
+notes=Added native Auto Presser (Auto Key Presser & Auto Clicker), instant play-while-downloading for Background Sounds, remade crisp monochrome Control Center & Background Sounds icons, exact global volume sync, and animated individual volume badges.
+new=Auto Key Presser & Clicker, Play-While-Downloading Sounds & Clean Panel Icons
+n2=12.4.0|Auto Key Presser & Clicker, Play-While-Downloading Sounds & Clean Panel Icons
 new=All-New Lossless Background Sounds & Redesigned Sound Panel
 n2=12.3.0|All-New Lossless Background Sounds & Redesigned Sound Panel
 new=Locked Widget Positions Against Accidental Scrambling
