@@ -1,9 +1,11 @@
-version=12.4.1
+version=12.4.2
 mandatory=0
-exe=https://raw.githubusercontent.com/jesse-delman/topbar/1609931ee05ec64e841a9a40ad879f52504aec0b/TopBar.exe
-sha256=8d651845e70bfb185ad75004bf991f5f9de89de537c53c01f3ff504a10b4d065
-sig=2b8f9242b856bff4f7bccc4eb0b075fd2ff6d76d336c3bb1f89ae582bdcf0e58682022353be203e0bf0ca1c4069c17e73ffb5e2738017996c77ef6a4918942b2
-notes=Cleaned up Auto Presser layout with zero overlap, reworked Wait / Interval with quick presets and plain-English summary, and rebuilt Specific Time into an easy 12-hour AM/PM picker with quick jumps and live today/tomorrow preview.
+exe=https://raw.githubusercontent.com/jesse-delman/topbar/4865a2e7cca62a8a6fbfb1dab61f1e949d45e368/TopBar.exe
+sha256=3976926a07715f4b4333fd77d4b131b283c7891fd6f900c1622a49ea87b75220
+sig=a00ccbfcbb0378961940f56b1f648890478579e981008ecdcc6b81d31f1d69aa3b65596271f0a033e702177377c8c66c5a321c5bdcc15ccd55bffa5e6588c54b
+notes=Rebuilt Auto Presser in authentic TopBar Liquid Glass with matching Light & Dark app icons, press-to-bind key & mouse capture, required interval number + TopBar unit dropdown, single Repeat box (0 = infinite), clearer Specific Time with live clock & Today/Tomorrow badge, and a fullscreen Waffle-Grid Spot Picker.
+new=Ground-Up TopBar Redesign of Auto Presser & Fullscreen Waffle-Grid Spot Picker
+n2=12.4.2|Ground-Up TopBar Redesign of Auto Presser & Fullscreen Waffle-Grid Spot Picker
 new=Cleaner Auto Presser Layout & Reworked Timing Controls
 n2=12.4.1|Cleaner Auto Presser Layout & Reworked Timing Controls
 new=Auto Key Presser & Clicker, Play-While-Downloading Sounds & Clean Panel Icons
