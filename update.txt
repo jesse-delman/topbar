@@ -1,9 +1,11 @@
-version=12.4.5
+version=12.4.6
 mandatory=0
-exe=https://raw.githubusercontent.com/jesse-delman/topbar/e376abedd58a7cd6d1ea1082344afcb774de143d/TopBar.exe
-sha256=fad39289eaddd8cb16f2b8673d4e9bc4dd0076a26ead7632a3c86b24baad449d
-sig=a9536c8db658f56c564618ffaa65a4eefa7563f5917534c44be81c927e8ff95d0bbf84b894effde20b334a841782d89d98efc081869636291f1e5139a9bdfb4a
-notes=Fixed taskbar icons, pinned clicks, window switching, and fullscreen YouTube and Discord.
+exe=https://raw.githubusercontent.com/jesse-delman/topbar/c16fc5734939335a0baffd1220612006799b1a8c/TopBar.exe
+sha256=4249ac2986d9b2d78b814e1d83874240bcc347baef2d5bea8a1e77c9017ee843
+sig=f54ba431bc039f992daa5c4eb7c33a24bb0cb084442efc7574591506ffe33b47ecfa14f4151b3f309504e5570dbe9e07863742281babe242ca91a406a1a5604d
+notes=New icons for Background Sounds and other TopBar apps.
+new=New icons for Background Sounds and other TopBar apps
+n2=12.4.6|New icons for Background Sounds and other TopBar apps
 new=Fixed missing TopBar app icons
 n2=12.4.5|Fixed missing TopBar app icons
 new=Fixed pinned apps not opening on click
