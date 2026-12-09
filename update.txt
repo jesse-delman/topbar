@@ -1,9 +1,11 @@
-version=12.2.2
+version=12.3.0
 mandatory=0
-exe=https://raw.githubusercontent.com/jesse-delman/topbar/3b17ee9c78e1d146b05bf1c65cf64203c73ba319/TopBar.exe
-sha256=ef62c78f3206a7e0ae3c106f2b9e740ad45f0f02dcadefadabc96d950ad13d3f
-sig=dc45baa752a8187b529d50bf21d377ea74c4fc959047728f069a95efa029abfabb20fa10288edd16e361e51ef76d9963311630fc5832a73e6d0ff6c74bdd33b7
-notes=Fixed widgets getting unorganized: stopped TopBar from re-snapping or shifting existing widgets on startup, settings changes, taskbar toggles, or monitor wakeups.
+exe=https://raw.githubusercontent.com/jesse-delman/topbar/86afa6021d51d3b8d68a79e63574f2a2a6cd5fad/TopBar.exe
+sha256=2a365aecb7433ae7b110664f6ea7ff1dafa195f1dd2a08de766f231d16503c58
+sig=4196848e1be7e75ee27965b58fb2bec5bdd3f0271f90748b74b3f93e38ced7d5add5a3950468b34877808e8e07edd64837ebee2debf5a94c4ab98aa7abd509af
+notes=All-new lossless FLAC Background Sounds (12 studio-mastered soundscapes with 1-minute spectrogram loops, 4-track Guitar with 15s random-start fade-in, uniform -20 LUFS loudness, on-demand download & right-click uninstall rings, global volume scaling, zero-compression Upload Sound, Organize mode), fixed Control Center Sounds label, and redesigned Sound Panel.
+new=All-New Lossless Background Sounds & Redesigned Sound Panel
+n2=12.3.0|All-New Lossless Background Sounds & Redesigned Sound Panel
 new=Locked Widget Positions Against Accidental Scrambling
 n2=12.2.2|Locked Widget Positions Against Accidental Scrambling
 new=Fixed Unclickable Taskbar & Apps Getting Stuck Always-On-Top
