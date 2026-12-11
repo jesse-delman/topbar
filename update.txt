@@ -1,9 +1,11 @@
-version=12.7.2
+version=12.7.3
 mandatory=0
-exe=https://raw.githubusercontent.com/jesse-delman/topbar/761ea3abed14622f5288bfa14ed2e7216d2c488a/TopBar.exe
-sha256=320234603bbdc779f9965de6e2d954393411aa6a8f2c32843d1d13438adfcf95
-sig=57047dfa6b053dbc46adef7b0893bf76c6754d2ca492752a8e609281cc66cfe14f2b2fdc7039797de29d958376dcc72619d17fdcb623d425bbc4901de1bbd864
+exe=https://raw.githubusercontent.com/jesse-delman/topbar/75983484e5a502f2b2967f6e40509c4049a9e97f/TopBar.exe
+sha256=aa377f05498528b6c80f59f51c3df483820b78f09d9685ebe9e5b4910aa7d1df
+sig=292123f48bd996e4333ed4418a042ed32b7f69ceae2bc764a901d66a0846f2b6036abf70d1838b1ac663d9cc2c01476c86e43d9fb94ecc69c414909ed3137fe8
 notes=Fixed heavy stuttering in screen recordings and added a clean icon-grid picker in Upload Sound.
+new=Removed extra gray box padding around taskbar window previews
+n2=12.7.3|Removed extra gray box padding around taskbar window previews
 new=Live previews now work for minimized windows too
 n2=12.7.2|Live previews now work for minimized windows too
 new=True Liquid Glass preview tray without clunky box outlines
