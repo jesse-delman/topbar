@@ -1,9 +1,13 @@
-version=12.5.1
+version=12.5.2
 mandatory=0
-exe=https://raw.githubusercontent.com/jesse-delman/topbar/0da1a16c703b11bc45f6d994abe4691c37d90576/TopBar.exe
-sha256=920f27d32f9b04c9239aa444094b1eb27b5c749ca6427a552296661d078b05ad
-sig=6125b79a33834154abef4db2bc62e347c71f84dfa2fa8d2f0d519faced603e53c58c1d6d2a7a78c971f80cd34b08b8fbe02e30a7e91c88bd3b9c7b5558087f6e
+exe=https://raw.githubusercontent.com/jesse-delman/topbar/3b7d8762e75e414e2eb8b5ba1e0d99654a1db5e1/TopBar.exe
+sha256=b2292ccd54d8e3157872eb512c08c80ac8977df4c8ac523f26cae7aa44e33c5a
+sig=0837c4a04b4c2a898dc2a85cd819443ed30330b03660d38012ec54313690d508f26461e2bfa163eba620aea817970d3e16e491f827858bf67c458b27cf90ac9e
 notes=Fixed heavy stuttering in screen recordings and added a clean icon-grid picker in Upload Sound.
+new=True 120Hz+ silky-smooth Spotlight scrolling and selection
+n2=12.5.2|True 120Hz+ silky-smooth Spotlight scrolling and selection
+new=Reworked spring open, close, and results expansion animations
+n2=12.5.2|Reworked spring open, close, and results expansion animations
 new=Stacked indicators and live window previews for multiple open windows
 n2=12.5.1|Stacked indicators and live window previews for multiple open windows
 new=Fixed Discord and other missing icons
