@@ -1,9 +1,11 @@
-version=12.5.3
+version=12.5.4
 mandatory=0
-exe=https://raw.githubusercontent.com/jesse-delman/topbar/85fd070f528209a9d8d68ae1e78311af366822cb/TopBar.exe
-sha256=cb4325a3cf702dd957548b82996f823709dc26be7a837b31ced6777cf57a76e6
-sig=4741fffebca93f0a2b1f988083dac46f623319d0539b63cbf27ae34fa306730acbdf18b14273b21e6cdb0012cb73e2da164e04d4134cd654754631dc340c7fe1
+exe=https://raw.githubusercontent.com/jesse-delman/topbar/20ee38cd63832db8526301c9d1c4655ceee24174/TopBar.exe
+sha256=85972c92f64a74187edf2f6d9936a47f257e8130d2c446bd6673d5fb887828f3
+sig=ac482a46e3a08b061f6c08409e1368866fd3df5169a5e504b900ea8ae1e729b64ddfb45702d436f904a7e3a894999b1877825bca0bb752806acf6a02a3c41439
 notes=Fixed heavy stuttering in screen recordings and added a clean icon-grid picker in Upload Sound.
+new=Faster, snappier open and close with a smooth fade-in
+n2=12.5.4|Faster, snappier open and close with a smooth fade-in
 new=Clear Enter, Ctrl, and Esc key labels in the bottom bar
 n2=12.5.3|Clear Enter, Ctrl, and Esc key labels in the bottom bar
 new=True 120Hz+ silky-smooth Spotlight scrolling and selection
