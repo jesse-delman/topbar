@@ -1,9 +1,11 @@
-version=12.5.4
+version=12.5.5
 mandatory=0
-exe=https://raw.githubusercontent.com/jesse-delman/topbar/20ee38cd63832db8526301c9d1c4655ceee24174/TopBar.exe
-sha256=85972c92f64a74187edf2f6d9936a47f257e8130d2c446bd6673d5fb887828f3
-sig=ac482a46e3a08b061f6c08409e1368866fd3df5169a5e504b900ea8ae1e729b64ddfb45702d436f904a7e3a894999b1877825bca0bb752806acf6a02a3c41439
+exe=https://raw.githubusercontent.com/jesse-delman/topbar/493b44f650ebcd5004f3561d17960bbad2c45ccb/TopBar.exe
+sha256=fb0317e4838209b45864258cc5b138a3f592d932b04df5e28d3c678df072dbef
+sig=73d995ca56d7ea989d52acfd29ed849554a56d034105fb30e008d46bee84d40ceebdc22377f4e308c625c83867d53606a38cb6f7c4ee99b064293e2ee1cf5e80
 notes=Fixed heavy stuttering in screen recordings and added a clean icon-grid picker in Upload Sound.
+new=Redesigned Siri-inspired glowing aura, swirling light orb, and 120Hz+ animation
+n2=12.5.5|Redesigned Siri-inspired glowing aura, swirling light orb, and 120Hz+ animation
 new=Faster, snappier open and close with a smooth fade-in
 n2=12.5.4|Faster, snappier open and close with a smooth fade-in
 new=Clear Enter, Ctrl, and Esc key labels in the bottom bar
