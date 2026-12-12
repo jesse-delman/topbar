@@ -1,9 +1,13 @@
-version=12.8.5
+version=12.8.6
 mandatory=0
-exe=https://raw.githubusercontent.com/jesse-delman/topbar/3b54cf7304bec38be24b9a3ca1640db57de1228f/TopBar.exe
-sha256=c67272140ff09de5fde03b7e638912893117faa944ad2b9454f0a546ecb938bd
-sig=b4287ef648743c67c57dd7db64e40e8f9d75ced2e6be87b49cc9e0ef7518514be1cf3763a6db6cfa0a64c0868847345d92ff2e80b47114b8e0c38d6714e65aa8
+exe=https://raw.githubusercontent.com/jesse-delman/topbar/57f266387793ab59081eb4cf78405d39ad0df758/TopBar.exe
+sha256=724408ffda5cf0a590177a7110caecb6405bf81564c5b94024520b7da101bc01
+sig=acf04cfc2d24e5f7c41c0794cea0e8efb54d52b8a0ceceeb0f33048646f339864199c317e512271fc9a8d460e0a1e4f4c389645e0a3b4d3b9906f7232bad743f
 notes=Fixed heavy stuttering in screen recordings and added a clean icon-grid picker in Upload Sound.
+new=Fixed right and bottom widgets turning black on ultrawide and DPI-scaled monitors with Wallpaper Engine
+n2=12.8.6|Fixed right and bottom widgets turning black on ultrawide and DPI-scaled monitors with Wallpaper Engine
+new=Fixed scrolled app icons in System Monitor clipping cleanly at the bottom edge
+n2=12.8.6|Fixed scrolled app icons in System Monitor clipping cleanly at the bottom edge
 new=Fixed widgets turning dark when other apps are open with Wallpaper Engine or live wallpapers
 n2=12.8.5|Fixed widgets turning dark when other apps are open with Wallpaper Engine or live wallpapers
 new=Fixed widgets looking solid dark instead of frosted glass when using Wallpaper Engine or live wallpapers
