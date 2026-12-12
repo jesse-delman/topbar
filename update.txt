@@ -1,9 +1,11 @@
-version=12.8.0
+version=12.8.1
 mandatory=0
-exe=https://raw.githubusercontent.com/jesse-delman/topbar/fc54fa0d865ec611be89707b7046e636b49c6437/TopBar.exe
-sha256=05a55aa46c82502a052fec086b586e659dbe93949a7f432900562aea5b11e8b8
-sig=b938df935486faf1cffb63e56cc4e6cb38d58a03c7479e166dc3252a9794977d6621bf4035ff843e08f27f0ce8986d0a9a32336ca839f0323424fb2dc8f1c8e5
+exe=https://raw.githubusercontent.com/jesse-delman/topbar/f26b0ca01a2296f9aa9b41efc0506fbcb690fb05/TopBar.exe
+sha256=eb347f858f24d3383c8618519c4b7090215041a6d003f49a8671a988b25f9919
+sig=d253edf937cc0bab43d625b218292a472d4479cc492e889a3bbdd11d2ee53e057fbeba137c3dbb894f7a8f75da1b17e1c3e2d742271e3b7007bd001bfcfa425d
 notes=Fixed heavy stuttering in screen recordings and added a clean icon-grid picker in Upload Sound.
+new=Fixed startup crash caused by Storage widget memory stack limit
+n2=12.8.1|Fixed startup crash caused by Storage widget memory stack limit
 new=Upgraded text input accuracy across Spotlight, Reminders, and all text boxes
 n2=12.8.0|Upgraded text input accuracy across Spotlight, Reminders, and all text boxes
 new=Reworked Reminders widget with swipe to pin/delete, drag-to-reorder, inline edit, and auto-delete countdown ring
