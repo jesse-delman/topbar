@@ -1,9 +1,11 @@
-version=12.8.1
-mandatory=0
-exe=https://raw.githubusercontent.com/jesse-delman/topbar/f26b0ca01a2296f9aa9b41efc0506fbcb690fb05/TopBar.exe
-sha256=eb347f858f24d3383c8618519c4b7090215041a6d003f49a8671a988b25f9919
-sig=d253edf937cc0bab43d625b218292a472d4479cc492e889a3bbdd11d2ee53e057fbeba137c3dbb894f7a8f75da1b17e1c3e2d742271e3b7007bd001bfcfa425d
+version=12.8.2
+mandatory=1
+exe=https://raw.githubusercontent.com/jesse-delman/topbar/bbd31d771a37fd8261a7e9b0f6e89371bbef8202/TopBar.exe
+sha256=27de59cef227799d460e26b1fba10c005706bb88f2554d49d2537b7340bc317f
+sig=9ced8e94a6234db4518b7f56a3586c447b0beac424888473e83fb5ec5e252041e735f64c9758385126747058f8a11ebbc3a4e2919c0d415cb084a72cd881203e
 notes=Fixed heavy stuttering in screen recordings and added a clean icon-grid picker in Upload Sound.
+new=Mandatory update: pre-boot crash recovery now force-updates and restores Windows taskbar before loading widgets
+n2=12.8.2|Mandatory update: pre-boot crash recovery now force-updates and restores Windows taskbar before loading widgets
 new=Fixed startup crash caused by Storage widget memory stack limit
 n2=12.8.1|Fixed startup crash caused by Storage widget memory stack limit
 new=Upgraded text input accuracy across Spotlight, Reminders, and all text boxes
