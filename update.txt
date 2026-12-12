@@ -1,9 +1,13 @@
-version=12.7.3
+version=12.7.4
 mandatory=0
-exe=https://raw.githubusercontent.com/jesse-delman/topbar/75983484e5a502f2b2967f6e40509c4049a9e97f/TopBar.exe
-sha256=aa377f05498528b6c80f59f51c3df483820b78f09d9685ebe9e5b4910aa7d1df
-sig=292123f48bd996e4333ed4418a042ed32b7f69ceae2bc764a901d66a0846f2b6036abf70d1838b1ac663d9cc2c01476c86e43d9fb94ecc69c414909ed3137fe8
+exe=https://raw.githubusercontent.com/jesse-delman/topbar/74c191c5ec947fa2716f4d69a3d19b4c713c62ec/TopBar.exe
+sha256=6b550200028e337e08db0d780c3c82e1dc548f2fcd2ffab8862a09b5cc532bd1
+sig=df227e8976fee919c4ee6e7ce48c46d261f51b96abbd67271bb8a7f4c53fd99e88fd767f3398b64eba10abb60bfd9685a51d6848f19f8583ee85b36d142e26b0
 notes=Fixed heavy stuttering in screen recordings and added a clean icon-grid picker in Upload Sound.
+new=Network dropdown now shows which apps use download and upload with icons and a live graph
+n2=12.7.4|Network dropdown now shows which apps use download and upload with icons and a live graph
+new=Click multi-process apps in CPU, Memory, or Network to expand and end individual processes
+n2=12.7.4|Click multi-process apps in CPU, Memory, or Network to expand and end individual processes
 new=Removed extra gray box padding around taskbar window previews
 n2=12.7.3|Removed extra gray box padding around taskbar window previews
 new=Live previews now work for minimized windows too
