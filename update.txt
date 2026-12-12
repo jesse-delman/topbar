@@ -1,9 +1,11 @@
-version=12.8.4
+version=12.8.5
 mandatory=0
-exe=https://raw.githubusercontent.com/jesse-delman/topbar/3b41931a8fc6db93d0364c081b32852368e9a285/TopBar.exe
-sha256=47fd44bfed58c93bbed6c81998bfeeccbfffae6e576e843802a1f402bf636ca2
-sig=b9b69d16885cbd64675fce0c4f95f560a88f8ac082b253972c45cec5386432fa195d00f042636a2a7f789f0d2db2a9f4e32a0844a1a56188983232dc19b96ec4
+exe=https://raw.githubusercontent.com/jesse-delman/topbar/3b54cf7304bec38be24b9a3ca1640db57de1228f/TopBar.exe
+sha256=c67272140ff09de5fde03b7e638912893117faa944ad2b9454f0a546ecb938bd
+sig=b4287ef648743c67c57dd7db64e40e8f9d75ced2e6be87b49cc9e0ef7518514be1cf3763a6db6cfa0a64c0868847345d92ff2e80b47114b8e0c38d6714e65aa8
 notes=Fixed heavy stuttering in screen recordings and added a clean icon-grid picker in Upload Sound.
+new=Fixed widgets turning dark when other apps are open with Wallpaper Engine or live wallpapers
+n2=12.8.5|Fixed widgets turning dark when other apps are open with Wallpaper Engine or live wallpapers
 new=Fixed widgets looking solid dark instead of frosted glass when using Wallpaper Engine or live wallpapers
 n2=12.8.4|Fixed widgets looking solid dark instead of frosted glass when using Wallpaper Engine or live wallpapers
 new=Replaced the confusing Uptime activity bar with a clear status summary and Up Since tile
