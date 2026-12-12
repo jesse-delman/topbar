@@ -1,9 +1,11 @@
-version=12.7.4
+version=12.7.5
 mandatory=0
-exe=https://raw.githubusercontent.com/jesse-delman/topbar/74c191c5ec947fa2716f4d69a3d19b4c713c62ec/TopBar.exe
-sha256=6b550200028e337e08db0d780c3c82e1dc548f2fcd2ffab8862a09b5cc532bd1
-sig=df227e8976fee919c4ee6e7ce48c46d261f51b96abbd67271bb8a7f4c53fd99e88fd767f3398b64eba10abb60bfd9685a51d6848f19f8583ee85b36d142e26b0
+exe=https://raw.githubusercontent.com/jesse-delman/topbar/ef16925599f8dcd628eac1867416e3b1692d47ed/TopBar.exe
+sha256=aad7610e9ff96a5e893378e5481926a86702941ae0972519b171aa170ce61721
+sig=52282e699d31bccb44a5263b38253737f39e90bf945f6247ec09d18bbf82f1829b5951665678fe6ea37246ea857ab6aa41a01f51a4c95d9a16ddd35d8685bc3b
 notes=Fixed heavy stuttering in screen recordings and added a clean icon-grid picker in Upload Sound.
+new=Redesigned scrollable Storage widget with color breakdown, top space-using folders, all drives, and quick actions
+n2=12.7.5|Redesigned scrollable Storage widget with color breakdown, top space-using folders, all drives, and quick actions
 new=Network dropdown now shows which apps use download and upload with icons and a live graph
 n2=12.7.4|Network dropdown now shows which apps use download and upload with icons and a live graph
 new=Click multi-process apps in CPU, Memory, or Network to expand and end individual processes
