@@ -1,9 +1,11 @@
-version=12.8.7
+version=12.8.8
 mandatory=0
-exe=https://raw.githubusercontent.com/jesse-delman/topbar/4d5e987504dc2e7a65b44831a0389b7d836ba619/TopBar.exe
-sha256=dd3c30d4d2eb6e442712befbde915773986a34badc5722fb4e62941df3a74d79
-sig=2a650e2610aa2ab8189296845a004fb9389cb3a781ed28cbf58d04eaa590ece92bbbd644671f9ea85603aa7ec4329ae95b8d58b2ff8d9166bf158922f177e21a
+exe=https://raw.githubusercontent.com/jesse-delman/topbar/c953b5077fa11271b2e6b949f7ab463df8857b63/TopBar.exe
+sha256=2257851952f27c59505a3fd9a8cff8f28d32c673777193fcfca0b638873cb45d
+sig=230eb97190b761f1aee957731e80014e6d4b9a2d826cca74f6fe2ddbbb04bddfe7e089684434764e324f8aba258642fb47a28571a80a5dee80d4735611a470ac
 notes=Fixed heavy stuttering in screen recordings and added a clean icon-grid picker in Upload Sound.
+new=Fixed badge accuracy: strict app matching, live Discord/chat unread counts, and expired badge filtering
+n2=12.8.8|Fixed badge accuracy: strict app matching, live Discord/chat unread counts, and expired badge filtering
 new=Fixed missing app notifications and taskbar unread badges
 n2=12.8.7|Fixed missing app notifications and taskbar unread badges
 new=Fixed Memory and CPU accuracy and sorting to match Task Manager
