@@ -1,9 +1,13 @@
-version=12.8.6
+version=12.8.7
 mandatory=0
-exe=https://raw.githubusercontent.com/jesse-delman/topbar/57f266387793ab59081eb4cf78405d39ad0df758/TopBar.exe
-sha256=724408ffda5cf0a590177a7110caecb6405bf81564c5b94024520b7da101bc01
-sig=acf04cfc2d24e5f7c41c0794cea0e8efb54d52b8a0ceceeb0f33048646f339864199c317e512271fc9a8d460e0a1e4f4c389645e0a3b4d3b9906f7232bad743f
+exe=https://raw.githubusercontent.com/jesse-delman/topbar/4d5e987504dc2e7a65b44831a0389b7d836ba619/TopBar.exe
+sha256=dd3c30d4d2eb6e442712befbde915773986a34badc5722fb4e62941df3a74d79
+sig=2a650e2610aa2ab8189296845a004fb9389cb3a781ed28cbf58d04eaa590ece92bbbd644671f9ea85603aa7ec4329ae95b8d58b2ff8d9166bf158922f177e21a
 notes=Fixed heavy stuttering in screen recordings and added a clean icon-grid picker in Upload Sound.
+new=Fixed missing app notifications and taskbar unread badges
+n2=12.8.7|Fixed missing app notifications and taskbar unread badges
+new=Fixed Memory and CPU accuracy and sorting to match Task Manager
+n2=12.8.7|Fixed Memory and CPU accuracy and sorting to match Task Manager
 new=Fixed right and bottom widgets turning black on ultrawide and DPI-scaled monitors with Wallpaper Engine
 n2=12.8.6|Fixed right and bottom widgets turning black on ultrawide and DPI-scaled monitors with Wallpaper Engine
 new=Fixed scrolled app icons in System Monitor clipping cleanly at the bottom edge
