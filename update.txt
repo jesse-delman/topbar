@@ -1,9 +1,13 @@
-version=12.8.3
+version=12.8.4
 mandatory=0
-exe=https://raw.githubusercontent.com/jesse-delman/topbar/267d72d949f13119993b627073a9ad97b75166f1/TopBar.exe
-sha256=94dde242cc38da7b6f385666a146f807cedab83dfb4ae09ce234b697a755148f
-sig=59f306f72057901128180ecfc72209905a4135db330885bef6a0a98f987c8792c37ddbb6f48a5ee991e1c2f33911eb5e85b450843b0522a347fdce31d6b9c909
+exe=https://raw.githubusercontent.com/jesse-delman/topbar/3b41931a8fc6db93d0364c081b32852368e9a285/TopBar.exe
+sha256=47fd44bfed58c93bbed6c81998bfeeccbfffae6e576e843802a1f402bf636ca2
+sig=b9b69d16885cbd64675fce0c4f95f560a88f8ac082b253972c45cec5386432fa195d00f042636a2a7f789f0d2db2a9f4e32a0844a1a56188983232dc19b96ec4
 notes=Fixed heavy stuttering in screen recordings and added a clean icon-grid picker in Upload Sound.
+new=Fixed widgets looking solid dark instead of frosted glass when using Wallpaper Engine or live wallpapers
+n2=12.8.4|Fixed widgets looking solid dark instead of frosted glass when using Wallpaper Engine or live wallpapers
+new=Replaced the confusing Uptime activity bar with a clear status summary and Up Since tile
+n2=12.8.4|Replaced the confusing Uptime activity bar with a clear status summary and Up Since tile
 new=Polished Uptime widget: removed Online label, added crisp symbols and confirmations to Sleep, Lock, and Restart
 n2=12.8.3|Polished Uptime widget: removed Online label, added crisp symbols and confirmations to Sleep, Lock, and Restart
 new=Mandatory update: pre-boot crash recovery now force-updates and restores Windows taskbar before loading widgets
