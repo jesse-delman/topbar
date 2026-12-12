@@ -1,9 +1,11 @@
-version=12.8.2
-mandatory=1
-exe=https://raw.githubusercontent.com/jesse-delman/topbar/bbd31d771a37fd8261a7e9b0f6e89371bbef8202/TopBar.exe
-sha256=27de59cef227799d460e26b1fba10c005706bb88f2554d49d2537b7340bc317f
-sig=9ced8e94a6234db4518b7f56a3586c447b0beac424888473e83fb5ec5e252041e735f64c9758385126747058f8a11ebbc3a4e2919c0d415cb084a72cd881203e
+version=12.8.3
+mandatory=0
+exe=https://raw.githubusercontent.com/jesse-delman/topbar/267d72d949f13119993b627073a9ad97b75166f1/TopBar.exe
+sha256=94dde242cc38da7b6f385666a146f807cedab83dfb4ae09ce234b697a755148f
+sig=59f306f72057901128180ecfc72209905a4135db330885bef6a0a98f987c8792c37ddbb6f48a5ee991e1c2f33911eb5e85b450843b0522a347fdce31d6b9c909
 notes=Fixed heavy stuttering in screen recordings and added a clean icon-grid picker in Upload Sound.
+new=Polished Uptime widget: removed Online label, added crisp symbols and confirmations to Sleep, Lock, and Restart
+n2=12.8.3|Polished Uptime widget: removed Online label, added crisp symbols and confirmations to Sleep, Lock, and Restart
 new=Mandatory update: pre-boot crash recovery now force-updates and restores Windows taskbar before loading widgets
 n2=12.8.2|Mandatory update: pre-boot crash recovery now force-updates and restores Windows taskbar before loading widgets
 new=Fixed startup crash caused by Storage widget memory stack limit
