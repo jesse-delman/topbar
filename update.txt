@@ -1,9 +1,11 @@
-version=12.8.8
+version=12.8.9
 mandatory=0
-exe=https://raw.githubusercontent.com/jesse-delman/topbar/c953b5077fa11271b2e6b949f7ab463df8857b63/TopBar.exe
-sha256=2257851952f27c59505a3fd9a8cff8f28d32c673777193fcfca0b638873cb45d
-sig=230eb97190b761f1aee957731e80014e6d4b9a2d826cca74f6fe2ddbbb04bddfe7e089684434764e324f8aba258642fb47a28571a80a5dee80d4735611a470ac
-notes=Fixed heavy stuttering in screen recordings and added a clean icon-grid picker in Upload Sound.
+exe=https://raw.githubusercontent.com/jesse-delman/topbar/d04e4b50fa5dd44999f66ec60e2ef89ff1b0b7c7/TopBar.exe
+sha256=e07edc36e775abdb5a07fa3a99e67d72c5aa53885a8e690c4b19161e66b49381
+sig=048b7627944afd34f9297408de0d03c1892d6a983c20632cbba01a0b3c2e886440128fd4bfeec5d470c6bd192053f86de4243d4b15d6fa95876de158de64750e
+notes=Widgets: they always stay on the desktop, never above your apps and never disappearing
+new=they always stay on the desktop, never above your apps and never disappearing
+n2=12.8.9|they always stay on the desktop, never above your apps and never disappearing
 new=Fixed badge accuracy: strict app matching, live Discord/chat unread counts, and expired badge filtering
 n2=12.8.8|Fixed badge accuracy: strict app matching, live Discord/chat unread counts, and expired badge filtering
 new=Fixed missing app notifications and taskbar unread badges
