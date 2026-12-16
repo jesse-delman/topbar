@@ -1,9 +1,11 @@
-version=12.9.1
+version=12.9.2
 mandatory=0
-exe=https://raw.githubusercontent.com/jesse-delman/topbar/7f98a8142f1aafe2f3492c67acedb8c5a3c1ecb2/TopBar.exe
-sha256=b4726f28d338d9fcbc60d161c72aebec849932a9dbc57d0d4574dea5f470c49e
-sig=6e1bb47852f232b7b193f289d02c98230e25e4e4e0f053229d4e8a8f7c40e78765f256d36a97691a61773735ca158c625fec204608e6c0abe449bb678586aa88
-notes=Widgets: they stay on the desktop again, never above your apps and never disappearing
+exe=https://raw.githubusercontent.com/jesse-delman/topbar/0c4bcda38fe548f7b044db88ae87b716b8775a10/TopBar.exe
+sha256=1abc87fbcd03506d198ef479d12554599e8d4d1d62dca874649ba6a404642a54
+sig=1e8f6deb662068ba52d067bf50c1e11aacf65b050de356e1f2cfa036a35644675e8eb6f94cb8601c12e76d68634d702c596edb77c263a1d0b23f39fbb1cc1f04
+notes=Light: fixed solid mode, smoother animations, simpler controls and new scenes
+new=fixed solid mode, smoother animations, simpler controls and new scenes
+n2=12.9.2|fixed solid mode, smoother animations, simpler controls and new scenes
 new=they stay on the desktop again, never above your apps and never disappearing
 n2=12.9.1|they stay on the desktop again, never above your apps and never disappearing
 new=Clean-slate translucent glass Phone Link app with new icon, lossless files, clipboard, and PC remote
