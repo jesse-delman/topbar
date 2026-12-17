@@ -1,9 +1,11 @@
-version=12.9.2
+version=12.9.3
 mandatory=0
-exe=https://raw.githubusercontent.com/jesse-delman/topbar/0c4bcda38fe548f7b044db88ae87b716b8775a10/TopBar.exe
-sha256=1abc87fbcd03506d198ef479d12554599e8d4d1d62dca874649ba6a404642a54
-sig=1e8f6deb662068ba52d067bf50c1e11aacf65b050de356e1f2cfa036a35644675e8eb6f94cb8601c12e76d68634d702c596edb77c263a1d0b23f39fbb1cc1f04
-notes=Light: fixed solid mode, smoother animations, simpler controls and new scenes
+exe=https://raw.githubusercontent.com/jesse-delman/topbar/b9cb9d172d16f1137df5282a9dbc6ab2221584c0/TopBar.exe
+sha256=f95b70d262178bdc5bde220ced7db35014e0b9ca881aab9b19319b5bdae14287
+sig=3c4908629b054f78d3c15befd62da024de6c34875548ac405542a108fd8596a2753a4116eb02a0828df49a95bd3284b3fe05d3f67aa9262c23ce965a6fbd16b2
+notes=Light: removed ring light and redesigned with TopBar glass controls
+new=removed ring light and redesigned with TopBar glass controls
+n2=12.9.3|removed ring light and redesigned with TopBar glass controls
 new=fixed solid mode, smoother animations, simpler controls and new scenes
 n2=12.9.2|fixed solid mode, smoother animations, simpler controls and new scenes
 new=they stay on the desktop again, never above your apps and never disappearing
