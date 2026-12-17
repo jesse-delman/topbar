@@ -1,9 +1,11 @@
-version=12.9.3
+version=12.9.4
 mandatory=0
-exe=https://raw.githubusercontent.com/jesse-delman/topbar/b9cb9d172d16f1137df5282a9dbc6ab2221584c0/TopBar.exe
-sha256=f95b70d262178bdc5bde220ced7db35014e0b9ca881aab9b19319b5bdae14287
-sig=3c4908629b054f78d3c15befd62da024de6c34875548ac405542a108fd8596a2753a4116eb02a0828df49a95bd3284b3fe05d3f67aa9262c23ce965a6fbd16b2
-notes=Light: removed ring light and redesigned with TopBar glass controls
+exe=https://raw.githubusercontent.com/jesse-delman/topbar/4448e9a3f8ca69616f121966bafe45bbfb035cc9/TopBar.exe
+sha256=9000ced4bd70374e4bc1d293770b0d7bd0b431dadf4b60fee7904edb3da033dc
+sig=596b2edac4fac9831cc62bffe62557aab96585168fb324c7e564793d03d7fb82eeb55af25bb874135b7c11749f228dcd65ea03f535ef86f3aa5a64f3c6a7f02f
+notes=Light: fixed tabs, smooth gradients, vibrant color dots, fullscreen Alt-Tab, and updates restore windows in place
+new=fixed tabs, smooth gradients, vibrant color dots, fullscreen Alt-Tab, and updates restore windows in place
+n2=12.9.4|fixed tabs, smooth gradients, vibrant color dots, fullscreen Alt-Tab, and updates restore windows in place
 new=removed ring light and redesigned with TopBar glass controls
 n2=12.9.3|removed ring light and redesigned with TopBar glass controls
 new=fixed solid mode, smoother animations, simpler controls and new scenes
