@@ -1,9 +1,11 @@
-version=12.9.5
+version=12.9.6
 mandatory=0
-exe=https://raw.githubusercontent.com/jesse-delman/topbar/ac8aeea7a379e07b8e503fdd2dcf10fa7147b6c6/TopBar.exe
-sha256=a78cad03025a92519cb6e96dba9105a73cbe0beba4b50db28146c63d7bb0badb
-sig=088c2f3f858babba11eda2c721e5033e7a6db67e36c84413e0da7264883decb6e6ab30e68fdf3bb1980d6ef26c78d935def30318993f529238a345f806d79d48
-notes=Light: GPU scenes at full refresh rate, Scene Creator, cleaner glass UI, new icon, and fixed fullscreen snapping
+exe=https://raw.githubusercontent.com/jesse-delman/topbar/13149218c820f592a86f274d6e4a06a72127bd99/TopBar.exe
+sha256=900cfc5962153a655a225faf0e848f33ace0dd2c6a82547b474c18e01e7df324
+sig=f30e71dd2bfacb53f47d554146a8eb989a5f74cec73a1776423b381b8175fa9efc5ca50734ca9deaae0ffb831a497000dabf100c26b597857173e890aa1c4616
+notes=Light: brought back the original smooth scene styles in full native GPU quality
+new=brought back the original smooth scene styles in full native GPU quality
+n2=12.9.6|brought back the original smooth scene styles in full native GPU quality
 new=GPU scenes at full refresh rate, Scene Creator, cleaner glass UI, new icon, and fixed fullscreen snapping
 n2=12.9.5|GPU scenes at full refresh rate, Scene Creator, cleaner glass UI, new icon, and fixed fullscreen snapping
 new=fixed tabs, smooth gradients, vibrant color dots, fullscreen Alt-Tab, and updates restore windows in place
