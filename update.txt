@@ -1,9 +1,11 @@
-version=12.9.9
+version=12.9.10
 mandatory=0
-exe=https://raw.githubusercontent.com/jesse-delman/topbar/2d5ca9912f972006bd853aea032f8a3bb2ed5e90/TopBar.exe
-sha256=5d3cf74f0ee0a70658b10bce2f28c0bba45c0ef004cbd982f17f06636ccf455a
-sig=e040cacebf97f490ba0b62aacb70810cd45b6b2df27ac355aefae11289f646283a02f1945a57364d70747054b1e590e4c64872d8d6377529207edbbac4383541
-notes=Cleaned up Convert UI, capped audio bitrate to source, added output folder buttons, new Convert and Audio Recorder icons, and overhauled TopBar notifications with stacks and smooth scroll.
+exe=https://raw.githubusercontent.com/jesse-delman/topbar/6532648094c582612dc8f62d7aed971f001e60a2/TopBar.exe
+sha256=a670ac0a51b1481eecc1a15a40dbbf1c820131168b55c61d5d02cdc51cdfb55b
+sig=d658faac5f8bbc4f842333b9696601fffec022f6afc688d5d31f8c29e7d5e1626560b3d75985f62167ebea23020596f3e1088aea436663d431a089620a9ca643
+notes=Added universal file opener for all file types. Fixed opening files launching Settings. Redesigned Audio Recorder with simple controls. Fixed virtual mic delay and quality. Grouped What's New.
+new=Added universal file opener for all file types. Fixed opening files launching Settings. Redesigned Audio Recorder with simple controls. Fixed virtual mic delay and quality. Grouped What's New.
+n2=12.9.10|Added universal file opener for all file types. Fixed opening files launching Settings. Redesigned Audio Recorder with simple controls. Fixed virtual mic delay and quality. Grouped What's New.
 new=Cleaned up Convert UI, capped audio bitrate to source, added output folder buttons, new Convert and Audio Recorder icons, and overhauled TopBar notifications with stacks and smooth scroll.
 n2=12.9.9|Cleaned up Convert UI, capped audio bitrate to source, added output folder buttons, new Convert and Audio Recorder icons, and overhauled TopBar notifications with stacks and smooth scroll.
 new=Fixed taskbar notification badges staying stuck at 1. Made Spotlight one clean full-width bar and sped it up. Fixed corner rounding on the photo/sound widget.
