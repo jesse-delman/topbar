@@ -1,9 +1,11 @@
-version=12.9.13
+version=12.9.14
 mandatory=0
-exe=https://raw.githubusercontent.com/jesse-delman/topbar/ca3e1c16817a415b2e8c4c685d9bff18499b0291/TopBar.exe
-sha256=be74e46575a2dc5263e2c5e62d6f29a9dcc9a71626520b2747d4ff8cc7cf3b9a
-sig=0b9c015eb3d13b7cddea979669d2a74e03e7749eeb687b2caa09a230c3e13860f38df505e1052dc7b6ac46c0bd4c7d329f4355b3579e2546bdf33a442617fce4
-notes=Simplified WAV and switched Audio Recorder format picker to a dropdown. Added a Voice Memos style recordings list with waveform playback, trim, rename, copy/share, Preview, and delete.
+exe=https://raw.githubusercontent.com/jesse-delman/topbar/ba16eeecec45d243c0af97475bc96c1ed5d51ca9/TopBar.exe
+sha256=492ad430c48604da8ffaabfd2361b1b952862dc81bb29010aad52ed28bb9d96b
+sig=a151ec394588619a5f589150df2f4e02d192274e4e0d23706a0229412ae71ac1ac486eab429db10304feac8bcdd3eb553bc2099742e3efec30c29cf54c23caf4
+notes=Switched Preview video playback to Windows hardware Media Engine for smooth zero-stutter playback with pitch-preserved speed and cached glass UI.
+new=Switched Preview video playback to Windows hardware Media Engine for smooth zero-stutter playback with pitch-preserved speed and cached glass UI.
+n2=12.9.14|Switched Preview video playback to Windows hardware Media Engine for smooth zero-stutter playback with pitch-preserved speed and cached glass UI.
 new=Simplified WAV and switched Audio Recorder format picker to a dropdown. Added a Voice Memos style recordings list with waveform playback, trim, rename, copy/share, Preview, and delete.
 n2=12.9.13|Simplified WAV and switched Audio Recorder format picker to a dropdown. Added a Voice Memos style recordings list with waveform playback, trim, rename, copy/share, Preview, and delete.
 new=Added inline video playback with synced audio in Preview. Added draggable audio waveform player. Upgraded images, PDFs, and video to full quality. Added full Windows metadata Inspector.
