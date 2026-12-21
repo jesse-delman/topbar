@@ -1,9 +1,11 @@
-version=12.9.14
+version=12.9.15
 mandatory=0
-exe=https://raw.githubusercontent.com/jesse-delman/topbar/ba16eeecec45d243c0af97475bc96c1ed5d51ca9/TopBar.exe
-sha256=492ad430c48604da8ffaabfd2361b1b952862dc81bb29010aad52ed28bb9d96b
-sig=a151ec394588619a5f589150df2f4e02d192274e4e0d23706a0229412ae71ac1ac486eab429db10304feac8bcdd3eb553bc2099742e3efec30c29cf54c23caf4
-notes=Switched Preview video playback to Windows hardware Media Engine for smooth zero-stutter playback with pitch-preserved speed and cached glass UI.
+exe=https://raw.githubusercontent.com/jesse-delman/topbar/386216d4a216134532def5b71e7de86968012e8d/TopBar.exe
+sha256=b8621404b8020a42a6867d5200290cbdafe18777b040cea6303e02a8125a0273
+sig=c85c4807663581ce3cd98c480834b9a96094172f829ff4346fd6e01288dc6b40b928ac612306d741d7523bdeaf122c3351763b26dafcf454df832f56fe8c0aa7
+notes=Fixed M4A waveform and playback in Audio Recorder. Added smooth 120Hz animations, reversible non-destructive trim and untrim, right-click menus, and F2/keyboard shortcuts.
+new=Fixed M4A waveform and playback in Audio Recorder. Added smooth 120Hz animations, reversible non-destructive trim and untrim, right-click menus, and F2/keyboard shortcuts.
+n2=12.9.15|Fixed M4A waveform and playback in Audio Recorder. Added smooth 120Hz animations, reversible non-destructive trim and untrim, right-click menus, and F2/keyboard shortcuts.
 new=Switched Preview video playback to Windows hardware Media Engine for smooth zero-stutter playback with pitch-preserved speed and cached glass UI.
 n2=12.9.14|Switched Preview video playback to Windows hardware Media Engine for smooth zero-stutter playback with pitch-preserved speed and cached glass UI.
 new=Simplified WAV and switched Audio Recorder format picker to a dropdown. Added a Voice Memos style recordings list with waveform playback, trim, rename, copy/share, Preview, and delete.
