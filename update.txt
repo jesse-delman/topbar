@@ -1,9 +1,11 @@
-version=12.9.6
+version=12.9.7
 mandatory=0
-exe=https://raw.githubusercontent.com/jesse-delman/topbar/13149218c820f592a86f274d6e4a06a72127bd99/TopBar.exe
-sha256=900cfc5962153a655a225faf0e848f33ace0dd2c6a82547b474c18e01e7df324
-sig=f30e71dd2bfacb53f47d554146a8eb989a5f74cec73a1776423b381b8175fa9efc5ca50734ca9deaae0ffb831a497000dabf100c26b597857173e890aa1c4616
-notes=Light: brought back the original smooth scene styles in full native GPU quality
+exe=https://raw.githubusercontent.com/jesse-delman/topbar/98083aae783eeae687c6372853c3a6fb001a64ab/TopBar.exe
+sha256=f313022995c35164401ac7c56d3ed6cc91d19df759286c97aefc6fdb4bee5e7c
+sig=39d6b32a8d56a2773f87eacdd7418f1638d918b1c6cf69fef181ee7ef2ee7dfa9d26e043ebf167747512922016a8241a075292b042e9eebd1d53555a494984a9
+notes=Split Compress and Convert into 2 simple apps. Added Audio Recorder with live waveform and multi-format export. Fixed Hear Myself noise suppression for your real mic. Fixed crash and error bugs.
+new=Split Compress and Convert into 2 simple apps. Added Audio Recorder with live waveform and multi-format export. Fixed Hear Myself noise suppression for your real mic. Fixed crash and error bugs.
+n2=12.9.7|Split Compress and Convert into 2 simple apps. Added Audio Recorder with live waveform and multi-format export. Fixed Hear Myself noise suppression for your real mic. Fixed crash and error bugs.
 new=brought back the original smooth scene styles in full native GPU quality
 n2=12.9.6|brought back the original smooth scene styles in full native GPU quality
 new=GPU scenes at full refresh rate, Scene Creator, cleaner glass UI, new icon, and fixed fullscreen snapping
