@@ -1,9 +1,11 @@
-version=12.9.10
+version=12.9.11
 mandatory=0
-exe=https://raw.githubusercontent.com/jesse-delman/topbar/6532648094c582612dc8f62d7aed971f001e60a2/TopBar.exe
-sha256=a670ac0a51b1481eecc1a15a40dbbf1c820131168b55c61d5d02cdc51cdfb55b
-sig=d658faac5f8bbc4f842333b9696601fffec022f6afc688d5d31f8c29e7d5e1626560b3d75985f62167ebea23020596f3e1088aea436663d431a089620a9ca643
-notes=Added universal file opener for all file types. Fixed opening files launching Settings. Redesigned Audio Recorder with simple controls. Fixed virtual mic delay and quality. Grouped What's New.
+exe=https://raw.githubusercontent.com/jesse-delman/topbar/75c93c7492a790443085451790bf719c24fe144f/TopBar.exe
+sha256=a1260dc78a8e2ea9b07ca50d937706d396123a499e1d1ebb8de2640ac8e6700b
+sig=4558d96f710c91905a303f5200b726fc2ce76826841443e49745044d2e336e7d2a73ede58dae857507589ffd2a30bb572476eace38d85820ae6eaab19fcd5602
+notes=Added Preview app like macOS Preview with PDF pages, thumbnails, markup, color adjust, zoom, crop, search, and inspector. Fixed files opening in Convert instead of Preview.
+new=Added Preview app like macOS Preview with PDF pages, thumbnails, markup, color adjust, zoom, crop, search, and inspector. Fixed files opening in Convert instead of Preview.
+n2=12.9.11|Added Preview app like macOS Preview with PDF pages, thumbnails, markup, color adjust, zoom, crop, search, and inspector. Fixed files opening in Convert instead of Preview.
 new=Added universal file opener for all file types. Fixed opening files launching Settings. Redesigned Audio Recorder with simple controls. Fixed virtual mic delay and quality. Grouped What's New.
 n2=12.9.10|Added universal file opener for all file types. Fixed opening files launching Settings. Redesigned Audio Recorder with simple controls. Fixed virtual mic delay and quality. Grouped What's New.
 new=Cleaned up Convert UI, capped audio bitrate to source, added output folder buttons, new Convert and Audio Recorder icons, and overhauled TopBar notifications with stacks and smooth scroll.
