@@ -1,9 +1,11 @@
-version=12.9.11
+version=12.9.12
 mandatory=0
-exe=https://raw.githubusercontent.com/jesse-delman/topbar/75c93c7492a790443085451790bf719c24fe144f/TopBar.exe
-sha256=a1260dc78a8e2ea9b07ca50d937706d396123a499e1d1ebb8de2640ac8e6700b
-sig=4558d96f710c91905a303f5200b726fc2ce76826841443e49745044d2e336e7d2a73ede58dae857507589ffd2a30bb572476eace38d85820ae6eaab19fcd5602
-notes=Added Preview app like macOS Preview with PDF pages, thumbnails, markup, color adjust, zoom, crop, search, and inspector. Fixed files opening in Convert instead of Preview.
+exe=https://raw.githubusercontent.com/jesse-delman/topbar/4c8972bd44063b98b863bf7163cc9daad45dc5ab/TopBar.exe
+sha256=956c481fe70637517e73269f5db28862a0ef1ed33121409ddfa6b6f369a927fd
+sig=6700d2c47c611e9df26a6454635df29c26ba3e4485b07b499e25705c3f45e530f1146c1a79844e6dd836dbc52babba8eaa9ef5a60fdf0f3381d667a0d14a987b
+notes=Added inline video playback with synced audio in Preview. Added draggable audio waveform player. Upgraded images, PDFs, and video to full quality. Added full Windows metadata Inspector.
+new=Added inline video playback with synced audio in Preview. Added draggable audio waveform player. Upgraded images, PDFs, and video to full quality. Added full Windows metadata Inspector.
+n2=12.9.12|Added inline video playback with synced audio in Preview. Added draggable audio waveform player. Upgraded images, PDFs, and video to full quality. Added full Windows metadata Inspector.
 new=Added Preview app like macOS Preview with PDF pages, thumbnails, markup, color adjust, zoom, crop, search, and inspector. Fixed files opening in Convert instead of Preview.
 n2=12.9.11|Added Preview app like macOS Preview with PDF pages, thumbnails, markup, color adjust, zoom, crop, search, and inspector. Fixed files opening in Convert instead of Preview.
 new=Added universal file opener for all file types. Fixed opening files launching Settings. Redesigned Audio Recorder with simple controls. Fixed virtual mic delay and quality. Grouped What's New.
