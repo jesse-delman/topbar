@@ -1,9 +1,11 @@
-version=12.9.8
+version=12.9.9
 mandatory=0
-exe=https://raw.githubusercontent.com/jesse-delman/topbar/b4b770894509de79a0d7cd5470838d4a8003b599/TopBar.exe
-sha256=78620c3bef6d134c0016968b9944002d2ed9ee1ebacb21878152d8b22eb2d7bd
-sig=8080c24b5623475178e825a20065bf9b2959cb7165add3344d5b0f3d6934fc313681907955b96612dd4e5290d6b74b441fa28e116ad8aa93f57dce0b5d456595
-notes=Fixed taskbar notification badges staying stuck at 1. Made Spotlight one clean full-width bar and sped it up. Fixed corner rounding on the photo/sound widget.
+exe=https://raw.githubusercontent.com/jesse-delman/topbar/2d5ca9912f972006bd853aea032f8a3bb2ed5e90/TopBar.exe
+sha256=5d3cf74f0ee0a70658b10bce2f28c0bba45c0ef004cbd982f17f06636ccf455a
+sig=e040cacebf97f490ba0b62aacb70810cd45b6b2df27ac355aefae11289f646283a02f1945a57364d70747054b1e590e4c64872d8d6377529207edbbac4383541
+notes=Cleaned up Convert UI, capped audio bitrate to source, added output folder buttons, new Convert and Audio Recorder icons, and overhauled TopBar notifications with stacks and smooth scroll.
+new=Cleaned up Convert UI, capped audio bitrate to source, added output folder buttons, new Convert and Audio Recorder icons, and overhauled TopBar notifications with stacks and smooth scroll.
+n2=12.9.9|Cleaned up Convert UI, capped audio bitrate to source, added output folder buttons, new Convert and Audio Recorder icons, and overhauled TopBar notifications with stacks and smooth scroll.
 new=Fixed taskbar notification badges staying stuck at 1. Made Spotlight one clean full-width bar and sped it up. Fixed corner rounding on the photo/sound widget.
 n2=12.9.8|Fixed taskbar notification badges staying stuck at 1. Made Spotlight one clean full-width bar and sped it up. Fixed corner rounding on the photo/sound widget.
 new=Split Compress and Convert into 2 simple apps. Added Audio Recorder with live waveform and multi-format export. Fixed Hear Myself noise suppression for your real mic. Fixed crash and error bugs.
