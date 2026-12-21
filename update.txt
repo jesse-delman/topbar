@@ -1,9 +1,11 @@
-version=12.9.16
+version=12.9.17
 mandatory=0
-exe=https://raw.githubusercontent.com/jesse-delman/topbar/2ef0226a4c8129cd4b2f820d62b17daee20fdb74/TopBar.exe
-sha256=bf6b4ab3856eca2d7194afc1a682f25ab2cd9508b490cf9b100d911d772b34aa
-sig=1f3d9df254853dbec5c1bff5d06ff9a6c98e049cf673df5bfc590647ea2f83594cd658f2bb28c7db48b6b90b1eb50d89c4d6e7b8efd3bf94ca2bfe4f2e413ee1
-notes=Removed rundll32, hidden tar subprocess, and random-hex app copy names to prevent Defender false positives, and added automatic pre-ship Defender scan gate.
+exe=https://raw.githubusercontent.com/jesse-delman/topbar/6be469e9d1beb95128d942246d353165331a6def/TopBar.exe
+sha256=95ccb3aa0b1b1b88b0c77ed05b67b02162e0e408caa61a05a5e507642689a65c
+sig=43ceb441518a3c9bc11308eddf6672096a7547253096687eab05e5dd122c0edec5d18b51f5dcffce6ee441c384f35962c9f22d9d3418bee8462540e9cd7ae512
+notes=Added TopBar Uninstaller in Spotlight with reason picker, Skip, confirmation, and safe Test Uninstaller in Developer Tools.
+new=Added TopBar Uninstaller in Spotlight with reason picker, Skip, confirmation, and safe Test Uninstaller in Developer Tools.
+n2=12.9.17|Added TopBar Uninstaller in Spotlight with reason picker, Skip, confirmation, and safe Test Uninstaller in Developer Tools.
 new=Removed rundll32, hidden tar subprocess, and random-hex app copy names to prevent Defender false positives, and added automatic pre-ship Defender scan gate.
 n2=12.9.16|Removed rundll32, hidden tar subprocess, and random-hex app copy names to prevent Defender false positives, and added automatic pre-ship Defender scan gate.
 new=Fixed M4A waveform and playback in Audio Recorder. Added smooth 120Hz animations, reversible non-destructive trim and untrim, right-click menus, and F2/keyboard shortcuts.
