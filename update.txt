@@ -1,9 +1,11 @@
-version=12.9.12
+version=12.9.13
 mandatory=0
-exe=https://raw.githubusercontent.com/jesse-delman/topbar/4c8972bd44063b98b863bf7163cc9daad45dc5ab/TopBar.exe
-sha256=956c481fe70637517e73269f5db28862a0ef1ed33121409ddfa6b6f369a927fd
-sig=6700d2c47c611e9df26a6454635df29c26ba3e4485b07b499e25705c3f45e530f1146c1a79844e6dd836dbc52babba8eaa9ef5a60fdf0f3381d667a0d14a987b
-notes=Added inline video playback with synced audio in Preview. Added draggable audio waveform player. Upgraded images, PDFs, and video to full quality. Added full Windows metadata Inspector.
+exe=https://raw.githubusercontent.com/jesse-delman/topbar/ca3e1c16817a415b2e8c4c685d9bff18499b0291/TopBar.exe
+sha256=be74e46575a2dc5263e2c5e62d6f29a9dcc9a71626520b2747d4ff8cc7cf3b9a
+sig=0b9c015eb3d13b7cddea979669d2a74e03e7749eeb687b2caa09a230c3e13860f38df505e1052dc7b6ac46c0bd4c7d329f4355b3579e2546bdf33a442617fce4
+notes=Simplified WAV and switched Audio Recorder format picker to a dropdown. Added a Voice Memos style recordings list with waveform playback, trim, rename, copy/share, Preview, and delete.
+new=Simplified WAV and switched Audio Recorder format picker to a dropdown. Added a Voice Memos style recordings list with waveform playback, trim, rename, copy/share, Preview, and delete.
+n2=12.9.13|Simplified WAV and switched Audio Recorder format picker to a dropdown. Added a Voice Memos style recordings list with waveform playback, trim, rename, copy/share, Preview, and delete.
 new=Added inline video playback with synced audio in Preview. Added draggable audio waveform player. Upgraded images, PDFs, and video to full quality. Added full Windows metadata Inspector.
 n2=12.9.12|Added inline video playback with synced audio in Preview. Added draggable audio waveform player. Upgraded images, PDFs, and video to full quality. Added full Windows metadata Inspector.
 new=Added Preview app like macOS Preview with PDF pages, thumbnails, markup, color adjust, zoom, crop, search, and inspector. Fixed files opening in Convert instead of Preview.
