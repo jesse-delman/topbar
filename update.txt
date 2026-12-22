@@ -1,9 +1,11 @@
-version=12.9.17
+version=12.9.18
 mandatory=0
-exe=https://raw.githubusercontent.com/jesse-delman/topbar/6be469e9d1beb95128d942246d353165331a6def/TopBar.exe
-sha256=95ccb3aa0b1b1b88b0c77ed05b67b02162e0e408caa61a05a5e507642689a65c
-sig=43ceb441518a3c9bc11308eddf6672096a7547253096687eab05e5dd122c0edec5d18b51f5dcffce6ee441c384f35962c9f22d9d3418bee8462540e9cd7ae512
-notes=Added TopBar Uninstaller in Spotlight with reason picker, Skip, confirmation, and safe Test Uninstaller in Developer Tools.
+exe=https://raw.githubusercontent.com/jesse-delman/topbar/cb41bf97ec6a10e19b8e1878cc5387f198857028/TopBar.exe
+sha256=d15e9d1f1f3922d88b0aeaebd538dd7e38510593fb817aad1dd0956e413cadf5
+sig=113e202bd54af856fe36429ac924d7955e56f7e12559118b17cd56b05ccd7c9257d14c6470d73b720a59756ea270b876b05e091477e374ebac480be217194aeb
+notes=Replaced Audio Recorder buttons with hover-tooltip icons, removed Preview, fixed right-click menus, Show in Folder, Copy wording, format picker, top window line, and cut VB-Cable latency.
+new=Replaced Audio Recorder buttons with hover-tooltip icons, removed Preview, fixed right-click menus, Show in Folder, Copy wording, format picker, top window line, and cut VB-Cable latency.
+n2=12.9.18|Replaced Audio Recorder buttons with hover-tooltip icons, removed Preview, fixed right-click menus, Show in Folder, Copy wording, format picker, top window line, and cut VB-Cable latency.
 new=Added TopBar Uninstaller in Spotlight with reason picker, Skip, confirmation, and safe Test Uninstaller in Developer Tools.
 n2=12.9.17|Added TopBar Uninstaller in Spotlight with reason picker, Skip, confirmation, and safe Test Uninstaller in Developer Tools.
 new=Removed rundll32, hidden tar subprocess, and random-hex app copy names to prevent Defender false positives, and added automatic pre-ship Defender scan gate.
