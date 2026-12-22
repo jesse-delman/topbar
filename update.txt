@@ -1,9 +1,11 @@
-version=12.9.21
+version=12.9.22
 mandatory=0
-exe=https://raw.githubusercontent.com/jesse-delman/topbar/c8674946c7d773dbb40fac365fd9e1b3e3863d80/TopBar.exe
-sha256=2a6c8a6d1ae092a396bed904f8182b06f367d3574f62d96899e19c8315426f70
-sig=c5b6b82e5d5495da88071ae968d0f4043e8e813be79e81bd85a6358fec7b543170098c885b5875f11b92f92fbc29aa87e1b2f6858aea6d46abf0b956615c723b
-notes=Clips has a simpler, tidier window, and your clip key now saves clips during full sessions too
+exe=https://raw.githubusercontent.com/jesse-delman/topbar/c04fb7eb71ddfe060712d7a7f349568d7c181aa2/TopBar.exe
+sha256=114912fe22dda3cb54d4136033978a2e626fbf41e788732475398e83bfd519fc
+sig=95de5a007737138066d2eb14c37a9b8c254eb024d42afb2470e0ae1ade9358b83f1c0af05e9c7997c54ddc1763b2c6dc70da49feeef3f24ed0f765c32481e7f8
+notes=Updates: Every app that changed now has its own section in Whats New. The update notice grows to fit its text instead of shrinking it
+new=Every app that changed now has its own section in Whats New. The update notice grows to fit its text instead of shrinking it
+n2=12.9.22|Every app that changed now has its own section in Whats New. The update notice grows to fit its text instead of shrinking it
 new=Clips has a simpler, tidier window, and your clip key now saves clips during full sessions too
 n2=12.9.21|Clips has a simpler, tidier window, and your clip key now saves clips during full sessions too
 new=Text Editor is easier to read, with colored headings, code and bullets and more room between lines
