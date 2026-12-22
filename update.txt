@@ -1,9 +1,11 @@
-version=12.9.20
+version=12.9.21
 mandatory=0
-exe=https://raw.githubusercontent.com/jesse-delman/topbar/bc26cd56d87a31aae20a94d600ef590c3dc2efcf/TopBar.exe
-sha256=ac3129927dceef5919e13077f2005c372a59b6e88705e45b1d11a66a61ccbfb2
-sig=f1dcd2bf648c0a8948aa916e1ee9772e98bedc0494d938ba0cc5123a882c4c19db383fe61e48cd10bb1173b5668853a501071011ec51eb900fa945f8e4335fc9
-notes=Text Editor is easier to read, with colored headings, code and bullets and more room between lines
+exe=https://raw.githubusercontent.com/jesse-delman/topbar/c8674946c7d773dbb40fac365fd9e1b3e3863d80/TopBar.exe
+sha256=2a6c8a6d1ae092a396bed904f8182b06f367d3574f62d96899e19c8315426f70
+sig=c5b6b82e5d5495da88071ae968d0f4043e8e813be79e81bd85a6358fec7b543170098c885b5875f11b92f92fbc29aa87e1b2f6858aea6d46abf0b956615c723b
+notes=Clips has a simpler, tidier window, and your clip key now saves clips during full sessions too
+new=Clips has a simpler, tidier window, and your clip key now saves clips during full sessions too
+n2=12.9.21|Clips has a simpler, tidier window, and your clip key now saves clips during full sessions too
 new=Text Editor is easier to read, with colored headings, code and bullets and more room between lines
 n2=12.9.20|Text Editor is easier to read, with colored headings, code and bullets and more room between lines
 new=Clips no longer lose footage and keep your settings, plus taskbar colors, soundboard stars and your own sounds
