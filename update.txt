@@ -1,9 +1,11 @@
-version=12.9.22
+version=12.9.23
 mandatory=0
-exe=https://raw.githubusercontent.com/jesse-delman/topbar/c04fb7eb71ddfe060712d7a7f349568d7c181aa2/TopBar.exe
-sha256=114912fe22dda3cb54d4136033978a2e626fbf41e788732475398e83bfd519fc
-sig=95de5a007737138066d2eb14c37a9b8c254eb024d42afb2470e0ae1ade9358b83f1c0af05e9c7997c54ddc1763b2c6dc70da49feeef3f24ed0f765c32481e7f8
-notes=Updates: Every app that changed now has its own section in Whats New. The update notice grows to fit its text instead of shrinking it
+exe=https://raw.githubusercontent.com/jesse-delman/topbar/6909a723e26b17eed45f32369e731ce0791319d1/TopBar.exe
+sha256=42778023c3bb730106142a68f26fc2ac60515ae188e8b4c30d30921983620653
+sig=6e9f3c21ade9c3f78c8130f8dcd5e74327e42ad6788bb8cdc1313a94f395ae2145fd294fbafa0f492c66c4e3cb6aa59f05105bac6a24d0597179a54061c83b43
+notes=Glass: The glass behind every window now stays smooth while you drag it. It is also sharper when the glass is turned up
+new=The glass behind every window now stays smooth while you drag it. It is also sharper when the glass is turned up
+n2=12.9.23|The glass behind every window now stays smooth while you drag it. It is also sharper when the glass is turned up
 new=Every app that changed now has its own section in Whats New. The update notice grows to fit its text instead of shrinking it
 n2=12.9.22|Every app that changed now has its own section in Whats New. The update notice grows to fit its text instead of shrinking it
 new=Clips has a simpler, tidier window, and your clip key now saves clips during full sessions too
