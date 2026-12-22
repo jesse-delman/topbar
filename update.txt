@@ -1,9 +1,11 @@
-version=12.9.26
+version=12.9.27
 mandatory=0
-exe=https://raw.githubusercontent.com/jesse-delman/topbar/2aad059e0d99cbf2530988e1cc75a4b7575da00f/TopBar.exe
-sha256=3c67c59d2ebd7bc81906fa906a6e9c64b334691dd5f3d963ba96361804c44648
-sig=b0dba0d31929eccc2ec716ab6efb25e2abe6efa08dad880358c3d35d79782628f7c320aeb159bcefe4388cd953520933dbf233fbbd0e975a992213add206bb1a
-notes=Clips: Brand new look with one simple colorful settings page. You can type any clip length or storage limit. Pick your microphone right inside the app. Your videos folder is made for you; Notifications: Back to the size and shape they had before
+exe=https://raw.githubusercontent.com/jesse-delman/topbar/8dde01e0264e3e0e5ab6f59a67726083ffa07c10/TopBar.exe
+sha256=1f7580459c167a7c97031aadc4bfc4166acbc5ec21f1ed8a365e999ec61d251f
+sig=ecf45b64e9136d58833171678a8cf7e9278b6d7c8f67d4eb6cd5b43af3b42204de854a7558bb47907e613f8e5401d582cd057cb5fd32acb29e89dd3d59a3c38f
+notes=Search: Type plans like lunch Friday at noon to add them to your calendar. Fixed the side panel showing 0 under a right answer
+new=Type plans like lunch Friday at noon to add them to your calendar. Fixed the side panel showing 0 under a right answer
+n2=12.9.27|Type plans like lunch Friday at noon to add them to your calendar. Fixed the side panel showing 0 under a right answer
 new=Brand new look with one simple colorful settings page. You can type any clip length or storage limit. Pick your microphone right inside the app. Your videos folder is made for you
 n2=12.9.26|Brand new look with one simple colorful settings page. You can type any clip length or storage limit. Pick your microphone right inside the app. Your videos folder is made for you
 new=Back to the size and shape they had before
