@@ -1,9 +1,11 @@
-version=12.9.18
+version=12.9.19
 mandatory=0
-exe=https://raw.githubusercontent.com/jesse-delman/topbar/cb41bf97ec6a10e19b8e1878cc5387f198857028/TopBar.exe
-sha256=d15e9d1f1f3922d88b0aeaebd538dd7e38510593fb817aad1dd0956e413cadf5
-sig=113e202bd54af856fe36429ac924d7955e56f7e12559118b17cd56b05ccd7c9257d14c6470d73b720a59756ea270b876b05e091477e374ebac480be217194aeb
-notes=Replaced Audio Recorder buttons with hover-tooltip icons, removed Preview, fixed right-click menus, Show in Folder, Copy wording, format picker, top window line, and cut VB-Cable latency.
+exe=https://raw.githubusercontent.com/jesse-delman/topbar/ee2e03905c937cd7fa27a320d0c6cf3c3099b743/TopBar.exe
+sha256=7fdd7928275d949298911f26ea9a2e9cc8d5b8aeed8539e0489826b72e0ed9ef
+sig=e2c1b1bb5f93d2ed0f2cb3875c25f54f77cfb31b56c8f8472bc2ef80458c1dda3ae87947c60577eea38f6e3c76910f704a27698c33d85fff875b4fcd7c29ccd1
+notes=Clips no longer lose footage and keep your settings, plus taskbar colors, soundboard stars and your own sounds
+new=Clips no longer lose footage and keep your settings, plus taskbar colors, soundboard stars and your own sounds
+n2=12.9.19|Clips no longer lose footage and keep your settings, plus taskbar colors, soundboard stars and your own sounds
 new=Replaced Audio Recorder buttons with hover-tooltip icons, removed Preview, fixed right-click menus, Show in Folder, Copy wording, format picker, top window line, and cut VB-Cable latency.
 n2=12.9.18|Replaced Audio Recorder buttons with hover-tooltip icons, removed Preview, fixed right-click menus, Show in Folder, Copy wording, format picker, top window line, and cut VB-Cable latency.
 new=Added TopBar Uninstaller in Spotlight with reason picker, Skip, confirmation, and safe Test Uninstaller in Developer Tools.
