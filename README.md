@@ -12,15 +12,22 @@
 
 <p align="center">
   <picture>
-    <source type="image/avif" srcset="assets/page/search.avif">
-    <img src="assets/page/search.webp" width="100%" alt="TopBar on a Windows desktop. Search turns 20 miles into 32.19 km, then adds eggs to the grocery list in a note.">
+    <source type="image/avif" srcset="assets/page/meet.avif">
+    <img src="assets/page/meet.webp" width="100%" alt="Meet TopBar. Type into Search to convert miles, plan a dinner, add eggs to a note or start a timer. Then a look at the calendar, reminders, clock, calculator, screenshots, screen recorder, weather, ambient sounds and widgets. No AI assistant, no account, no ads.">
   </picture>
 </p>
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/page/fast-dark.webp">
-    <img src="assets/page/fast-light.webp" width="100%" alt="Blink. It’s open. Time to open: Clock, Sounds, Calendar, Reminders and Game clips 0.01 seconds, Calculator 0.02, Screen recorder 0.06.">
+    <source media="(prefers-color-scheme: dark)" srcset="assets/page/speed-dark.webp">
+    <img src="assets/page/speed-light.webp" width="100%" alt="Blink. It’s open. Time to open: Calendar, Reminders and Clock 0.01 seconds, Calculator and Screen recorder 0.02, Screenshots 0.04.">
+  </picture>
+</p>
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/page/noai-dark.webp">
+    <img src="assets/page/noai-light.webp" width="100%" alt="No AI assistant. Just math. No chatbot, no guessing. Search runs on clear rules, right on your PC. Same question, same answer, every time.">
   </picture>
 </p>
 
@@ -76,21 +83,37 @@ Press <b>Alt + Space</b> to open Search. Type what you want, like <b>calculator<
 </details>
 
 <details>
+<summary><b>Does it use AI?</b></summary>
+<br>
+There’s no AI assistant and no chatbot. Search, reminders and everything you type run on plain rules and math. Guitar Tabs is the one exception: it uses sound recognition to turn a song into notes, and it does that on your PC.
+</details>
+
+<details>
 <summary><b>Is it private?</b></summary>
 <br>
-Yes. TopBar runs on your PC. It has no servers and no accounts, and your files, notes and passwords stay with you. It does send anonymous usage numbers, but never your files, names or anything you type.
+Yes. TopBar runs on your PC. There are no accounts and no tracking, and your files, notes and passwords stay with you. It only goes online for things that need it, like the weather, updates, looking up a fact you asked for, or feedback you choose to send.
 </details>
 
 <details>
 <summary><b>How do I update or remove it?</b></summary>
 <br>
-It updates by itself. To remove it, press <b>Alt + Space</b>, type <b>uninstall</b> and press <b>Enter</b>. TopBar’s own uninstaller does the rest.
+It updates by itself while you’re away from your PC. You can turn that off in Settings. To remove it, press <b>Alt + Space</b>, type <b>uninstall</b> and press <b>Enter</b>. TopBar’s own uninstaller does the rest.
 </details>
 
 <details>
 <summary><b>Where do the numbers come from?</b></summary>
 <br>
-Speed was measured on an everyday Windows 11 PC with TopBar already running. Size is the downloads of Adobe Acrobat Reader, Power Automate, GOG Galaxy, Lively Wallpaper, OBS Studio, Medal, ShareX, Paint.NET, MuseScore, Todoist, Flow Launcher, Notion Calendar, Audacity and HandBrake added together.
+<b>Speed</b>
+<ul>
+  <li>Measured from the click to the window on screen, with TopBar already running.</li>
+  <li>The PC: AMD Ryzen 5 7430U, 16 GB of memory, Windows 11.</li>
+  <li>It has no graphics card, only the basic graphics built into the processor.</li>
+</ul>
+<b>Size</b>
+<ul>
+  <li>TopBar is one 13 MB download.</li>
+  <li>The 14 apps are the downloads of Adobe Acrobat Reader, Power Automate, GOG Galaxy, Lively Wallpaper, OBS Studio, Medal, ShareX, Paint.NET, MuseScore, Todoist, Flow Launcher, Notion Calendar, Audacity and HandBrake added together.</li>
+</ul>
 </details>
 
 <details>
