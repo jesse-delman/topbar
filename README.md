@@ -10,12 +10,17 @@
   <br><sub>Free. For Windows 10 and 11.</sub>
 </p>
 
-<p align="center"><img src="assets/page/desktop.webp" width="100%" alt="TopBar on a Windows desktop, with Search answering timer 10 min, 20 miles in km and lunch friday at noon as they are typed."></p>
+<p align="center">
+  <picture>
+    <source type="image/avif" srcset="assets/page/search.avif">
+    <img src="assets/page/search.webp" width="100%" alt="TopBar on a Windows desktop. Search turns 20 miles into 32.19 km, then adds eggs to the grocery list in a note.">
+  </picture>
+</p>
 
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="assets/page/fast-dark.webp">
-    <img src="assets/page/fast-light.webp" width="100%" alt="Blink. It’s open. Time to open: Clock, Sounds, Calendar, Reminders and Game clips 0.01 seconds, Calculator 0.02, Screen recorder 0.06. A quick blink takes 0.10.">
+    <img src="assets/page/fast-light.webp" width="100%" alt="Blink. It’s open. Time to open: Clock, Sounds, Calendar, Reminders and Game clips 0.01 seconds, Calculator 0.02, Screen recorder 0.06.">
   </picture>
 </p>
 
@@ -40,7 +45,12 @@
   </picture>
 </p>
 
-<p align="center"><img src="assets/page/game.webp" width="100%" alt="Moments from Minecraft, Grand Theft Auto V, Dark Souls III, Hogwarts Legacy and Fallout 4."></p>
+<p align="center">
+  <picture>
+    <source type="image/avif" srcset="assets/page/games.avif">
+    <img src="assets/page/games.webp" width="100%" alt="Moments from Hogwarts Legacy, Grand Theft Auto V and Fallout 4.">
+  </picture>
+</p>
 
 <br>
 
@@ -60,39 +70,35 @@ Yes. TopBar is a free, independent app, so Windows doesn’t know it yet. Choose
 </details>
 
 <details>
-<summary><b>How do I start?</b></summary>
+<summary><b>How do I open things?</b></summary>
 <br>
-Press <b>Alt + Space</b> and type what you want.
+Press <b>Alt + Space</b> to open Search. Type what you want, like <b>calculator</b>, <b>timer 10 min</b> or <b>20 miles in km</b>, and press <b>Enter</b>.
 </details>
 
 <details>
 <summary><b>Is it private?</b></summary>
 <br>
-Your files, passwords and what you type stay on your PC. TopBar only sends anonymous usage numbers, and feedback when you press Send. Weather, wallpapers and updates use the internet.
+Yes. TopBar runs on your PC. It has no servers and no accounts, and your files, notes and passwords stay with you. It does send anonymous usage numbers, but never your files, names or anything you type.
 </details>
 
 <details>
 <summary><b>How do I update or remove it?</b></summary>
 <br>
-It updates by itself. To remove it, quit TopBar and delete <code>TopBar.exe</code>. Your settings are in <code>%APPDATA%\TopBar</code>.
+It updates by itself. To remove it, press <b>Alt + Space</b>, type <b>uninstall</b> and press <b>Enter</b>. TopBar’s own uninstaller does the rest.
 </details>
 
 <details>
 <summary><b>Where do the numbers come from?</b></summary>
 <br>
-Measured in December 2026 on an everyday PC (Ryzen 5 7430U, 16 GB memory, Windows 11).
-<ul>
-  <li><b>Speed:</b> from the click to seeing the window, with TopBar running. The very first time after starting your PC takes a little longer, up to 0.2 seconds.</li>
-  <li><b>Size:</b> the Windows downloads of Adobe Acrobat Reader, Power Automate, GOG Galaxy, Lively Wallpaper, OBS Studio, Medal, ShareX, Paint.NET, MuseScore, Todoist, Flow Launcher, Notion Calendar, Audacity and HandBrake. They’re good apps, and some do more than TopBar does.</li>
-</ul>
+Speed was measured on an everyday Windows 11 PC with TopBar already running. Size is the downloads of Adobe Acrobat Reader, Power Automate, GOG Galaxy, Lively Wallpaper, OBS Studio, Medal, ShareX, Paint.NET, MuseScore, Todoist, Flow Launcher, Notion Calendar, Audacity and HandBrake added together.
 </details>
 
 <details>
 <summary><b>Credits</b></summary>
 <br>
 <ul>
-  <li>Game footage, shortened and cropped: <a href="https://commons.wikimedia.org/wiki/File:Minecraft_Trails_and_Tales_Update.webm">Minecraft</a> by Xbox MENA, <a href="https://commons.wikimedia.org/wiki/File:Dark_Souls_III_The_Ringed_City_DLC_Gameplay_Video_.webm">Dark Souls III</a> by Bandai Namco Entertainment America, <a href="https://commons.wikimedia.org/wiki/File:Fighting_wizards_in_Hogwarts_Legacy.webm">Hogwarts Legacy</a> by Hogwarts Legacy and <a href="https://commons.wikimedia.org/wiki/File:Fallout_4_gameplay_clip.webm">Fallout 4</a> by Xbox México (all <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>). Grand Theft Auto V was recorded with TopBar. The games belong to their owners, who aren’t connected to TopBar.</li>
-  <li>Mountain photo: <a href="https://commons.wikimedia.org/wiki/File:Rainier20200906.jpg">Mount Rainier</a> by Caleb Riston (CC0).</li>
+  <li>Game footage, shortened and cropped: <a href="https://commons.wikimedia.org/wiki/File:Fighting_wizards_in_Hogwarts_Legacy.webm">Hogwarts Legacy</a> by Hogwarts Legacy and <a href="https://commons.wikimedia.org/wiki/File:Fallout_4_gameplay_clip.webm">Fallout 4</a> by Xbox México (both <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>). Grand Theft Auto V was recorded with TopBar. The games belong to their owners, who aren’t connected to TopBar.</li>
+  <li>Mountain photo, turned black and white: <a href="https://commons.wikimedia.org/wiki/File:Rainier20200906.jpg">Mount Rainier</a> by Caleb Riston (CC0).</li>
   <li>TopBar uses <a href="https://rsms.me/inter/">Inter</a> (SIL Open Font License 1.1), <a href="https://github.com/spotify/basic-pitch">Basic Pitch</a> by Spotify (Apache License 2.0) and Demucs. Wallpapers come from <a href="https://wallhaven.cc">Wallhaven</a>, Bing and your own Wallpaper Engine library. Clock Store skins belong to their authors.</li>
 </ul>
 </details>
