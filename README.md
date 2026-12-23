@@ -8,12 +8,17 @@
 <p align="center">
   <a href="https://github.com/jesse-delman/topbar/releases/latest/download/TopBar.exe"><img src="assets/page/download.webp" width="240" alt="Download TopBar for Windows"></a>
   <br><sub>Free. For Windows 10 and 11.</sub>
+  <br><br>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/jesse-delman/topbar/stats/downloads-dark.svg">
+    <img src="https://raw.githubusercontent.com/jesse-delman/topbar/stats/downloads-light.svg" height="24" alt="Number of downloads">
+  </picture>
 </p>
 
 <p align="center">
   <picture>
     <source type="image/avif" srcset="assets/page/meet.avif">
-    <img src="assets/page/meet.webp" width="100%" alt="Meet TopBar. In Spotlight you convert miles, check the time in Tokyo, work out a tip, count the days until Christmas, plan a dinner, add eggs to a note and start a timer. Then a look at the calendar, clock, calculator, screenshots, screen recorder, weather, ambient sounds and widgets. No account, no ads.">
+    <img src="assets/page/meet.webp" width="100%" alt="Meet TopBar. Spotlight converts miles, tells the time in Tokyo, plans a dinner, adds eggs to a note and starts a timer. In the menu bar the song changes, one app gets quieter and the calendar opens. A shake of the mouse opens Send Feedback, where all kinds of requests, problems and questions are typed. Ask for anything. Report anything.">
   </picture>
 </p>
 
@@ -27,7 +32,7 @@
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="assets/page/spotlight-dark.webp">
-    <img src="assets/page/spotlight-light.webp" width="100%" alt="Spotlight. Just ask. Press Alt + Space and type it the way you’d say it: 20 miles in km, 15% tip on 84, time in tokyo, dinner with sam friday 7pm, remind me to call mom at 6pm, add eggs to my note, timer 10 min, volume 30 or password. It also opens your apps, files and settings.">
+    <img src="assets/page/spotlight-light.webp" width="100%" alt="Spotlight. Just ask. No AI is used. Press Alt + Space and type it the way you’d say it: 20 miles in km, 15% tip on 84, time in tokyo, dinner with sam friday 7pm, remind me to call mom at 6pm, add eggs to my note, timer 10 min, volume 30 or password. It also opens your apps, files and settings.">
   </picture>
 </p>
 
