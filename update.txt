@@ -1,9 +1,11 @@
-version=12.9.28
+version=12.9.29
 mandatory=0
-exe=https://raw.githubusercontent.com/jesse-delman/topbar/ee8a87ed556d69c51b7a1b778c79da848e932fc4/TopBar.exe
-sha256=d411c4c55e6a9e1159b69210c709ae7b6a3dbc9316154b2a74a90d20e486ad58
-sig=ac9689f4b9ce6aaf348d3d3e5fe4ce842b2a7f10fbc78af0699bbadf99e5e719ff3d3132e083fb33ea3f3db01b6f7ddc025a55fa32ec1820c27fe5615a92a530
-notes=Security: shared looks and widgets can only use their own files. Phone Link only answers devices on your own network
+exe=https://raw.githubusercontent.com/jesse-delman/topbar/115eda236c1de1cec13d1b2835e5a05288f5bf39/TopBar.exe
+sha256=b8aa90a0f6092439bd920a79c57aa4a8cffcce02208b361aecc6150817076151
+sig=a3f09bbbc21fbfe358b5f3f1323022a3129b9e11935971575ea9e909b41d4e9839ad4e8d6396bd24988573be628b8b030c93145fcf73c99ff4ad5e0b283939cb
+notes=Search: adding to your note now goes into the note on your desktop
+new=adding to your note now goes into the note on your desktop
+n2=12.9.29|adding to your note now goes into the note on your desktop
 new=shared looks and widgets can only use their own files. Phone Link only answers devices on your own network
 n2=12.9.28|shared looks and widgets can only use their own files. Phone Link only answers devices on your own network
 new=Type plans like lunch Friday at noon to add them to your calendar. Fixed the side panel showing 0 under a right answer
