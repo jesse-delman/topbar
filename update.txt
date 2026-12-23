@@ -1,9 +1,11 @@
-version=12.9.29
+version=12.9.30
 mandatory=0
-exe=https://raw.githubusercontent.com/jesse-delman/topbar/115eda236c1de1cec13d1b2835e5a05288f5bf39/TopBar.exe
-sha256=b8aa90a0f6092439bd920a79c57aa4a8cffcce02208b361aecc6150817076151
-sig=a3f09bbbc21fbfe358b5f3f1323022a3129b9e11935971575ea9e909b41d4e9839ad4e8d6396bd24988573be628b8b030c93145fcf73c99ff4ad5e0b283939cb
-notes=Search: adding to your note now goes into the note on your desktop
+exe=https://raw.githubusercontent.com/jesse-delman/topbar/350580577057cbd1cb0646d4725a01ac68889dce/TopBar.exe
+sha256=96089f9908b3a151f0c47a5e6794c7a9fd01d183f91792cc59cc8fd90bff8ebb
+sig=0a363e6a1c70af52ec92537a463b3c83b4129b7fa06c2e7fbaee8bb528a2ef40691662d8952424d130e840b1b09a88a5d8911c73e39134b4fe6a1c6a18011210
+notes=Search: clean round corners with no dark squares behind them
+new=clean round corners with no dark squares behind them
+n2=12.9.30|clean round corners with no dark squares behind them
 new=adding to your note now goes into the note on your desktop
 n2=12.9.29|adding to your note now goes into the note on your desktop
 new=shared looks and widgets can only use their own files. Phone Link only answers devices on your own network
