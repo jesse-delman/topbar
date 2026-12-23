@@ -1,9 +1,11 @@
-version=12.9.30
+version=12.9.31
 mandatory=0
-exe=https://raw.githubusercontent.com/jesse-delman/topbar/350580577057cbd1cb0646d4725a01ac68889dce/TopBar.exe
-sha256=96089f9908b3a151f0c47a5e6794c7a9fd01d183f91792cc59cc8fd90bff8ebb
-sig=0a363e6a1c70af52ec92537a463b3c83b4129b7fa06c2e7fbaee8bb528a2ef40691662d8952424d130e840b1b09a88a5d8911c73e39134b4fe6a1c6a18011210
-notes=Search: clean round corners with no dark squares behind them
+exe=https://raw.githubusercontent.com/jesse-delman/topbar/4e8a5e40ed2d168692885890a30b1c869fc5c90d/TopBar.exe
+sha256=7ce4b3d189451566e11357624f369204e7e93805a385ce3bdc6de876fe92b219
+sig=b6127df884465508f3122dfb2422199879cdd13f7e3aa2802729f04a9eea78df53fcccd4b5b23b378bb6294ab5f83797576afa143df2445bab298d422e0dd07f
+notes=Recorder: New window with sliders. The High button works. Pick any window, also minimized ones. The size shown is the real size. Sound and picture line up. Opens three times faster. Mic: Other apps hear you sooner. Game Clips: People hear the game and your voice. New icon.
+new=New window with sliders. The High button works. Pick any window, also minimized ones. The size shown is the real size. Sound and picture line up. Opens three times faster. Mic: Other apps hear you sooner. Game Clips: People hear the game and your voice. New icon.
+n2=12.9.31|New window with sliders. The High button works. Pick any window, also minimized ones. The size shown is the real size. Sound and picture line up. Opens three times faster. Mic: Other apps hear you sooner. Game Clips: People hear the game and your voice. New icon.
 new=clean round corners with no dark squares behind them
 n2=12.9.30|clean round corners with no dark squares behind them
 new=adding to your note now goes into the note on your desktop
