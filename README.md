@@ -13,21 +13,7 @@
 <p align="center">
   <picture>
     <source type="image/avif" srcset="assets/page/meet.avif">
-    <img src="assets/page/meet.webp" width="100%" alt="Meet TopBar. Type into Search to convert miles, plan a dinner, add eggs to a note or start a timer. Then a look at the calendar, reminders, clock, calculator, screenshots, screen recorder, weather, ambient sounds and widgets. No AI assistant, no account, no ads.">
-  </picture>
-</p>
-
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/page/speed-dark.webp">
-    <img src="assets/page/speed-light.webp" width="100%" alt="Blink. It’s open. Time to open: Calendar, Reminders and Clock 0.01 seconds, Calculator and Screen recorder 0.02, Screenshots 0.04.">
-  </picture>
-</p>
-
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/page/noai-dark.webp">
-    <img src="assets/page/noai-light.webp" width="100%" alt="No AI assistant. Just math. No chatbot, no guessing. Search runs on clear rules, right on your PC. Same question, same answer, every time.">
+    <img src="assets/page/meet.webp" width="100%" alt="Meet TopBar. In Spotlight you convert miles, check the time in Tokyo, work out a tip, count the days until Christmas, plan a dinner, add eggs to a note and start a timer. Then a look at the calendar, clock, calculator, screenshots, screen recorder, weather, ambient sounds and widgets. No account, no ads.">
   </picture>
 </p>
 
@@ -35,6 +21,20 @@
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="assets/page/wall-dark.webp">
     <img src="assets/page/wall-light.webp" width="100%" alt="Replaces all of these: calendar, reminders, clock, calculator, widgets, screenshots, PDF reader, text editor, markup, file converter, compressor, live wallpaper, ambient sounds, fill light, voice recorder, mic cleanup, screen recorder, game clips, game library, auto clicker, automations, guitar tabs, tuner and looper.">
+  </picture>
+</p>
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/page/spotlight-dark.webp">
+    <img src="assets/page/spotlight-light.webp" width="100%" alt="Spotlight. Just ask. Press Alt + Space and type it the way you’d say it: 20 miles in km, 15% tip on 84, time in tokyo, dinner with sam friday 7pm, remind me to call mom at 6pm, add eggs to my note, timer 10 min, volume 30 or password. It also opens your apps, files and settings.">
+  </picture>
+</p>
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/page/speed-dark.webp">
+    <img src="assets/page/speed-light.webp" width="100%" alt="Blink. It’s open. Time to open: Calendar, Reminders and Clock 0.01 seconds, Calculator and Screen recorder 0.02, Screenshots 0.04.">
   </picture>
 </p>
 
@@ -55,7 +55,7 @@
 <p align="center">
   <picture>
     <source type="image/avif" srcset="assets/page/games.avif">
-    <img src="assets/page/games.webp" width="100%" alt="Moments from Hogwarts Legacy, Grand Theft Auto V and Fallout 4.">
+    <img src="assets/page/games.webp" width="100%" alt="Moments from Minecraft, SuperTuxKart, Dark Souls III, Fallout 4 and Hogwarts Legacy.">
   </picture>
 </p>
 
@@ -79,13 +79,13 @@ Yes. TopBar is a free, independent app, so Windows doesn’t know it yet. Choose
 <details>
 <summary><b>How do I open things?</b></summary>
 <br>
-Press <b>Alt + Space</b> to open Search. Type what you want, like <b>calculator</b>, <b>timer 10 min</b> or <b>20 miles in km</b>, and press <b>Enter</b>.
+Press <b>Alt + Space</b> to open Spotlight. Type what you want, like <b>calculator</b>, <b>timer 10 min</b> or <b>20 miles in km</b>, and press <b>Enter</b>.
 </details>
 
 <details>
 <summary><b>Does it use AI?</b></summary>
 <br>
-There’s no AI assistant and no chatbot. Search, reminders and everything you type run on plain rules and math. Guitar Tabs is the one exception: it uses sound recognition to turn a song into notes, and it does that on your PC.
+There’s no AI assistant and no chatbot. Search, reminders and everything you type run on plain rules and math.
 </details>
 
 <details>
@@ -120,7 +120,7 @@ It updates by itself while you’re away from your PC. You can turn that off in 
 <summary><b>Credits</b></summary>
 <br>
 <ul>
-  <li>Game footage, shortened and cropped: <a href="https://commons.wikimedia.org/wiki/File:Fighting_wizards_in_Hogwarts_Legacy.webm">Hogwarts Legacy</a> by Hogwarts Legacy and <a href="https://commons.wikimedia.org/wiki/File:Fallout_4_gameplay_clip.webm">Fallout 4</a> by Xbox México (both <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>). Grand Theft Auto V was recorded with TopBar. The games belong to their owners, who aren’t connected to TopBar.</li>
+  <li>Game footage, shortened and cropped: <a href="https://commons.wikimedia.org/wiki/File:Minecraft_Alpha_Gameplay.webm">Minecraft</a> by Xbox México (<a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>), <a href="https://commons.wikimedia.org/wiki/File:Benchmark_SuperTux_Kart_Base_Profile_2025.07.04_-_10.19.10.02.webm">SuperTuxKart</a> by the SuperTuxKart authors (<a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>), <a href="https://commons.wikimedia.org/wiki/File:Dark_Souls_III_The_Ringed_City_DLC_Gameplay_Video_.webm">Dark Souls III</a> by Bandai Namco Entertainment America, <a href="https://commons.wikimedia.org/wiki/File:Fallout_4_gameplay_clip.webm">Fallout 4</a> by Xbox México and <a href="https://commons.wikimedia.org/wiki/File:Fighting_wizards_in_Hogwarts_Legacy.webm">Hogwarts Legacy</a> by Hogwarts Legacy (all three <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>). The finished clip is shared under CC BY-SA 4.0. The games belong to their owners, who aren’t connected to TopBar.</li>
   <li>Mountain photo, turned black and white: <a href="https://commons.wikimedia.org/wiki/File:Rainier20200906.jpg">Mount Rainier</a> by Caleb Riston (CC0).</li>
   <li>TopBar uses <a href="https://rsms.me/inter/">Inter</a> (SIL Open Font License 1.1), <a href="https://github.com/spotify/basic-pitch">Basic Pitch</a> by Spotify (Apache License 2.0) and Demucs. Wallpapers come from <a href="https://wallhaven.cc">Wallhaven</a>, Bing and your own Wallpaper Engine library. Clock Store skins belong to their authors.</li>
 </ul>
