@@ -45,8 +45,8 @@
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/page/size-dark.webp">
-    <img src="assets/page/size-light.webp" width="100%" alt="Tiny. Really. TopBar is a 13 MB download. 14 separate apps are 3.1 GB.">
+    <source media="(prefers-color-scheme: dark)" srcset="assets/page/size-2-dark.webp">
+    <img src="assets/page/size-2-light.webp" width="100%" alt="Tiny. Really. TopBar is a 15 MB download. 14 separate apps are 3.1 GB.">
   </picture>
 </p>
 
@@ -117,7 +117,7 @@ It updates by itself while you’re away from your PC. You can turn that off in 
 <br>
 <b>Size</b>
 <ul>
-  <li>TopBar is one 13 MB download.</li>
+  <li>TopBar is one 15 MB download.</li>
   <li>The 14 apps are only here to compare sizes. They aren’t part of TopBar, and TopBar doesn’t need or use them.</li>
   <li>They are Adobe Acrobat Reader, Power Automate, GOG Galaxy, Lively Wallpaper, OBS Studio, Medal, ShareX, Paint.NET, MuseScore, Todoist, Flow Launcher, Notion Calendar, Audacity and HandBrake. The number is their downloads added together.</li>
 </ul>
