@@ -18,7 +18,7 @@
 <p align="center">
   <picture>
     <source type="image/avif" srcset="assets/page/meet.avif">
-    <img src="assets/page/meet.webp" width="100%" alt="Meet TopBar. Spotlight converts miles, tells the time in Tokyo, plans a dinner, adds eggs to a note and starts a timer. In the menu bar the song changes, one app gets quieter and the calendar opens. A shake of the mouse opens Send Feedback, where all kinds of requests, problems and questions are typed. Ask for anything. Report anything.">
+    <img src="assets/page/meet.webp" width="100%" alt="Meet TopBar. Spotlight turns miles into kilometers, tells the time in Tokyo, puts dinner in the calendar and adds eggs to a note. The song changes and just one app gets quieter from the menu bar. A shake of the mouse opens a small menu, then Send Feedback, where all kinds of requests, problems and questions are typed. Ask for anything. Report anything.">
   </picture>
 </p>
 
@@ -32,14 +32,7 @@
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="assets/page/spotlight-dark.webp">
-    <img src="assets/page/spotlight-light.webp" width="100%" alt="Spotlight. Just ask. No AI is used. Press Alt + Space and type it the way you’d say it: 20 miles in km, 15% tip on 84, time in tokyo, dinner with sam friday 7pm, remind me to call mom at 6pm, add eggs to my note, timer 10 min, volume 30 or password. It also opens your apps, files and settings.">
-  </picture>
-</p>
-
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/page/speed-dark.webp">
-    <img src="assets/page/speed-light.webp" width="100%" alt="Blink. It’s open. Time to open: Calendar, Reminders and Clock 0.01 seconds, Calculator and Screen recorder 0.02, Screenshots 0.04.">
+    <img src="assets/page/spotlight-light.webp" width="100%" alt="Spotlight. Just ask. No AI is used. Press Alt + Space and type it the way you’d say it. It works things out: split $120 by 4 with 20% tip, if i drive 200 miles at 65 mph how long, time in tokyo. It gets things done: dinner with sam friday 7pm, we are out of bread, put my windows side by side, my screen is too bright. It knows your PC: which app is using the most memory, newest file in downloads, make everything i copied uppercase. Capable of anything and everything.">
   </picture>
 </p>
 
@@ -47,6 +40,13 @@
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="assets/page/size-dark.webp">
     <img src="assets/page/size-light.webp" width="100%" alt="Tiny. Really. TopBar is a 13 MB download. 14 separate apps are 3.1 GB.">
+  </picture>
+</p>
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/page/memory-dark.webp">
+    <img src="assets/page/memory-light.webp" width="100%" alt="Light on memory, too. All of TopBar with that app open, next to an app that only does the one job. Text editor: 88 MB, VS Code 715 MB. Game clips: 169 MB, Medal 600 MB. Live wallpaper: 245 MB, Lively Wallpaper 800 MB. Notes: 84 MB, Obsidian 239 MB.">
   </picture>
 </p>
 
@@ -60,7 +60,7 @@
 <p align="center">
   <picture>
     <source type="image/avif" srcset="assets/page/games.avif">
-    <img src="assets/page/games.webp" width="100%" alt="Moments from Minecraft, SuperTuxKart, Dark Souls III, Fallout 4 and Hogwarts Legacy.">
+    <img src="assets/page/games.webp" width="100%" alt="Fast moments from Grand Theft Auto V, Bodycam, Forza Horizon 6, Minecraft, The Last of Us Part I, Red Dead Redemption 2 and Call of Duty: Modern Warfare 4.">
   </picture>
 </p>
 
@@ -108,16 +108,19 @@ It updates by itself while you’re away from your PC. You can turn that off in 
 <details>
 <summary><b>Where do the numbers come from?</b></summary>
 <br>
-<b>Speed</b>
-<ul>
-  <li>Measured from the click to the window on screen, with TopBar already running.</li>
-  <li>The PC: AMD Ryzen 5 7430U, 16 GB of memory, Windows 11.</li>
-  <li>It has no graphics card, only the basic graphics built into the processor.</li>
-</ul>
 <b>Size</b>
 <ul>
   <li>TopBar is one 13 MB download.</li>
   <li>The 14 apps are the downloads of Adobe Acrobat Reader, Power Automate, GOG Galaxy, Lively Wallpaper, OBS Studio, Medal, ShareX, Paint.NET, MuseScore, Todoist, Flow Launcher, Notion Calendar, Audacity and HandBrake added together.</li>
+</ul>
+<b>Memory</b>
+<ul>
+  <li>TopBar’s numbers are the whole app while it does that job, measured on an AMD Ryzen 5 7430U with 16 GB of memory and Windows 11.</li>
+  <li>Game clips is measured with TopBar’s screen recorder at 1080p and 60 frames a second, which captures the same way. Live wallpaper is measured while playing a 4K video.</li>
+  <li>VS Code and Obsidian were measured on the same PC, open with one file and left to settle.</li>
+  <li>Medal is what <a href="https://support.medal.tv/support/discussions/topics/48000566594">Medal’s own team</a> says it uses.</li>
+  <li>Lively Wallpaper is <a href="https://www.windowscentral.com/software-apps/wallpaper-engine-vs-lively-wallpaper">Windows Central’s test</a> with a YouTube video. With a simple rain wallpaper it used 246 MB.</li>
+  <li>Yours will differ a little, depending on your PC and what you have open.</li>
 </ul>
 </details>
 
@@ -125,7 +128,7 @@ It updates by itself while you’re away from your PC. You can turn that off in 
 <summary><b>Credits</b></summary>
 <br>
 <ul>
-  <li>Game footage, shortened and cropped: <a href="https://commons.wikimedia.org/wiki/File:Minecraft_Alpha_Gameplay.webm">Minecraft</a> by Xbox México (<a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>), <a href="https://commons.wikimedia.org/wiki/File:Benchmark_SuperTux_Kart_Base_Profile_2025.07.04_-_10.19.10.02.webm">SuperTuxKart</a> by the SuperTuxKart authors (<a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>), <a href="https://commons.wikimedia.org/wiki/File:Dark_Souls_III_The_Ringed_City_DLC_Gameplay_Video_.webm">Dark Souls III</a> by Bandai Namco Entertainment America, <a href="https://commons.wikimedia.org/wiki/File:Fallout_4_gameplay_clip.webm">Fallout 4</a> by Xbox México and <a href="https://commons.wikimedia.org/wiki/File:Fighting_wizards_in_Hogwarts_Legacy.webm">Hogwarts Legacy</a> by Hogwarts Legacy (all three <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>). The finished clip is shared under CC BY-SA 4.0. The games belong to their owners, who aren’t connected to TopBar.</li>
+  <li>Game footage, shortened and cropped, from these videos: “#1 Bedwars Player | Keyboard &amp; Mouse Sounds”, “BODYCAM: Ultra Realistic Graphics &amp; Combat Showcase in 4K (RTX 5090)”, “Forza Horizon 6 - Native 4k Ray Tracing RTX 5090 Graphics!”, “North Korea Invades South Korea - Call of Duty: Modern Warfare 4”, “RDR2 PC - Attacking the Braithwaite Manor”, “The Last of Us: DLSS 5 Gameplay &amp; Cinematics” and “The Unluckiest NPC You’ll Ever See”. The videos and games belong to their owners, who aren’t connected to TopBar.</li>
   <li>Mountain photo, turned black and white: <a href="https://commons.wikimedia.org/wiki/File:Rainier20200906.jpg">Mount Rainier</a> by Caleb Riston (CC0).</li>
   <li>TopBar uses <a href="https://rsms.me/inter/">Inter</a> (SIL Open Font License 1.1), <a href="https://github.com/spotify/basic-pitch">Basic Pitch</a> by Spotify (Apache License 2.0) and Demucs. Wallpapers come from <a href="https://wallhaven.cc">Wallhaven</a>, Bing and your own Wallpaper Engine library. Clock Store skins belong to their authors.</li>
 </ul>
