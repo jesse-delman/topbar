@@ -17,8 +17,8 @@
 
 <p align="center">
   <picture>
-    <source type="image/avif" srcset="assets/page/meet.avif">
-    <img src="assets/page/meet.webp" width="100%" alt="Meet TopBar. Spotlight turns miles into kilometers, tells the time in Tokyo, puts dinner in the calendar and adds eggs to a note. The song changes and just one app gets quieter from the menu bar. A shake of the mouse opens a small menu, then Send Feedback, where all kinds of requests, problems and questions are typed. Ask for anything. Report anything.">
+    <source type="image/avif" srcset="assets/page/film.avif">
+    <img src="assets/page/film.webp" width="100%" alt="Meet TopBar. Spotlight turns miles into kilometers, tells the time in Tokyo, puts dinner in the calendar and adds eggs to a note. The song changes and just one app gets quieter from the menu bar. A shake of the mouse opens a small menu, then Send Feedback, where all kinds of requests, problems and questions are typed. Ask for anything. Report anything.">
   </picture>
 </p>
 
@@ -31,8 +31,8 @@
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/page/spotlight-dark.webp">
-    <img src="assets/page/spotlight-light.webp" width="100%" alt="Spotlight. Just ask. No AI is used. Press Alt + Space and type it the way you’d say it. It works things out: split $120 by 4 with 20% tip, if i drive 200 miles at 65 mph how long, time in tokyo. It gets things done: dinner with sam friday 7pm, we are out of bread, put my windows side by side, my screen is too bright. It knows your PC: which app is using the most memory, newest file in downloads, make everything i copied uppercase. Capable of anything and everything.">
+    <source media="(prefers-color-scheme: dark)" srcset="assets/page/ask-dark.webp">
+    <img src="assets/page/ask-light.webp" width="100%" alt="Spotlight. Just ask. No AI is used. Press Alt + Space and type it the way you’d say it. It works things out: split $120 by 4 with 20% tip, if i drive 200 miles at 65 mph how long, time in tokyo. It gets things done: dinner with sam friday 7pm, we are out of bread, put my windows side by side, my screen is too bright. It knows your PC: which app is using the most memory, newest file in downloads, make everything i copied uppercase. Capable of anything and everything.">
   </picture>
 </p>
 
@@ -59,8 +59,8 @@
 
 <p align="center">
   <picture>
-    <source type="image/avif" srcset="assets/page/games.avif">
-    <img src="assets/page/games.webp" width="100%" alt="Fast moments from Grand Theft Auto V, Bodycam, Forza Horizon 6, Minecraft, The Last of Us Part I, Red Dead Redemption 2 and Call of Duty: Modern Warfare 4.">
+    <source type="image/avif" srcset="assets/page/moments.avif">
+    <img src="assets/page/moments.webp" width="100%" alt="Fast moments from Grand Theft Auto V, Bodycam, Forza Horizon 6, Minecraft, The Last of Us Part I, Red Dead Redemption 2 and Call of Duty: Modern Warfare 4.">
   </picture>
 </p>
 
