@@ -1,9 +1,11 @@
-version=12.9.37
+version=12.9.38
 mandatory=0
-exe=https://raw.githubusercontent.com/jesse-delman/topbar/811c8f126df59de522f55036351c1807a52bad07/TopBar.exe
-sha256=c043bcdc4563c6d53549571584befc53e949ef5fa252ec508783ee77320fafe3
-sig=1866412454f2052e5af17db5e82addb0b7133d00ba7227b0bc111ff72b28bf4a9aa276107e3e46b4537b2256ff1e960d2d71b429bb1f16216cfcb198ddc687f4
-notes=Clips: new library, search, names and icon; Recorder: right-click menu, undo and stretching; Auto Presser: F6 fixed, cleaner; Wallpapers: endless live ones; Widgets: stay when showing the desktop; Search: understands far more; TopBar: uses far less memory
+exe=https://raw.githubusercontent.com/jesse-delman/topbar/8460986258c829ac27bc87917c47f2bd39522e94/TopBar.exe
+sha256=8c493b32608e163217969b9f4b567abd0981eb98a41893b90c22bb92fc5f589e
+sig=692ff34a669a6e1369580545b33a412b85da501f2b2021b906fad2d475ed889c99e6275ea514311eba35568d6069df17082144da79c3229e8a4037b31941b6af
+notes=Search: tell it how you want TopBar and it changes, like make the bar float, put the date in the middle or hide the battery
+new=tell it how you want TopBar and it changes, like make the bar float, put the date in the middle or hide the battery
+n2=12.9.38|tell it how you want TopBar and it changes, like make the bar float, put the date in the middle or hide the battery
 new=new library, search, names and icon
 n2=12.9.37|new library, search, names and icon
 new=right-click menu, undo and stretching
