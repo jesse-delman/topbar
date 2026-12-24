@@ -1,9 +1,11 @@
-version=12.9.41
+version=12.9.42
 mandatory=0
-exe=https://raw.githubusercontent.com/jesse-delman/topbar/be63eb3409479a0559c4996864b40bc19d1c51b1/TopBar.exe
-sha256=67222c537eb6315ee174a779eba501cd78cd1a08df039450d7ecce20eaf57caf
-sig=34190b16569dee0071d7b258938d27d3dd4f792907afdd9214092705f7140d0c43777a89b3bc84b849c5c5d4ca9680e112a1940c6b376a84e39a506e48a10f6f
-notes=Search: put my windows side by side and set a 30 minute timer do what they say again
+exe=https://raw.githubusercontent.com/jesse-delman/topbar/f9ce56e9e1744a92cbd0169ca2a79ab26d5c0b76/TopBar.exe
+sha256=18b00355048df7e5f030dddf54a4e5e0b30ad7b35b5873573b6dd4c261ec940c
+sig=1903e78d37c6a7e6706410a610c4a4bf4193e3353d8e8b167f7e2ee0b3a2541a0d21750308e6f3c5bf7385e006b58ec653a316d863a8410e6ffd67512b97487b
+notes=Preview: new magnifying glass icon that matches the other apps
+new=new magnifying glass icon that matches the other apps
+n2=12.9.42|new magnifying glass icon that matches the other apps
 new=put my windows side by side and set a 30 minute timer do what they say again
 n2=12.9.41|put my windows side by side and set a 30 minute timer do what they say again
 new=weather in the middle of the bar no longer covers its own number
