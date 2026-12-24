@@ -31,8 +31,8 @@
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/page/apps-2-dark.webp">
-    <img src="assets/page/apps-2-light.webp" width="100%" alt="24 apps. One app: Calendar, Reminders, Clock, Calculator, Widgets, Screenshot, Preview, Text Editor, Markup, Convert, Compress, Wallpapers, Background Sounds, Light, Audio Recorder, Mic &amp; Sound, Screen Recorder, Clips, Game Library, Auto Presser, Shortcuts, Guitar Tabs, Tuner and Loop.">
+    <source media="(prefers-color-scheme: dark)" srcset="assets/page/apps-3-dark.webp">
+    <img src="assets/page/apps-3-light.webp" width="100%" alt="24 apps. One app: Calendar, Reminders, Clock, Calculator, Widgets, Screenshot, Preview, Text Editor, Markup, Convert, Compress, Wallpapers, Background Sounds, Light, Audio Recorder, Mic &amp; Sound, Screen Recorder, Clips, Game Library, Auto Presser, Shortcuts, Guitar Tabs, Tuner and Loop.">
   </picture>
 </p>
 
