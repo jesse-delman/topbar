@@ -1,9 +1,11 @@
-version=12.9.40
+version=12.9.41
 mandatory=0
-exe=https://raw.githubusercontent.com/jesse-delman/topbar/5b7633c949a655151542adef538b5a5040383e11/TopBar.exe
-sha256=458e1e0af1766175cfeb8db378217db7f5829a38f9c1f1f53e4182a4097925a8
-sig=bf1bb4ee5831b404275b8dcb87e7309ae181e3e3d01a832aa17d5cfd2b390a777e8d57dcaad978bfd06ca768f33f0f6cbdb101073f81cb161012348b17f3f0b9
-notes=TopBar: weather in the middle of the bar no longer covers its own number; Widgets: the small forecast has more room
+exe=https://raw.githubusercontent.com/jesse-delman/topbar/be63eb3409479a0559c4996864b40bc19d1c51b1/TopBar.exe
+sha256=67222c537eb6315ee174a779eba501cd78cd1a08df039450d7ecce20eaf57caf
+sig=34190b16569dee0071d7b258938d27d3dd4f792907afdd9214092705f7140d0c43777a89b3bc84b849c5c5d4ca9680e112a1940c6b376a84e39a506e48a10f6f
+notes=Search: put my windows side by side and set a 30 minute timer do what they say again
+new=put my windows side by side and set a 30 minute timer do what they say again
+n2=12.9.41|put my windows side by side and set a 30 minute timer do what they say again
 new=weather in the middle of the bar no longer covers its own number
 n2=12.9.40|weather in the middle of the bar no longer covers its own number
 new=the small forecast has more room
