@@ -1,9 +1,11 @@
-version=12.9.35
+version=12.9.36
 mandatory=0
-exe=https://raw.githubusercontent.com/jesse-delman/topbar/7f7c5b73708c0fa93b700ed89085f4267520180c/TopBar.exe
-sha256=0a7d5e4a9e54b9ab2cecb796c1422643c6c8136da9a62d0ccf25d3fe24c004ec
-sig=7123b6c96d4061963885ade39d308e3e5785489e9ce8d386f0273b2bf27b51dda1a93c6dd6f71dbe30dc4e4bfa47c4aefd21bd88d248d5b5bc5788246e131a2e
-notes=TopBar: Over 1,000 new things Search can do, a simpler Clips app, a sharper Recorder that keeps every picture at 120 fps, Preview for more kinds of files, and pictures or videos pasted straight into feedback
+exe=https://raw.githubusercontent.com/jesse-delman/topbar/ae1860de14d8506ca8414cee9b3118aaf208964e/TopBar.exe
+sha256=618d005edda0503c0e71aaceff518ca668969f3d2bbd4167bef6cd4db1d4f903
+sig=05665fecf2c596ea17d48d4bda46a471cb5b21c1690f737ab7ad18ea7523ba40f62165a29994184564e884f01048d831bac5723d8236d21dd9dd1fbd00577d81
+notes=Search: Percent, discount, tip, tax and bill splitting questions now give the right answer however you say them. The time in over 300 cities and countries is now right, with how far ahead or behind you it is
+new=Percent, discount, tip, tax and bill splitting questions now give the right answer however you say them. The time in over 300 cities and countries is now right, with how far ahead or behind you it is
+n2=12.9.36|Percent, discount, tip, tax and bill splitting questions now give the right answer however you say them. The time in over 300 cities and countries is now right, with how far ahead or behind you it is
 new=Over 1,000 new things Search can do, a simpler Clips app, a sharper Recorder that keeps every picture at 120 fps, Preview for more kinds of files, and pictures or videos pasted straight into feedback
 n2=12.9.35|Over 1,000 new things Search can do, a simpler Clips app, a sharper Recorder that keeps every picture at 120 fps, Preview for more kinds of files, and pictures or videos pasted straight into feedback
 new=layers, crop keeps full size, sharp preview, file size slider
