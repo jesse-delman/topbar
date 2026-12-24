@@ -1,9 +1,11 @@
-version=12.9.34
+version=12.9.35
 mandatory=0
-exe=https://raw.githubusercontent.com/jesse-delman/topbar/fe5dfc95c81c8291e6445a276f6ecbd3de2e7f79/TopBar.exe
-sha256=0c790e184663ea3e04d1bf61d04c7c1caae5dac20fc664cb68b935eb1ff74c32
-sig=f89a41fb82ca4ca31fc6eac1f1c766a2929078d2107b61c35b1aaa880ba24d1758116dc772c96e521e70c2c4f52f44e1cbd1f7f31df2f8eb4b315192faa97c6b
-notes=Screen Recorder: layers, crop keeps full size, sharp preview, file size slider; Clips: recycle bin, editor, session timer, new settings; Menus: never pick by accident; Mouse Shake: buttons open menus; Notifications: friends' pictures, click opens the chat, Focus removed
+exe=https://raw.githubusercontent.com/jesse-delman/topbar/7f7c5b73708c0fa93b700ed89085f4267520180c/TopBar.exe
+sha256=0a7d5e4a9e54b9ab2cecb796c1422643c6c8136da9a62d0ccf25d3fe24c004ec
+sig=7123b6c96d4061963885ade39d308e3e5785489e9ce8d386f0273b2bf27b51dda1a93c6dd6f71dbe30dc4e4bfa47c4aefd21bd88d248d5b5bc5788246e131a2e
+notes=TopBar: Over 1,000 new things Search can do, a simpler Clips app, a sharper Recorder that keeps every picture at 120 fps, Preview for more kinds of files, and pictures or videos pasted straight into feedback
+new=Over 1,000 new things Search can do, a simpler Clips app, a sharper Recorder that keeps every picture at 120 fps, Preview for more kinds of files, and pictures or videos pasted straight into feedback
+n2=12.9.35|Over 1,000 new things Search can do, a simpler Clips app, a sharper Recorder that keeps every picture at 120 fps, Preview for more kinds of files, and pictures or videos pasted straight into feedback
 new=layers, crop keeps full size, sharp preview, file size slider
 n2=12.9.34|layers, crop keeps full size, sharp preview, file size slider
 new=recycle bin, editor, session timer, new settings
