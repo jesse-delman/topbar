@@ -17,22 +17,29 @@
 
 <p align="center">
   <picture>
-    <source type="image/avif" srcset="assets/page/film.avif">
-    <img src="assets/page/film.webp" width="100%" alt="Meet TopBar. Spotlight turns miles into kilometers, tells the time in Tokyo, puts dinner in the calendar and adds eggs to a note. The song changes and just one app gets quieter from the menu bar. A shake of the mouse opens a small menu, then Send Feedback, where all kinds of requests, problems and questions are typed. Ask for anything. Report anything.">
+    <source type="image/avif" srcset="assets/page/film-2.avif">
+    <img src="assets/page/film-2.webp" width="100%" alt="Meet TopBar. Typing make the bar an island in Spotlight turns the menu bar into an island. Put the date in the middle does just that, and timer 10 min starts a timer in the bar. Make it yours: six completely different looks. The song changes and just one app gets quieter from the menu bar. A shake of the mouse opens a half circle of buttons, and a feature is asked for. TopBar. It just works. Free for Windows.">
   </picture>
 </p>
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/page/wall-dark.webp">
-    <img src="assets/page/wall-light.webp" width="100%" alt="Replaces all of these: calendar, reminders, clock, calculator, widgets, screenshots, PDF reader, text editor, markup, file converter, compressor, live wallpaper, ambient sounds, fill light, voice recorder, mic cleanup, screen recorder, game clips, game library, auto clicker, automations, guitar tabs, tuner and looper.">
+    <source media="(prefers-color-scheme: dark)" srcset="assets/page/looks-2-dark.webp">
+    <img src="assets/page/looks-2-light.webp" width="100%" alt="Make it yours. The bar, the taskbar, the glass, the widgets, the wallpaper. Change all of it, or none of it. Six desktops that each look completely different.">
   </picture>
 </p>
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/page/ask-dark.webp">
-    <img src="assets/page/ask-light.webp" width="100%" alt="Spotlight. Just ask. No AI is used. Press Alt + Space and type it the way you’d say it. It works things out: split $120 by 4 with 20% tip, if i drive 200 miles at 65 mph how long, time in tokyo. It gets things done: dinner with sam friday 7pm, we are out of bread, put my windows side by side, my screen is too bright. It knows your PC: which app is using the most memory, newest file in downloads, make everything i copied uppercase. Capable of anything and everything.">
+    <source media="(prefers-color-scheme: dark)" srcset="assets/page/apps-2-dark.webp">
+    <img src="assets/page/apps-2-light.webp" width="100%" alt="24 apps. One app: Calendar, Reminders, Clock, Calculator, Widgets, Screenshot, Preview, Text Editor, Markup, Convert, Compress, Wallpapers, Background Sounds, Light, Audio Recorder, Mic &amp; Sound, Screen Recorder, Clips, Game Library, Auto Presser, Shortcuts, Guitar Tabs, Tuner and Loop.">
+  </picture>
+</p>
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/page/ask-2-dark.webp">
+    <img src="assets/page/ask-2-light.webp" width="100%" alt="Spotlight. Just ask. No AI is used. Press Alt + Space and type it the way you’d say it. It changes TopBar: make the bar an island, put the date in the middle, make widgets bigger. It gets things done: dinner with sam friday 7pm, we are out of bread, put my windows side by side. It knows your PC: which app is using the most memory, newest file in downloads. It works things out: split $120 by 4 with 20% tip, if i drive 200 miles at 65 mph how long. It just works.">
   </picture>
 </p>
 
@@ -45,8 +52,8 @@
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/page/memory-dark.webp">
-    <img src="assets/page/memory-light.webp" width="100%" alt="Light on memory, too. All of TopBar with that app open, next to an app that only does the one job. Text editor: 88 MB, VS Code 715 MB. Game clips: 169 MB, Medal 600 MB. Live wallpaper: 245 MB, Lively Wallpaper 800 MB. Notes: 84 MB, Obsidian 239 MB.">
+    <source media="(prefers-color-scheme: dark)" srcset="assets/page/memory-2-dark.webp">
+    <img src="assets/page/memory-2-light.webp" width="100%" alt="Light on memory, too. All of TopBar with that app open, next to an app that does only that job. Text Editor: 22 MB, VS Code 715 MB. Clips: 62 MB, Medal 600 MB. Wallpapers: 17 MB, Lively Wallpaper 800 MB. Screen Recorder: 28 MB, OBS Studio 59 MB. Auto Presser: 21 MB, OP Auto Clicker 12 MB.">
   </picture>
 </p>
 
@@ -59,8 +66,8 @@
 
 <p align="center">
   <picture>
-    <source type="image/avif" srcset="assets/page/moments.avif">
-    <img src="assets/page/moments.webp" width="100%" alt="Fast moments from Grand Theft Auto V, Bodycam, Forza Horizon 6, Minecraft, The Last of Us Part I, Red Dead Redemption 2 and Call of Duty: Modern Warfare 4.">
+    <source type="image/avif" srcset="assets/page/moments-2.avif">
+    <img src="assets/page/moments-2.webp" width="100%" alt="Moments from Grand Theft Auto V, Forza Horizon 6, Minecraft, The Last of Us Part I, Bodycam, Red Dead Redemption 2 and Call of Duty: Modern Warfare 4.">
   </picture>
 </p>
 
@@ -84,7 +91,7 @@ Yes. TopBar is a free, independent app, so Windows doesn’t know it yet. Choose
 <details>
 <summary><b>How do I open things?</b></summary>
 <br>
-Press <b>Alt + Space</b> to open Spotlight. Type what you want, like <b>calculator</b>, <b>timer 10 min</b> or <b>20 miles in km</b>, and press <b>Enter</b>.
+Press <b>Alt + Space</b> to open Spotlight. Type what you want, like <b>calculator</b>, <b>timer 10 min</b> or <b>make the bar an island</b>, and press <b>Enter</b>.
 </details>
 
 <details>
@@ -111,13 +118,17 @@ It updates by itself while you’re away from your PC. You can turn that off in 
 <b>Size</b>
 <ul>
   <li>TopBar is one 13 MB download.</li>
-  <li>The 14 apps are the downloads of Adobe Acrobat Reader, Power Automate, GOG Galaxy, Lively Wallpaper, OBS Studio, Medal, ShareX, Paint.NET, MuseScore, Todoist, Flow Launcher, Notion Calendar, Audacity and HandBrake added together.</li>
+  <li>The 14 apps are only here to compare sizes. They aren’t part of TopBar, and TopBar doesn’t need or use them.</li>
+  <li>They are Adobe Acrobat Reader, Power Automate, GOG Galaxy, Lively Wallpaper, OBS Studio, Medal, ShareX, Paint.NET, MuseScore, Todoist, Flow Launcher, Notion Calendar, Audacity and HandBrake. The number is their downloads added together.</li>
 </ul>
 <b>Memory</b>
 <ul>
-  <li>TopBar’s numbers are the whole app while it does that job, measured on an AMD Ryzen 5 7430U with 16 GB of memory and Windows 11.</li>
-  <li>Game clips is measured with TopBar’s screen recorder at 1080p and 60 frames a second, which captures the same way. Live wallpaper is measured while playing a 4K video.</li>
-  <li>VS Code and Obsidian were measured on the same PC, open with one file and left to settle.</li>
+  <li>The other apps are only here to compare, too. None of them come with TopBar.</li>
+  <li>TopBar’s numbers are the whole app with that one app open, measured on an AMD Ryzen 5 7430U with 16 GB of memory and Windows 11.</li>
+  <li>Clips is measured on a real, busy desktop: keeping the last moments at 1080p and 60 frames a second, with nine widgets and a live wallpaper on.</li>
+  <li>Wallpapers is measured while playing a 4K video.</li>
+  <li>Screen Recorder and OBS Studio are open and ready, not recording yet. While it records at 1080p and 60 frames a second, TopBar uses 88 MB.</li>
+  <li>VS Code, OBS Studio and OP Auto Clicker were measured on the same PC, open and left to settle.</li>
   <li>Medal is what <a href="https://support.medal.tv/support/discussions/topics/48000566594">Medal’s own team</a> says it uses.</li>
   <li>Lively Wallpaper is <a href="https://www.windowscentral.com/software-apps/wallpaper-engine-vs-lively-wallpaper">Windows Central’s test</a> with a YouTube video. With a simple rain wallpaper it used 246 MB.</li>
   <li>Yours will differ a little, depending on your PC and what you have open.</li>
