@@ -1,9 +1,11 @@
-version=12.9.38
+version=12.9.39
 mandatory=0
-exe=https://raw.githubusercontent.com/jesse-delman/topbar/8460986258c829ac27bc87917c47f2bd39522e94/TopBar.exe
-sha256=8c493b32608e163217969b9f4b567abd0981eb98a41893b90c22bb92fc5f589e
-sig=692ff34a669a6e1369580545b33a412b85da501f2b2021b906fad2d475ed889c99e6275ea514311eba35568d6069df17082144da79c3229e8a4037b31941b6af
-notes=Search: tell it how you want TopBar and it changes, like make the bar float, put the date in the middle or hide the battery
+exe=https://raw.githubusercontent.com/jesse-delman/topbar/3add10ee547e8e48ae4c24f26de87f4a72bf7c31/TopBar.exe
+sha256=fb12658c1c1b73aa9a88fa24a37754aac6ec78c53f241594b4172cafba28a55b
+sig=73bd022fc67c950e503912fc9043ea4e20f263ddd2bf7e8741076bbb100e79d37b4d1b20fb0bfc0657801ea5e3609f08ecb442bab7b5b838a3c6ac0a6e049781
+notes=Search: recently opened files always show the right icon, and Search no longer closes TopBar if the file list is not ready
+new=recently opened files always show the right icon, and Search no longer closes TopBar if the file list is not ready
+n2=12.9.39|recently opened files always show the right icon, and Search no longer closes TopBar if the file list is not ready
 new=tell it how you want TopBar and it changes, like make the bar float, put the date in the middle or hide the battery
 n2=12.9.38|tell it how you want TopBar and it changes, like make the bar float, put the date in the middle or hide the battery
 new=new library, search, names and icon
