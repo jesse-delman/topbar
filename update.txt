@@ -1,9 +1,11 @@
-version=12.9.51
+version=12.9.52
 mandatory=0
-exe=https://raw.githubusercontent.com/jesse-delman/topbar/8ec46728db2b293e8588f9b59689c1fdfb5f1550/TopBar.exe
-sha256=dff6898d1da92c793700e9ca470ac23629be83f23f728122a848dbaf8856b57b
-sig=3def01a7a078474b62adcdd7f6f9ab32595a7b660fb95095ef67b8e2c559e0839a27f937dfbbc2ae5a8cf00860dda0f899ff82cd82adeda913aa3faf6c0b2051
-notes=TopBar: Ctrl+Z and Ctrl+Y now work in every app. Bring back deleted alarms, timers, recordings, files and shortcuts. Each window undoes its own things first; Preview: undo colors and turning too; Guitar Tabs: redo
+exe=https://raw.githubusercontent.com/jesse-delman/topbar/80db5dc03e66bc66f0b77a75ec1dfd1a8df42464/TopBar.exe
+sha256=273ec3b0afa04e76a6a920e527270afb4f9dda89564c5aba0b4bc69959e8af87
+sig=afdfe7800bf98dfde22d849d80e2d51c882ece5b3f532415d4cbcff91728af1ea32e8819283fb3d9faac3ca7e1f36d32e8990b9babe0d5710fde9e9dfd257316
+notes=Wallpapers: a playing 4K live wallpaper now takes about 40 MB of memory instead of almost 500, and uses half the processor
+new=a playing 4K live wallpaper now takes about 40 MB of memory instead of almost 500, and uses half the processor
+n2=12.9.52|a playing 4K live wallpaper now takes about 40 MB of memory instead of almost 500, and uses half the processor
 new=Ctrl+Z and Ctrl+Y now work in every app. Bring back deleted alarms, timers, recordings, files and shortcuts. Each window undoes its own things first
 n2=12.9.51|Ctrl+Z and Ctrl+Y now work in every app. Bring back deleted alarms, timers, recordings, files and shortcuts. Each window undoes its own things first
 new=undo colors and turning too
