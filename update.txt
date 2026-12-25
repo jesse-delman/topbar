@@ -1,9 +1,11 @@
-version=12.9.46
+version=12.9.47
 mandatory=0
-exe=https://raw.githubusercontent.com/jesse-delman/topbar/c0be361384507fcb37ddbd82abf142d366b96aa8/TopBar.exe
-sha256=e8f8fb1ad06523cf9036b45ec886d2d391ec6ae6d521132e27e8bde75baf6334
-sig=15fdbdb95049524933e492f7b3aaf0b28607ad7e1d0abada8216f58089da58cd52db046be70fb122f9684c23f1bb2a701c3b4610779c795b7dbceb2d4c9d6b7d
-notes=Glass: always shows what is really behind a window, also when that window is not the one in use or something was on top of it
+exe=https://raw.githubusercontent.com/jesse-delman/topbar/499be0521e05c82be295658f95296a1917914e72/TopBar.exe
+sha256=31dd85ee446b425ba71dd2f23efd302ae00126ed18d2ed2b5aea10da6a41f915
+sig=8510cc89ff145f9298b9fce36d1fa2ae39025d811d22cbdfdd0d68e362f40d10862a62f886e6f5958b3dca1dd8c15017ba6d654f6528a12cb9c3ca74d814c842
+notes=Search: understands far more ways of asking, turns one app up or down without touching the rest, answers what is on today, knows 150 more places, and rolls dice right
+new=understands far more ways of asking, turns one app up or down without touching the rest, answers what is on today, knows 150 more places, and rolls dice right
+n2=12.9.47|understands far more ways of asking, turns one app up or down without touching the rest, answers what is on today, knows 150 more places, and rolls dice right
 new=always shows what is really behind a window, also when that window is not the one in use or something was on top of it
 n2=12.9.46|always shows what is really behind a window, also when that window is not the one in use or something was on top of it
 new=ask about any date in any year, and any sum, percentage, bill, recipe or unit, in your own words
