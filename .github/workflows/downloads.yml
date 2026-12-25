@@ -1,3 +1,4 @@
+# draws the counter and puts it where the page loads it from
 name: Download Counter
 
 on:
