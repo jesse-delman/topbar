@@ -17,8 +17,8 @@
 
 <p align="center">
   <picture>
-    <source type="image/avif" srcset="https://jesse-delman.github.io/topbar/p/film-4.avif">
-    <img src="https://jesse-delman.github.io/topbar/p/film-4.webp" width="100%" alt="Meet TopBar. Typing remind me to call mom at 6pm in Spotlight adds the reminder. Dinner with sam friday 7pm lands in the calendar. Notes sit right on the desktop, and a timer counts down in the menu bar. One key keeps the last moments of a game. The song changes and just one app gets quieter from the menu bar. A shake of the mouse opens a half circle of buttons. Your apps, your weather, your music. Make it yours: six completely different desktops. Ask for a feature. TopBar. It just works.">
+    <source type="image/avif" srcset="https://jesse-delman.github.io/topbar/p/film-5.avif">
+    <img src="https://jesse-delman.github.io/topbar/p/film-5.webp" width="100%" alt="Meet TopBar. Typing remind me to call mom at 6pm in Spotlight adds the reminder. Dinner with sam friday 7pm lands in the calendar. Notes sit right on the desktop, and a timer counts down in the menu bar. One key keeps the last moments of a game. The song changes and just one app gets quieter from the menu bar. A shake of the mouse opens a half circle of buttons. Your apps, your weather, your music. Make it yours: six completely different desktops. Ask for a feature. TopBar. It just works.">
   </picture>
 </p>
 
@@ -45,8 +45,8 @@
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://jesse-delman.github.io/topbar/p/size-3-dark.webp">
-    <img src="https://jesse-delman.github.io/topbar/p/size-3-light.webp" width="100%" alt="Tiny. Really. TopBar is a 16 MB download. 14 separate apps are 3.1 GB.">
+    <source media="(prefers-color-scheme: dark)" srcset="https://jesse-delman.github.io/topbar/p/size-4-dark.webp">
+    <img src="https://jesse-delman.github.io/topbar/p/size-4-light.webp" width="100%" alt="Tiny. Really. TopBar is a 16 MB download. 14 separate apps are 3.1 GB.">
   </picture>
 </p>
 
@@ -66,8 +66,8 @@
 
 <p align="center">
   <picture>
-    <source type="image/avif" srcset="https://jesse-delman.github.io/topbar/p/moments-3.avif">
-    <img src="https://jesse-delman.github.io/topbar/p/moments-3.webp" width="100%" alt="Moments from Grand Theft Auto V, Forza Horizon 6, Minecraft, The Last of Us Part I, Bodycam, Red Dead Redemption 2 and Call of Duty: Modern Warfare 4.">
+    <source type="image/avif" srcset="https://jesse-delman.github.io/topbar/p/moments-4.avif">
+    <img src="https://jesse-delman.github.io/topbar/p/moments-4.webp" width="100%" alt="Moments from Forza Horizon 6, The Last of Us Part I, Call of Duty: Modern Warfare 4, Grand Theft Auto V and Red Dead Redemption 2.">
   </picture>
 </p>
 
@@ -139,7 +139,7 @@ It updates by itself while you’re away from your PC. You can turn that off in 
 <summary><b>Credits</b></summary>
 <br>
 <ul>
-  <li>Game footage, shortened and cropped, from these videos: “#1 Bedwars Player | Keyboard &amp; Mouse Sounds”, “BODYCAM: Ultra Realistic Graphics &amp; Combat Showcase in 4K (RTX 5090)”, “Forza Horizon 6 - Native 4k Ray Tracing RTX 5090 Graphics!”, “North Korea Invades South Korea - Call of Duty: Modern Warfare 4”, “RDR2 PC - Attacking the Braithwaite Manor”, “The Last of Us: DLSS 5 Gameplay &amp; Cinematics” and “The Unluckiest NPC You’ll Ever See”. The videos and games belong to their owners, who aren’t connected to TopBar.</li>
+  <li>Game footage, shortened and cropped, from these videos: “Forza Horizon 6 - Native 4k Ray Tracing RTX 5090 Graphics!”, “North Korea Invades South Korea - Call of Duty: Modern Warfare 4”, “RDR2 PC - Attacking the Braithwaite Manor”, “The Last of Us: DLSS 5 Gameplay &amp; Cinematics” and “The Unluckiest NPC You’ll Ever See”. The videos and games belong to their owners, who aren’t connected to TopBar.</li>
   <li>Mountain photo, turned black and white: <a href="https://commons.wikimedia.org/wiki/File:Rainier20200906.jpg">Mount Rainier</a> by Caleb Riston (CC0).</li>
   <li>TopBar uses <a href="https://rsms.me/inter/">Inter</a> (SIL Open Font License 1.1), <a href="https://github.com/spotify/basic-pitch">Basic Pitch</a> by Spotify (Apache License 2.0) and Demucs. Wallpapers come from <a href="https://wallhaven.cc">Wallhaven</a>, <a href="https://motionbgs.com">MotionBGs</a>, <a href="https://images.nasa.gov">NASA</a>, <a href="https://commons.wikimedia.org">Wikimedia Commons</a>, the <a href="https://archive.org">Internet Archive</a>, Bing and your own Wallpaper Engine library. Clock Store skins belong to their authors.</li>
 </ul>
