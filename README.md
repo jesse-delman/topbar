@@ -17,15 +17,15 @@
 
 <p align="center">
   <picture>
-    <source type="image/avif" srcset="https://jesse-delman.github.io/topbar/p/film-3.avif">
-    <img src="https://jesse-delman.github.io/topbar/p/film-3.webp" width="100%" alt="Meet TopBar. Typing remind me to call mom at 6pm in Spotlight adds the reminder. Dinner with sam friday 7pm lands in the calendar, add eggs to my note adds eggs to the note, 15% tip on 84 answers $12.60, and timer 10 min starts a timer in the menu bar. The song changes and just one app gets quieter from the menu bar. A shake of the mouse opens a half circle of buttons. Your apps, your weather, your music. Make it yours: six completely different desktops. Ask for a feature. TopBar. It just works.">
+    <source type="image/avif" srcset="https://jesse-delman.github.io/topbar/p/film-4.avif">
+    <img src="https://jesse-delman.github.io/topbar/p/film-4.webp" width="100%" alt="Meet TopBar. Typing remind me to call mom at 6pm in Spotlight adds the reminder. Dinner with sam friday 7pm lands in the calendar. Notes sit right on the desktop, and a timer counts down in the menu bar. One key keeps the last moments of a game. The song changes and just one app gets quieter from the menu bar. A shake of the mouse opens a half circle of buttons. Your apps, your weather, your music. Make it yours: six completely different desktops. Ask for a feature. TopBar. It just works.">
   </picture>
 </p>
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://jesse-delman.github.io/topbar/p/looks-3-dark.webp">
-    <img src="https://jesse-delman.github.io/topbar/p/looks-3-light.webp" width="100%" alt="Make it yours. The bar, the taskbar, the glass, the widgets, the wallpaper. Change all of it, or none of it. Six desktops that each look completely different.">
+    <source media="(prefers-color-scheme: dark)" srcset="https://jesse-delman.github.io/topbar/p/looks-4-dark.webp">
+    <img src="https://jesse-delman.github.io/topbar/p/looks-4-light.webp" width="100%" alt="Make it yours. The bar, the taskbar, the glass, the widgets, the wallpaper. Change all of it, or none of it. Six desktops that each look completely different.">
   </picture>
 </p>
 
@@ -52,8 +52,8 @@
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://jesse-delman.github.io/topbar/p/memory-3-dark.webp">
-    <img src="https://jesse-delman.github.io/topbar/p/memory-3-light.webp" width="100%" alt="Barely there. The memory all of TopBar uses while that app works, next to an app that does only that one job. Text Editor, open: 10 MB, VS Code 715 MB. Clips, saving the last 30 seconds: 35 MB, Medal 600 MB. Wallpapers, playing a 4K video: 42 MB, Lively Wallpaper 800 MB. Screen Recorder, recording at 1080p and 60 FPS: 43 MB, OBS Studio 110 MB. Auto Presser, open: 7 MB, OP Auto Clicker 12 MB.">
+    <source media="(prefers-color-scheme: dark)" srcset="https://jesse-delman.github.io/topbar/p/memory-4-dark.webp">
+    <img src="https://jesse-delman.github.io/topbar/p/memory-4-light.webp" width="100%" alt="Barely there. The memory all of TopBar uses while that app works, next to an app that does only that one job. Text Editor, open: 10 MB, VS Code 715 MB. Clips, saving the last 30 seconds: 35 MB, Medal 600 MB. Wallpapers, playing a 4K video: 42 MB, Lively Wallpaper 800 MB. Screen Recorder, recording at 1080p and 60 FPS: 43 MB, OBS Studio 110 MB. Auto Presser, open: 7 MB, OP Auto Clicker 12 MB.">
   </picture>
 </p>
 
