@@ -1,12 +1,12 @@
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/page/title-dark.webp">
-    <img src="assets/page/title-light.webp" width="100%" alt="Everything your PC was missing. Search, widgets, a calendar, notes, screenshots, sounds and much more. All in one small, free app for Windows.">
+    <source media="(prefers-color-scheme: dark)" srcset="https://jesse-delman.github.io/topbar/p/title-3-dark.webp">
+    <img src="https://jesse-delman.github.io/topbar/p/title-3-light.webp" width="100%" alt="Everything your PC was missing. Search, widgets, a calendar, notes, screenshots, sounds and much more. All in one small, free app for Windows.">
   </picture>
 </p>
 
 <p align="center">
-  <a href="https://github.com/jesse-delman/topbar/releases/latest/download/TopBar.exe"><img src="assets/page/download.webp" width="240" alt="Download TopBar for Windows"></a>
+  <a href="https://github.com/jesse-delman/topbar/releases/latest/download/TopBar.exe"><img src="https://jesse-delman.github.io/topbar/p/download-2.webp" width="240" alt="Download TopBar for Windows"></a>
   <br><sub>Free. For Windows 10 and 11.</sub>
   <br><br>
   <picture>
@@ -17,64 +17,64 @@
 
 <p align="center">
   <picture>
-    <source type="image/avif" srcset="assets/page/film-2.avif">
-    <img src="assets/page/film-2.webp" width="100%" alt="Meet TopBar. Typing make the bar an island in Spotlight turns the menu bar into an island. Put the date in the middle does just that, and timer 10 min starts a timer in the bar. Make it yours: six completely different looks. The song changes and just one app gets quieter from the menu bar. A shake of the mouse opens a half circle of buttons, and a feature is asked for. TopBar. It just works. Free for Windows.">
+    <source type="image/avif" srcset="https://jesse-delman.github.io/topbar/p/film-3.avif">
+    <img src="https://jesse-delman.github.io/topbar/p/film-3.webp" width="100%" alt="Meet TopBar. Typing remind me to call mom at 6pm in Spotlight adds the reminder. Dinner with sam friday 7pm lands in the calendar, add eggs to my note adds eggs to the note, 15% tip on 84 answers $12.60, and timer 10 min starts a timer in the menu bar. The song changes and just one app gets quieter from the menu bar. A shake of the mouse opens a half circle of buttons. Your apps, your weather, your music. Make it yours: six completely different desktops. Ask for a feature. TopBar. It just works.">
   </picture>
 </p>
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/page/looks-2-dark.webp">
-    <img src="assets/page/looks-2-light.webp" width="100%" alt="Make it yours. The bar, the taskbar, the glass, the widgets, the wallpaper. Change all of it, or none of it. Six desktops that each look completely different.">
+    <source media="(prefers-color-scheme: dark)" srcset="https://jesse-delman.github.io/topbar/p/looks-3-dark.webp">
+    <img src="https://jesse-delman.github.io/topbar/p/looks-3-light.webp" width="100%" alt="Make it yours. The bar, the taskbar, the glass, the widgets, the wallpaper. Change all of it, or none of it. Six desktops that each look completely different.">
   </picture>
 </p>
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/page/apps-3-dark.webp">
-    <img src="assets/page/apps-3-light.webp" width="100%" alt="24 apps. One app: Calendar, Reminders, Clock, Calculator, Widgets, Screenshot, Preview, Text Editor, Markup, Convert, Compress, Wallpapers, Background Sounds, Light, Audio Recorder, Mic &amp; Sound, Screen Recorder, Clips, Game Library, Auto Presser, Shortcuts, Guitar Tabs, Tuner and Loop.">
+    <source media="(prefers-color-scheme: dark)" srcset="https://jesse-delman.github.io/topbar/p/apps-4-dark.webp">
+    <img src="https://jesse-delman.github.io/topbar/p/apps-4-light.webp" width="100%" alt="24 apps. Built in: Calendar, Reminders, Clock, Calculator, Widgets, Screenshot, Preview, Text Editor, Markup, Convert, Compress, Wallpapers, Background Sounds, Light, Audio Recorder, Mic &amp; Sound, Screen Recorder, Clips, Game Library, Auto Presser, Shortcuts, Guitar Tabs, Tuner and Loop.">
   </picture>
 </p>
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/page/ask-2-dark.webp">
-    <img src="assets/page/ask-2-light.webp" width="100%" alt="Spotlight. Just ask. No AI is used. Press Alt + Space and type it the way you’d say it. It changes TopBar: make the bar an island, put the date in the middle, make widgets bigger. It gets things done: dinner with sam friday 7pm, we are out of bread, put my windows side by side. It knows your PC: which app is using the most memory, newest file in downloads. It works things out: split $120 by 4 with 20% tip, if i drive 200 miles at 65 mph how long. It just works.">
+    <source media="(prefers-color-scheme: dark)" srcset="https://jesse-delman.github.io/topbar/p/ask-3-dark.webp">
+    <img src="https://jesse-delman.github.io/topbar/p/ask-3-light.webp" width="100%" alt="Spotlight. Just ask. No AI is used. Press Alt + Space and type it the way you’d say it. It changes TopBar: make the bar an island, put the date in the middle, make widgets bigger. It gets things done: dinner with sam friday 7pm, we are out of bread, put my windows side by side. It knows your PC: which app is using the most memory, newest file in downloads. It works things out: split $120 by 4 with 20% tip, if i drive 200 miles at 65 mph how long. It just works.">
   </picture>
 </p>
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/page/size-2-dark.webp">
-    <img src="assets/page/size-2-light.webp" width="100%" alt="Tiny. Really. TopBar is a 15 MB download. 14 separate apps are 3.1 GB.">
+    <source media="(prefers-color-scheme: dark)" srcset="https://jesse-delman.github.io/topbar/p/size-3-dark.webp">
+    <img src="https://jesse-delman.github.io/topbar/p/size-3-light.webp" width="100%" alt="Tiny. Really. TopBar is a 16 MB download. 14 separate apps are 3.1 GB.">
   </picture>
 </p>
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/page/memory-2-dark.webp">
-    <img src="assets/page/memory-2-light.webp" width="100%" alt="Light on memory, too. All of TopBar with that app open, next to an app that does only that job. Text Editor: 22 MB, VS Code 715 MB. Clips: 62 MB, Medal 600 MB. Wallpapers: 17 MB, Lively Wallpaper 800 MB. Screen Recorder: 28 MB, OBS Studio 59 MB. Auto Presser: 21 MB, OP Auto Clicker 12 MB.">
+    <source media="(prefers-color-scheme: dark)" srcset="https://jesse-delman.github.io/topbar/p/memory-3-dark.webp">
+    <img src="https://jesse-delman.github.io/topbar/p/memory-3-light.webp" width="100%" alt="Barely there. The memory all of TopBar uses while that app works, next to an app that does only that one job. Text Editor, open: 10 MB, VS Code 715 MB. Clips, saving the last 30 seconds: 35 MB, Medal 600 MB. Wallpapers, playing a 4K video: 42 MB, Lively Wallpaper 800 MB. Screen Recorder, recording at 1080p and 60 FPS: 43 MB, OBS Studio 110 MB. Auto Presser, open: 7 MB, OP Auto Clicker 12 MB.">
   </picture>
 </p>
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/page/clip-dark.webp">
-    <img src="assets/page/clip-light.webp" width="100%" alt="You did that. Keep it. One key saves the last moments of your game.">
+    <source media="(prefers-color-scheme: dark)" srcset="https://jesse-delman.github.io/topbar/p/clip-2-dark.webp">
+    <img src="https://jesse-delman.github.io/topbar/p/clip-2-light.webp" width="100%" alt="You did that. Keep it. One key saves the last moments of your game.">
   </picture>
 </p>
 
 <p align="center">
   <picture>
-    <source type="image/avif" srcset="assets/page/moments-2.avif">
-    <img src="assets/page/moments-2.webp" width="100%" alt="Moments from Grand Theft Auto V, Forza Horizon 6, Minecraft, The Last of Us Part I, Bodycam, Red Dead Redemption 2 and Call of Duty: Modern Warfare 4.">
+    <source type="image/avif" srcset="https://jesse-delman.github.io/topbar/p/moments-3.avif">
+    <img src="https://jesse-delman.github.io/topbar/p/moments-3.webp" width="100%" alt="Moments from Grand Theft Auto V, Forza Horizon 6, Minecraft, The Last of Us Part I, Bodycam, Red Dead Redemption 2 and Call of Duty: Modern Warfare 4.">
   </picture>
 </p>
 
 <br>
 
 <p align="center">
-  <a href="https://github.com/jesse-delman/topbar/releases/latest/download/TopBar.exe"><img src="assets/page/download.webp" width="240" alt="Download TopBar for Windows"></a>
+  <a href="https://github.com/jesse-delman/topbar/releases/latest/download/TopBar.exe"><img src="https://jesse-delman.github.io/topbar/p/download-2.webp" width="240" alt="Download TopBar for Windows"></a>
   <br><sub>Free. For Windows 10 and 11.</sub>
 </p>
 
@@ -117,18 +117,18 @@ It updates by itself while you’re away from your PC. You can turn that off in 
 <br>
 <b>Size</b>
 <ul>
-  <li>TopBar is one 15 MB download.</li>
+  <li>TopBar is one 16 MB download.</li>
   <li>The 14 apps are only here to compare sizes. They aren’t part of TopBar, and TopBar doesn’t need or use them.</li>
   <li>They are Adobe Acrobat Reader, Power Automate, GOG Galaxy, Lively Wallpaper, OBS Studio, Medal, ShareX, Paint.NET, MuseScore, Todoist, Flow Launcher, Notion Calendar, Audacity and HandBrake. The number is their downloads added together.</li>
 </ul>
 <b>Memory</b>
 <ul>
   <li>The other apps are only here to compare, too. None of them come with TopBar.</li>
-  <li>TopBar’s numbers are the whole app with that one app open, measured on an AMD Ryzen 5 7430U with 16 GB of memory and Windows 11.</li>
-  <li>Clips is measured on a real, busy desktop: keeping the last moments at 1080p and 60 frames a second, with nine widgets and a live wallpaper on.</li>
-  <li>Wallpapers is measured while playing a 4K video.</li>
-  <li>Screen Recorder and OBS Studio are open and ready, not recording yet. While it records at 1080p and 60 frames a second, TopBar uses 88 MB.</li>
-  <li>VS Code, OBS Studio and OP Auto Clicker were measured on the same PC, open and left to settle.</li>
+  <li>TopBar’s numbers are the whole app with that one app in use, after it settled for a moment, measured on an AMD Ryzen 5 7430U with 16 GB of memory and Windows 11. More widgets use a little more.</li>
+  <li>Clips is measured while keeping the last 30 seconds of the whole screen at 1080p and 60 frames a second.</li>
+  <li>Wallpapers is measured while playing a 4K video, and includes 37 MB of graphics memory.</li>
+  <li>Screen Recorder and OBS Studio both recorded the same screen at 1080p and 60 frames a second. When a recording starts, TopBar uses about 150 MB for up to half a minute before it settles.</li>
+  <li>VS Code and OP Auto Clicker were measured on the same PC, open and left to settle.</li>
   <li>Medal is what <a href="https://support.medal.tv/support/discussions/topics/48000566594">Medal’s own team</a> says it uses.</li>
   <li>Lively Wallpaper is <a href="https://www.windowscentral.com/software-apps/wallpaper-engine-vs-lively-wallpaper">Windows Central’s test</a> with a YouTube video. With a simple rain wallpaper it used 246 MB.</li>
   <li>Yours will differ a little, depending on your PC and what you have open.</li>
