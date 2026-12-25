@@ -1,9 +1,11 @@
-version=12.9.64
+version=12.9.65
 mandatory=0
-exe=https://raw.githubusercontent.com/jesse-delman/topbar/539213d7e5764d71fe960fb50c4926efb2f1846f/TopBar.exe
-sha256=e94754081a4fbd05bb66042c5d8695ee8334b36eba642c6a5aa3cd23dec5ed7e
-sig=184d0d1973b210983ccfbd662bb079e05f4e777c408d9185d1e071f28addb6734cea04b4784f2dc5e4029f135605c71cb57c59754736465c6751602bc45bfe21
-notes=Taskbar: no more lag when an app blinks for your attention. It pulses for a few seconds, then stays lit without using your processor
+exe=https://raw.githubusercontent.com/jesse-delman/topbar/db4474c8d0b81f1ae14837ab6c6df39ba2197069/TopBar.exe
+sha256=cbf76538d743f8db457db6208d2f452efbf04bd51aa9bbca21b4b510c89b6fca
+sig=65957f97a6ea42c42d3a5df4e73cbef9c7cbace9ed12ddcc1f676b01c0f084a0b31c3b2dfe6d37ef74224122d85ea15a3762779878aa32c6c48be8c319a9e210
+notes=Clips: the editor works like the big video editors now. Press plus to add text, sound, pictures or more video, Ctrl+B to split, right-click a part for volume, speed and more, keyframes on everything, over 100 fonts, all new icons
+new=the editor works like the big video editors now. Press plus to add text, sound, pictures or more video, Ctrl+B to split, right-click a part for volume, speed and more, keyframes on everything, over 100 fonts, all new icons
+n2=12.9.65|the editor works like the big video editors now. Press plus to add text, sound, pictures or more video, Ctrl+B to split, right-click a part for volume, speed and more, keyframes on everything, over 100 fonts, all new icons
 new=no more lag when an app blinks for your attention. It pulses for a few seconds, then stays lit without using your processor
 n2=12.9.64|no more lag when an app blinks for your attention. It pulses for a few seconds, then stays lit without using your processor
 new=starts moving within seconds instead of up to half a minute, and looks sharper
