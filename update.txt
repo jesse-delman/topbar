@@ -1,9 +1,11 @@
-version=12.9.49
+version=12.9.50
 mandatory=0
-exe=https://raw.githubusercontent.com/jesse-delman/topbar/b9dae0be622c5b1c1fd0294ff9954e7944aa9355/TopBar.exe
-sha256=b8d93220dfa656bd470c3ccc288f51e19dfd30ee489998efd977399b37de2ca4
-sig=b9d9ca965ba9c7107fe9b557c5759f6d87f05537932b30cf0a25245854c1c9bca74dbccb8db8aaaf24dab01ab099eec2cd013bb7a5790c4b8a860fe6f757c372
-notes=Screen Recorder: Fill, Fit and Stretch work in every shape. The preview shows the quality you picked. Opens with the whole picture. Save scenes and switch with one click. 48 layers in a list that scrolls. Ctrl+Z and Ctrl+Y for every change. Sound stays in step after a pause
+exe=https://raw.githubusercontent.com/jesse-delman/topbar/07bbe5b677f8ce3c95b4f9c8b1b959e902b3f59e/TopBar.exe
+sha256=4403bf136602371864516ae39c7bd833fa6985f3914cd55e718edfe22aad2bac
+sig=f9e8e4583a244c08f1260f09c646178e70224453002dee1c3b57494ccf0413685bc5527102c3442e61bf5affcce7e1222d375f1d515039b6e0ea0208eb2e9191
+notes=Clips: a new, much easier editor. Trimming follows your mouse and shows the exact picture. Cut out the middle with one click. Ctrl+Z and Ctrl+Y undo and redo everything. The sound wave glides smoothly. Storage shows your whole drive in one colored bar
+new=a new, much easier editor. Trimming follows your mouse and shows the exact picture. Cut out the middle with one click. Ctrl+Z and Ctrl+Y undo and redo everything. The sound wave glides smoothly. Storage shows your whole drive in one colored bar
+n2=12.9.50|a new, much easier editor. Trimming follows your mouse and shows the exact picture. Cut out the middle with one click. Ctrl+Z and Ctrl+Y undo and redo everything. The sound wave glides smoothly. Storage shows your whole drive in one colored bar
 new=Fill, Fit and Stretch work in every shape. The preview shows the quality you picked. Opens with the whole picture. Save scenes and switch with one click. 48 layers in a list that scrolls. Ctrl+Z and Ctrl+Y for every change. Sound stays in step after a pause
 n2=12.9.49|Fill, Fit and Stretch work in every shape. The preview shows the quality you picked. Opens with the whole picture. Save scenes and switch with one click. 48 layers in a list that scrolls. Ctrl+Z and Ctrl+Y for every change. Sound stays in step after a pause
 new=completely new, calm window with big artwork. Home shows what to continue. A page for every game with play time, clips and settings. Search forgives typos. Collections, just drag a game in. Undo and redo. Your play time, covers and favorites stay
