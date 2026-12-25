@@ -1,9 +1,11 @@
-version=12.9.66
+version=12.9.67
 mandatory=0
-exe=https://raw.githubusercontent.com/jesse-delman/topbar/9b40843ba3af40f563f514b776f3451cbee3a9ec/TopBar.exe
-sha256=acbe67ff16ee9d736b0ab9b71ac6a9da871871c50e3cd64f47fe4d51dd71210a
-sig=5b22a7214f084c33426c5f8b22ec1c5726b12ef04bcc8ab2da0a4364ee29b7d2a454ee9b637f78c40fcec2c11a3c2162c9ded166b8b8d9f715f6fd6b6b03396b
-notes=Menu Bar: processor, memory and internet numbers roll smoothly, and the Background Sounds bars glide
+exe=https://raw.githubusercontent.com/jesse-delman/topbar/935edffb0e02a4f6fdfaacfcd5f5b27ebc0b297d/TopBar.exe
+sha256=98463a5b9bd17f3c94a98a26eaac34101b04c9c7867909be6114904b34b24eb5
+sig=aac26c6c7b48afd66df97e1a93c824ca694ac90dcafb213b5cc1230900cd6d39ab855e9a5dadb13515888ccb3dbc67881dd9b44dcb26165a89925ef769b929fc
+notes=Glass: every shadow now follows the light direction you picked
+new=every shadow now follows the light direction you picked
+n2=12.9.67|every shadow now follows the light direction you picked
 new=processor, memory and internet numbers roll smoothly, and the Background Sounds bars glide
 n2=12.9.66|processor, memory and internet numbers roll smoothly, and the Background Sounds bars glide
 new=the editor works like the big video editors now. Press plus to add text, sound, pictures or more video, Ctrl+B to split, right-click a part for volume, speed and more, keyframes on everything, over 100 fonts, all new icons
