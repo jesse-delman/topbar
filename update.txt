@@ -1,9 +1,11 @@
-version=12.9.43
+version=12.9.44
 mandatory=0
-exe=https://raw.githubusercontent.com/jesse-delman/topbar/220f133a3648ba93eb8844ed288d6a23be9f31ca/TopBar.exe
-sha256=14bb685f72f2ce8b7406068a9083fd1a05695e57cd829bac3b85d4ec597d3cb7
-sig=ee44ddb59263b8626b3e91c15334801bc821d507c452c359d60a22ba578a89018996ddf691c0529bf2a5949abf2334cef4ebc3c7b8d1785c341471b77329f599
-notes=Glass: shows what is behind a window right away, and dragging no longer leaves colored lines; Widgets: app tiles have no box behind them and pull to any size; Clips: off until you turn it on for new people, and recordings never catch a flicker
+exe=https://raw.githubusercontent.com/jesse-delman/topbar/5716b2b001673eca45f13b809b80d34f6180db32/TopBar.exe
+sha256=ba50d87a8b0bbf68420d870274d2c672e459271e5a13e2f4e1d35f0812fe1af0
+sig=fee340a58c8efc5a273c357261d219e5da4cd0542f782c98bdcdfe57ba4ee6b0ec2bdaae41a39f63ae21e6e56a9e01c4dffef93041f772eafc21267a21dd0a4c
+notes=Wallpapers: thousands of live wallpapers from the internet, one search for pictures and live ones, real quality and FPS on every card, point at one to see it move
+new=thousands of live wallpapers from the internet, one search for pictures and live ones, real quality and FPS on every card, point at one to see it move
+n2=12.9.44|thousands of live wallpapers from the internet, one search for pictures and live ones, real quality and FPS on every card, point at one to see it move
 new=shows what is behind a window right away, and dragging no longer leaves colored lines
 n2=12.9.43|shows what is behind a window right away, and dragging no longer leaves colored lines
 new=app tiles have no box behind them and pull to any size
