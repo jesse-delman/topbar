@@ -1,9 +1,11 @@
-version=12.9.48
+version=12.9.49
 mandatory=0
-exe=https://raw.githubusercontent.com/jesse-delman/topbar/7c854e54ed1bd85b0155760abe449d9f90fc9cc7/TopBar.exe
-sha256=07224879548d0ecae481058a97ec1a6136167315864808e7a1ea8a165252d555
-sig=17c321fdaf49bb3f04888c2812f6c8c789c82591df99feac79ca73b18634c4d05de66bf58f157b19619ce7b9e279c867679e618b6b732bc514bd5dda96f32336
-notes=Game Library: completely new, calm window with big artwork. Home shows what to continue. A page for every game with play time, clips and settings. Search forgives typos. Collections, just drag a game in. Undo and redo. Your play time, covers and favorites stay
+exe=https://raw.githubusercontent.com/jesse-delman/topbar/b9dae0be622c5b1c1fd0294ff9954e7944aa9355/TopBar.exe
+sha256=b8d93220dfa656bd470c3ccc288f51e19dfd30ee489998efd977399b37de2ca4
+sig=b9d9ca965ba9c7107fe9b557c5759f6d87f05537932b30cf0a25245854c1c9bca74dbccb8db8aaaf24dab01ab099eec2cd013bb7a5790c4b8a860fe6f757c372
+notes=Screen Recorder: Fill, Fit and Stretch work in every shape. The preview shows the quality you picked. Opens with the whole picture. Save scenes and switch with one click. 48 layers in a list that scrolls. Ctrl+Z and Ctrl+Y for every change. Sound stays in step after a pause
+new=Fill, Fit and Stretch work in every shape. The preview shows the quality you picked. Opens with the whole picture. Save scenes and switch with one click. 48 layers in a list that scrolls. Ctrl+Z and Ctrl+Y for every change. Sound stays in step after a pause
+n2=12.9.49|Fill, Fit and Stretch work in every shape. The preview shows the quality you picked. Opens with the whole picture. Save scenes and switch with one click. 48 layers in a list that scrolls. Ctrl+Z and Ctrl+Y for every change. Sound stays in step after a pause
 new=completely new, calm window with big artwork. Home shows what to continue. A page for every game with play time, clips and settings. Search forgives typos. Collections, just drag a game in. Undo and redo. Your play time, covers and favorites stay
 n2=12.9.48|completely new, calm window with big artwork. Home shows what to continue. A page for every game with play time, clips and settings. Search forgives typos. Collections, just drag a game in. Undo and redo. Your play time, covers and favorites stay
 new=understands far more ways of asking, turns one app up or down without touching the rest, answers what is on today, knows 150 more places, and rolls dice right
