@@ -32,8 +32,8 @@
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://jesse-delman.github.io/topbar/p/apps-5-dark.webp">
-    <img src="https://jesse-delman.github.io/topbar/p/apps-5-light.webp" width="100%" alt="24 apps. Built in: Calendar, Reminders, Clock, Calculator, Widgets, Screenshot, Preview, Text Editor, Markup, Convert, Compress, Wallpapers, Background Sounds, Light, Audio Recorder, Mic &amp; Sound, Screen Recorder, Clips, Game Library, Auto Presser, Shortcuts, Guitar Tabs, Tuner and Loop.">
+    <source media="(prefers-color-scheme: dark)" srcset="https://jesse-delman.github.io/topbar/p/apps-6-dark.webp">
+    <img src="https://jesse-delman.github.io/topbar/p/apps-6-light.webp" width="100%" alt="24 apps. Built in: Calendar, Reminders, Clock, Calculator, Widgets, Screenshot, Preview, Text Editor, Markup, Convert, Compress, Wallpapers, Background Sounds, Light, Audio Recorder, Mic &amp; Sound, Screen Recorder, Clips, Game Library, Auto Presser, Shortcuts, Guitar Tabs, Tuner and Loop.">
   </picture>
 </p>
 
@@ -53,8 +53,8 @@
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://jesse-delman.github.io/topbar/p/memory-5-dark.webp">
-    <img src="https://jesse-delman.github.io/topbar/p/memory-5-light.webp" width="100%" alt="Barely there. The memory all of TopBar uses while that app works, next to an app that does only that one job. Text Editor, open: 10 MB, VS Code 715 MB. Clips, saving the last 30 seconds: 35 MB, Medal 600 MB. Wallpapers, playing a 4K video: 42 MB, Lively Wallpaper 800 MB. Screen Recorder, recording at 1080p and 60 FPS: 43 MB, OBS Studio 110 MB. Auto Presser, open: 7 MB, OP Auto Clicker 12 MB.">
+    <source media="(prefers-color-scheme: dark)" srcset="https://jesse-delman.github.io/topbar/p/memory-6-dark.webp">
+    <img src="https://jesse-delman.github.io/topbar/p/memory-6-light.webp" width="100%" alt="Barely there. The memory all of TopBar uses while that app works, next to an app that does only that one job. Text Editor, open: 10 MB, VS Code 715 MB. Clips, saving the last 30 seconds: 35 MB, Medal 600 MB. Wallpapers, playing a 4K video: 42 MB, Lively Wallpaper 800 MB. Screen Recorder, recording at 1080p and 60 FPS: 43 MB, OBS Studio 110 MB. Auto Presser, open: 7 MB, OP Auto Clicker 12 MB.">
   </picture>
 </p>
 
