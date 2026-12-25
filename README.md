@@ -18,8 +18,8 @@
 
 <p align="center">
   <picture>
-    <source type="image/avif" srcset="https://jesse-delman.github.io/topbar/p/film-7.avif">
-    <img src="https://jesse-delman.github.io/topbar/p/film-7.webp" width="100%" alt="Meet TopBar. Typing remind me to call mom at 6pm in Spotlight adds the reminder. Dinner with sam friday 7pm lands in the calendar. Notes sit right on the desktop, and a timer counts down in the menu bar. One key keeps the last moments of a game. The song changes and just one app gets quieter from the menu bar. A shake of the mouse opens a half circle of buttons. Your apps, your weather, your music. Make it yours: six completely different desktops. Ask for a feature. TopBar. It just works.">
+    <source type="image/avif" srcset="https://jesse-delman.github.io/topbar/p/film-8.avif">
+    <img src="https://jesse-delman.github.io/topbar/p/film-8.webp" width="100%" alt="Meet TopBar. Typing remind me to call mom at 6pm in Spotlight adds the reminder. Dinner with sam friday 7pm lands in the calendar. Notes sit right on the desktop, and a timer counts down in the menu bar. One key keeps the last moments of a game. The song changes and just one app gets quieter from the menu bar. A shake of the mouse opens a half circle of buttons. Your apps, your weather, your music. Make it yours: six completely different desktops. Ask for a feature. TopBar. It just works.">
   </picture>
 </p>
 
