@@ -1,9 +1,11 @@
-version=12.9.63
+version=12.9.64
 mandatory=0
-exe=https://raw.githubusercontent.com/jesse-delman/topbar/f865fc71dfa78baf511d976ab6d2a957258626b0/TopBar.exe
-sha256=c7f97d1ea2e179a842ae3daa2ec3e3e89432b56d707ce5d1eb548043c35f8480
-sig=ffcdb4497b448fee4dcf7ba0533486399626304d4dcb2c358c227236a98bac833eada77e8884c69e8d0883a1cf9ab7d043f4cae2152b492dbd8a7f523b2c3b2f
-notes=Live Wallpaper: starts moving within seconds instead of up to half a minute, and looks sharper; Wallpapers: filter by quality, FPS, AI or no AI, and real footage or art, with sharper pictures and smoother previews
+exe=https://raw.githubusercontent.com/jesse-delman/topbar/539213d7e5764d71fe960fb50c4926efb2f1846f/TopBar.exe
+sha256=e94754081a4fbd05bb66042c5d8695ee8334b36eba642c6a5aa3cd23dec5ed7e
+sig=184d0d1973b210983ccfbd662bb079e05f4e777c408d9185d1e071f28addb6734cea04b4784f2dc5e4029f135605c71cb57c59754736465c6751602bc45bfe21
+notes=Taskbar: no more lag when an app blinks for your attention. It pulses for a few seconds, then stays lit without using your processor
+new=no more lag when an app blinks for your attention. It pulses for a few seconds, then stays lit without using your processor
+n2=12.9.64|no more lag when an app blinks for your attention. It pulses for a few seconds, then stays lit without using your processor
 new=starts moving within seconds instead of up to half a minute, and looks sharper
 n2=12.9.63|starts moving within seconds instead of up to half a minute, and looks sharper
 new=filter by quality, FPS, AI or no AI, and real footage or art, with sharper pictures and smoother previews
