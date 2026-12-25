@@ -1,9 +1,11 @@
-version=12.9.56
+version=12.9.57
 mandatory=0
-exe=https://raw.githubusercontent.com/jesse-delman/topbar/6aa4ef3348141f3b87b19afeb974c6cb28bf5ccf/TopBar.exe
-sha256=a118d85af7843d2f22dca6bce6f5cfda34697deb9b008888c276691d3353f796
-sig=fd70bd78eae37b62ce7a0754137181907d902fed3591dae9262f5c659d6bef8fcd852133aad896b9ce096520da3afaa64e30354f8fb92058688e32377b0c1f73
-notes=Notes: undo puts a deleted note back where it was, and a locked note always stays locked; TopBar: undo also works for removed photos, Start pins and the feedback box
+exe=https://raw.githubusercontent.com/jesse-delman/topbar/ceae17af0cd3d6e297343222359fe2a2a1bfb670/TopBar.exe
+sha256=708f5593c88d35a988bac46c99922c436e2b2a0f32c1e74440ffe9e79feb036d
+sig=34efbe3d51b74f8df4e0112a6e67e05951a54e9c5ebcfdae8c5f32d4593c7a6b8094c7f84e7667388bef5eb682f71591970f0607794986529ff213a2b4c20cbf
+notes=Search: understands many more everyday sentences and typos, can switch your microphone, and never restarts the PC when you ask to restart one app
+new=understands many more everyday sentences and typos, can switch your microphone, and never restarts the PC when you ask to restart one app
+n2=12.9.57|understands many more everyday sentences and typos, can switch your microphone, and never restarts the PC when you ask to restart one app
 new=undo puts a deleted note back where it was, and a locked note always stays locked
 n2=12.9.56|undo puts a deleted note back where it was, and a locked note always stays locked
 new=undo also works for removed photos, Start pins and the feedback box
