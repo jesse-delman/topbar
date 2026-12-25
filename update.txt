@@ -1,9 +1,11 @@
-version=12.9.44
+version=12.9.45
 mandatory=0
-exe=https://raw.githubusercontent.com/jesse-delman/topbar/5716b2b001673eca45f13b809b80d34f6180db32/TopBar.exe
-sha256=ba50d87a8b0bbf68420d870274d2c672e459271e5a13e2f4e1d35f0812fe1af0
-sig=fee340a58c8efc5a273c357261d219e5da4cd0542f782c98bdcdfe57ba4ee6b0ec2bdaae41a39f63ae21e6e56a9e01c4dffef93041f772eafc21267a21dd0a4c
-notes=Wallpapers: thousands of live wallpapers from the internet, one search for pictures and live ones, real quality and FPS on every card, point at one to see it move
+exe=https://raw.githubusercontent.com/jesse-delman/topbar/4894d66f97a8757aa8e47ea58cb1912ce3abfda1/TopBar.exe
+sha256=696067af20e733157b4d4c5f5ea5ec5e22e55c4ac4bfeaf6e3f492f29c0149df
+sig=dabb853c3369fa571301fc7cfb87eaf1b813192319b58631725475c6d9d082f0ad98a2e8a75cef8f12d7e495e034ac46e299ec2e05007e5359c715ce45d67f24
+notes=Search: ask about any date in any year, and any sum, percentage, bill, recipe or unit, in your own words
+new=ask about any date in any year, and any sum, percentage, bill, recipe or unit, in your own words
+n2=12.9.45|ask about any date in any year, and any sum, percentage, bill, recipe or unit, in your own words
 new=thousands of live wallpapers from the internet, one search for pictures and live ones, real quality and FPS on every card, point at one to see it move
 n2=12.9.44|thousands of live wallpapers from the internet, one search for pictures and live ones, real quality and FPS on every card, point at one to see it move
 new=shows what is behind a window right away, and dragging no longer leaves colored lines
