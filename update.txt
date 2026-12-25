@@ -1,9 +1,11 @@
-version=12.9.52
+version=12.9.53
 mandatory=0
-exe=https://raw.githubusercontent.com/jesse-delman/topbar/80db5dc03e66bc66f0b77a75ec1dfd1a8df42464/TopBar.exe
-sha256=273ec3b0afa04e76a6a920e527270afb4f9dda89564c5aba0b4bc69959e8af87
-sig=afdfe7800bf98dfde22d849d80e2d51c882ece5b3f532415d4cbcff91728af1ea32e8819283fb3d9faac3ca7e1f36d32e8990b9babe0d5710fde9e9dfd257316
-notes=Wallpapers: a playing 4K live wallpaper now takes about 40 MB of memory instead of almost 500, and uses half the processor
+exe=https://raw.githubusercontent.com/jesse-delman/topbar/85a7940de83d5341d9309833bbeb91da178e22cf/TopBar.exe
+sha256=6dc45d3ffe4116435298ea2fd8800df603f17a79f8ffb8e0d435e7befbb6a52e
+sig=00e099440b84123961f38fbdaf91a099265452a58cb14abb3204c052cbba61d4b1d99eb9f8f45f2ce6486eb8eb787f60e7b4d040b18803fed148386761ff1872
+notes=Memory: TopBar uses far less. It hands back what it no longer needs, so Clips and the Screen Recorder use up to four times less while they run, and long days no longer pile up
+new=TopBar uses far less. It hands back what it no longer needs, so Clips and the Screen Recorder use up to four times less while they run, and long days no longer pile up
+n2=12.9.53|TopBar uses far less. It hands back what it no longer needs, so Clips and the Screen Recorder use up to four times less while they run, and long days no longer pile up
 new=a playing 4K live wallpaper now takes about 40 MB of memory instead of almost 500, and uses half the processor
 n2=12.9.52|a playing 4K live wallpaper now takes about 40 MB of memory instead of almost 500, and uses half the processor
 new=Ctrl+Z and Ctrl+Y now work in every app. Bring back deleted alarms, timers, recordings, files and shortcuts. Each window undoes its own things first
