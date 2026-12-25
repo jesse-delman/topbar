@@ -10,6 +10,7 @@ on:
 
 permissions:
   contents: write
+  pages: write
 
 concurrency: downloads
 
@@ -29,6 +30,18 @@ jobs:
           python3 .github/scripts/downloads.py ../stats
           cd ../stats
           git add -A
+          if ! git diff --cached --quiet; then
+            git -c user.name=jesse-delman -c user.email=jesse-delman@users.noreply.github.com commit -qm "Download count"
+            git push origin HEAD:stats
+          fi
+          cd "$GITHUB_WORKSPACE"
+          git fetch --depth 1 origin gh-pages
+          git worktree add ../pages FETCH_HEAD
+          git -C ../pages sparse-checkout disable
+          cp ../stats/downloads-*.svg ../pages/p/
+          cd ../pages
+          git add -A
           git diff --cached --quiet && exit 0
           git -c user.name=jesse-delman -c user.email=jesse-delman@users.noreply.github.com commit -qm "Download count"
-          git push origin HEAD:stats
+          git push origin HEAD:gh-pages
+          gh api -X POST "repos/$GITHUB_REPOSITORY/pages/builds" --silent

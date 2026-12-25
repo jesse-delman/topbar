@@ -10,8 +10,8 @@
   <br><sub>Free. For Windows 10 and 11.</sub>
   <br><br>
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/jesse-delman/topbar/stats/downloads-dark.svg">
-    <img src="https://raw.githubusercontent.com/jesse-delman/topbar/stats/downloads-light.svg" height="24" alt="Number of downloads">
+    <source media="(prefers-color-scheme: dark)" srcset="https://jesse-delman.github.io/topbar/p/downloads-dark.svg">
+    <img src="https://jesse-delman.github.io/topbar/p/downloads-light.svg" height="24" alt="Number of downloads">
   </picture>
 </p>
 
