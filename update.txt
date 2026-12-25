@@ -1,9 +1,11 @@
-version=12.9.57
+version=12.9.58
 mandatory=0
-exe=https://raw.githubusercontent.com/jesse-delman/topbar/ceae17af0cd3d6e297343222359fe2a2a1bfb670/TopBar.exe
-sha256=708f5593c88d35a988bac46c99922c436e2b2a0f32c1e74440ffe9e79feb036d
-sig=34efbe3d51b74f8df4e0112a6e67e05951a54e9c5ebcfdae8c5f32d4593c7a6b8094c7f84e7667388bef5eb682f71591970f0607794986529ff213a2b4c20cbf
-notes=Search: understands many more everyday sentences and typos, can switch your microphone, and never restarts the PC when you ask to restart one app
+exe=https://raw.githubusercontent.com/jesse-delman/topbar/43f482f8224e9ce2fff976283b76ff0c37f263a9/TopBar.exe
+sha256=10355e87583998c1bb7fa00c8bc9f765697e1f918bf90b792222d7a890469016
+sig=73bf56f2b740f8f92b9e3636001ed68efd5a65271612ff098126ed88bc938222f0d0b4721ba9ab5ed3d1585105ba803e4648e612cbe47c23d6dd7356a2a93409
+notes=Wallpapers: a beautiful new icon
+new=a beautiful new icon
+n2=12.9.58|a beautiful new icon
 new=understands many more everyday sentences and typos, can switch your microphone, and never restarts the PC when you ask to restart one app
 n2=12.9.57|understands many more everyday sentences and typos, can switch your microphone, and never restarts the PC when you ask to restart one app
 new=undo puts a deleted note back where it was, and a locked note always stays locked
