@@ -1,9 +1,11 @@
-version=12.9.79
+version=12.9.80
 mandatory=0
-exe=https://raw.githubusercontent.com/jesse-delman/topbar/2949380ea02273dc8c3f8648f4a8a25721320093/TopBar.exe
-sha256=28b6a54652958b1dc44fe22de5b94cbf1ae04037090d1fe1fe845ab915924c0c
-sig=9b1c4ea05d9e1122955330e0479b9e9ebb4443270b9e6c3678c9363419d6ab1d839834e97dd7d1919b79ca24a16fb31f8fe7c62792cb5953a4f58d86dffc032b
-notes=Compress: videos keep their sound, shape and speed even if you start right away; Screen Recorder: a minimized window never shows what is behind it, and you can switch mics while recording; Mic: it is let go when a sound can't play; Preview: phone photos open upright in Markup
+exe=https://raw.githubusercontent.com/jesse-delman/topbar/ad3f4203922b6b53bfe4694bb63bec636d703834/TopBar.exe
+sha256=b1ba4137ed5359f8af01ee9ed093bcd08bc4c107ba957f802c12d585b463f012
+sig=5597959982984c79c020641b18e15f37ef77ec687133d12f41c2fd4b4cb2c9f45d22e41956eef5c92685f161f74a5d93f1d9642b153a1042bd7fed70481335ee
+notes=Widgets: the calendar shows what is still to come today, not what is already over
+new=the calendar shows what is still to come today, not what is already over
+n2=12.9.80|the calendar shows what is still to come today, not what is already over
 new=videos keep their sound, shape and speed even if you start right away
 n2=12.9.79|videos keep their sound, shape and speed even if you start right away
 new=a minimized window never shows what is behind it, and you can switch mics while recording
