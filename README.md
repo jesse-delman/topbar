@@ -18,8 +18,8 @@
 
 <p align="center">
   <picture>
-    <source type="image/avif" srcset="https://jesse-delman.github.io/topbar/p/film-9.avif">
-    <img src="https://jesse-delman.github.io/topbar/p/film-9.webp" width="100%" alt="Meet TopBar. Just type: remind me to call mom at 6pm, and it reminds you. Days until christmas, time in tokyo: it knows. Dinner with Sam friday 7pm lands in your calendar. Add eggs to my note, and it writes it down. All in one place: a timer in the menu bar, the next song, and the volume of just one app. Make it yours: your apps, your weather, your music, and five completely different desktops. Just ask: shake the mouse and ask for a feature. TopBar. It just works.">
+    <source type="image/avif" srcset="https://jesse-delman.github.io/topbar/p/film-10.avif">
+    <img src="https://jesse-delman.github.io/topbar/p/film-10.webp" width="100%" alt="Meet TopBar. Just type: remind me to call mom at 6pm, and it reminds you. Days until christmas, time in tokyo: it knows. Dinner with Sam friday 7pm lands in your calendar. Add eggs to my note, and it writes it down. All in one place: a timer in the menu bar, the next song, and the volume of just one app. Make it yours: your apps, your weather, your music, and five completely different desktops. Just ask: shake the mouse and ask for a feature. TopBar. It just works.">
   </picture>
 </p>
 
