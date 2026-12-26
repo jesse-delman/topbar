@@ -1,9 +1,11 @@
-version=12.9.81
+version=12.9.82
 mandatory=0
-exe=https://raw.githubusercontent.com/jesse-delman/topbar/613f900047c36a35529806a495d94285795312cb/TopBar.exe
-sha256=14b36cc6768006fd017f853585fcc6e5417bc740b837d0c1df6025e3d3e65996
-sig=3d8436cb617bffc48fbe8557601711fc40e226ca262e1789835b14a803835de05ccde70f8ee833f1fff35a21d8404d3cb65bbe375e59fc7d256dd8be7ba01d61
-notes=Notifications: replies, announcements, timers, alarms and updates now land in Notification Center, stay after a restart, and so do apps that only show a number; Notifications: replies to your feedback always show up again
+exe=https://raw.githubusercontent.com/jesse-delman/topbar/d0e9a6039a9b025e62c1cf684e36b8f2663a59d4/TopBar.exe
+sha256=ecd587003dad8f6606ad7506738ba69004fb29e585c6475a35fa48e94f97cf1f
+sig=3ede71c46ed2e367b989ba6596b06ccab0a6b96cd434a77585a31e9ed67ac93f06710fb0d301875d44e267281d4f8c7707a889fbc5b194ccb3729cd68c4d599f
+notes=Notifications: replies and announcements arrive in under a second
+new=replies and announcements arrive in under a second
+n2=12.9.82|replies and announcements arrive in under a second
 new=replies, announcements, timers, alarms and updates now land in Notification Center, stay after a restart, and so do apps that only show a number
 n2=12.9.81|replies, announcements, timers, alarms and updates now land in Notification Center, stay after a restart, and so do apps that only show a number
 new=replies to your feedback always show up again
