@@ -1,9 +1,11 @@
-version=12.9.88
+version=12.9.89
 mandatory=0
-exe=https://raw.githubusercontent.com/jesse-delman/topbar/e0841f284ec2a6ac23e4398d25ccca9b7a4d522a/TopBar.exe
-sha256=6b0e29697762db591014057644846d6a7233a6810e05c2b1238cca06246c42bc
-sig=4ecbe450aac4797346d336c5fd9d99b7da6f54eb527804fb8d498d2e5422792297212dd9d835caa1fbb85889eb6e37e965468c1fe0df2c4d43ee9836cebd8686
-notes=Screen Recorder: a Lossless sound choice that keeps every bit; TopBar: share your own desktop clock with its font, on its own or with your look
+exe=https://raw.githubusercontent.com/jesse-delman/topbar/1c50ca8ecf728e1b9bd32ef672603d969511466e/TopBar.exe
+sha256=7b9ec46de82401346e18ad011f5e012eab30668e4bbf62d17025d23a56704818
+sig=4979e8253bbb9db19aefb7208dcc843d2737074831d1f274212a459102bb8aa83924d036e0e2ef1fc57b72cac558458147d998ad082babbb6303cdcc559166c0
+notes=Taskbar: a full-size window stays full size when you open it again from its icon
+new=a full-size window stays full size when you open it again from its icon
+n2=12.9.89|a full-size window stays full size when you open it again from its icon
 new=a Lossless sound choice that keeps every bit
 n2=12.9.88|a Lossless sound choice that keeps every bit
 new=share your own desktop clock with its font, on its own or with your look
