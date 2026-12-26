@@ -53,8 +53,8 @@
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://jesse-delman.github.io/topbar/p/memory-6-dark.webp">
-    <img src="https://jesse-delman.github.io/topbar/p/memory-6-light.webp" width="100%" alt="Barely there. The memory all of TopBar uses while that app works, next to an app that does only that one job. Text Editor, open: 10 MB, VS Code 715 MB. Clips, saving the last 30 seconds: 35 MB, Medal 600 MB. Wallpapers, playing a 4K video: 42 MB, Lively Wallpaper 800 MB. Screen Recorder, recording at 1080p and 60 FPS: 43 MB, OBS Studio 110 MB. Auto Presser, open: 7 MB, OP Auto Clicker 12 MB.">
+    <source media="(prefers-color-scheme: dark)" srcset="https://jesse-delman.github.io/topbar/p/memory-7-dark.webp">
+    <img src="https://jesse-delman.github.io/topbar/p/memory-7-light.webp" width="100%" alt="Barely there. The memory all of TopBar uses while that app works, next to an app that does only that one job. Text Editor, open: 16 MB, VS Code 1,055 MB. Clips, saving the last 30 seconds: 135 MB, Medal 600 MB. Wallpapers, playing a 4K video: 65 MB, Lively Wallpaper with a simple rain scene 246 MB. Screen Recorder, recording at 1080p and 60 FPS: 200 MB, OBS Studio 290 MB. Auto Presser, open: 29 MB, OP Auto Clicker 12 MB.">
   </picture>
 </p>
 
@@ -125,13 +125,13 @@ It updates by itself while you’re away from your PC. You can turn that off in 
 <b>Memory</b>
 <ul>
   <li>The other apps are only here to compare, too. None of them come with TopBar.</li>
-  <li>TopBar’s numbers are the whole app with that one app in use, after it settled for a moment, measured on an AMD Ryzen 5 7430U with 16 GB of memory and Windows 11. More widgets use a little more.</li>
-  <li>Clips is measured while keeping the last 30 seconds of the whole screen at 1080p and 60 frames a second.</li>
-  <li>Wallpapers is measured while playing a 4K video, and includes 37 MB of graphics memory.</li>
-  <li>Screen Recorder and OBS Studio both recorded the same screen at 1080p and 60 frames a second. When a recording starts, TopBar uses about 150 MB for up to half a minute before it settles.</li>
-  <li>VS Code and OP Auto Clicker were measured on the same PC, open and left to settle.</li>
+  <li>Measured again from scratch on December 25, 2026, on an AMD Ryzen 5 7430U with 16 GB of memory and Windows 11. Some older numbers here were too low, because they left out graphics memory or were taken while an app was waiting.</li>
+  <li>TopBar, OBS Studio, VS Code and OP Auto Clicker are measured the same way: normal memory plus graphics memory, after about half a minute of real use. TopBar’s number is the whole app, without widgets on the desktop. Widgets add more.</li>
+  <li>Clips is measured while saving the last 30 seconds of a moving window at 1080p and 60 frames a second. Wallpapers plays a 4K video at 60 frames a second. The first time you use a video, TopBar needs about 500 MB for under a minute to make a lighter copy of it.</li>
+  <li>Screen Recorder and OBS Studio recorded the same moving screen at 1080p and 60 frames a second. OBS had one screen and no extras. With more scenes and sources it uses more.</li>
+  <li>VS Code had one small file open and no extensions.</li>
   <li>Medal is what <a href="https://support.medal.tv/support/discussions/topics/48000566594">Medal’s own team</a> says it uses.</li>
-  <li>Lively Wallpaper is <a href="https://www.windowscentral.com/software-apps/wallpaper-engine-vs-lively-wallpaper">Windows Central’s test</a> with a YouTube video. With a simple rain wallpaper it used 246 MB.</li>
+  <li>Lively Wallpaper is <a href="https://www.windowscentral.com/software-apps/wallpaper-engine-vs-lively-wallpaper">Windows Central’s test</a> with a simple rain wallpaper. With a YouTube video it used 800 MB.</li>
   <li>Yours will differ a little, depending on your PC and what you have open.</li>
 </ul>
 </details>
