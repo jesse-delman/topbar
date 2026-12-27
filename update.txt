@@ -1,9 +1,11 @@
-version=12.9.95
+version=12.9.96
 mandatory=0
-exe=https://raw.githubusercontent.com/jesse-delman/topbar/977992d933fe3a4bcbfb9062d8c514e90abe55b3/TopBar.exe
-sha256=6fa928341d3b737131e8323849dba8353f48f061fdfb3adc9f9fa52e837df738
-sig=0da31db6a85e2dda06038efce8994028241f3cc5daad5e5e69c5bb0daee041d5cd28a4c717beeadfbf9c45addc6f3ecad136c0cf50bd69febd098ab8d4f600f6
-notes=Developer Tools: Screen Share fullscreen now fits cleanly between your menu bar and taskbar, shows a draggable translucent Exit Fullscreen button, and raises starting bitrate and recovery speed for a sharper picture
+exe=https://raw.githubusercontent.com/jesse-delman/topbar/81e6a7d4468237348ed7b17fdfb88a86cf11bc77/TopBar.exe
+sha256=08d15892be4569c860ee12a0ca61610e0724a190eb5f51d10f2692999189ea35
+sig=2cc1509f55b3d68d3c5ce521e1c50743ceae3067d4aa10b171a167c6a823bc915b0a92e98c4db9b63eff26a9e2a0999abbbed061d25255ed17de8be0afaa5406
+notes=Developer Tools: clicking the Screen Share top bar keeps shortcuts on your own PC (including F11 for true fullscreen over the whole monitor), while clicking inside the screen sends keys to the other PC
+new=clicking the Screen Share top bar keeps shortcuts on your own PC (including F11 for true fullscreen over the whole monitor), while clicking inside the screen sends keys to the other PC
+n2=12.9.96|clicking the Screen Share top bar keeps shortcuts on your own PC (including F11 for true fullscreen over the whole monitor), while clicking inside the screen sends keys to the other PC
 new=Screen Share fullscreen now fits cleanly between your menu bar and taskbar, shows a draggable translucent Exit Fullscreen button, and raises starting bitrate and recovery speed for a sharper picture
 n2=12.9.95|Screen Share fullscreen now fits cleanly between your menu bar and taskbar, shows a draggable translucent Exit Fullscreen button, and raises starting bitrate and recovery speed for a sharper picture
 new=fixed TopBar flickering on Screen Share for the viewer (paused temporary hide-from-capture backdrop snapshots while sharing your screen)
