@@ -1,9 +1,11 @@
-version=12.9.100
+version=12.9.101
 mandatory=0
-exe=https://raw.githubusercontent.com/jesse-delman/topbar/8409220505a355647784b9daec2db670da82677f/TopBar.exe
-sha256=30f5c02adf351f67c7e9e17514e9cda820144c8f09fb1dfec55e4a61a097bca2
-sig=d96d0ca3e872786dc53c0307f56a080704fa6854429d85b19b12fbe389c0794a57a14d7b8b0c4dec75e906867d3ab20e6aa3bbe984162c55613fea62af66bd63
-notes=Developer Tools: fixed a Screen Share crash while controlling another PC by synchronizing video window close with frame drawing and handling decoder open failures cleanly
+exe=https://raw.githubusercontent.com/jesse-delman/topbar/090032de157d9286b064d532b7e8e7352607ec18/TopBar.exe
+sha256=8014a9981dbb584530d52ab0d94ed11f0c3bb31e816347dad6f3431eff0932c3
+sig=0ccfdd2157ed9f874d4c009a33769d8f1be89859e61c72767f8d0086c9ee8f3a31dc9a93af959a37a22c7e7f212dc01801445e412f28f0b521b04868bef76379
+notes=Developer Tools: added an optional Restart as Administrator button on Screen Share so a host can approve Windows permission once and let a helper control elevated apps like Task Manager
+new=added an optional Restart as Administrator button on Screen Share so a host can approve Windows permission once and let a helper control elevated apps like Task Manager
+n2=12.9.101|added an optional Restart as Administrator button on Screen Share so a host can approve Windows permission once and let a helper control elevated apps like Task Manager
 new=fixed a Screen Share crash while controlling another PC by synchronizing video window close with frame drawing and handling decoder open failures cleanly
 n2=12.9.100|fixed a Screen Share crash while controlling another PC by synchronizing video window close with frame drawing and handling decoder open failures cleanly
 new=Screen Share now waits up to 30 seconds and shows Reconnecting during brief Wi-Fi drops, pings faster to recover, and uses the stable Windows hardware encoder to prevent host crashes
