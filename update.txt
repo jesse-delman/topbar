@@ -1,9 +1,11 @@
-version=12.9.93
+version=12.9.94
 mandatory=0
-exe=https://raw.githubusercontent.com/jesse-delman/topbar/7bce79a798c8af6048abf87537b7ac1fcc6c9468/TopBar.exe
-sha256=962405541b22269b2fc36ece5b823e7b1ea4f0857eacefc9a0ac3d0e599f0603
-sig=72d877a5887a8af8f0c6407d1f3df48f87b4c4d973690eb9b59732cae481a538d48e1c65d5dcd6853ef79ae86477b37789b155037803fcfaf7b49e2b24c2ec4d
-notes=Developer Tools: fixed Screen Share freezes and crashes when audio devices change or disconnect (like VB-Audio Cable), added safer shutdown locking, and guaranteed held keys and hooks always release cleanly
+exe=https://raw.githubusercontent.com/jesse-delman/topbar/0f94dd50fb83dc5421bd6f5deceff201a607dd09/TopBar.exe
+sha256=0750f45bd091a0719d46220d56864b648406df5b5a7439c44f0f81fa53304ca2
+sig=00facc0b0c73887cdb7bd9be8f8c20be42c8b4ecf8c8a9e1a9684cdaae8bf4a524e029409897ea180b8fc26c749d0dccb2f6b84665b29e13fdafa4bacc2b06dd
+notes=Developer Tools: fixed TopBar flickering on Screen Share for the viewer (paused temporary hide-from-capture backdrop snapshots while sharing your screen)
+new=fixed TopBar flickering on Screen Share for the viewer (paused temporary hide-from-capture backdrop snapshots while sharing your screen)
+n2=12.9.94|fixed TopBar flickering on Screen Share for the viewer (paused temporary hide-from-capture backdrop snapshots while sharing your screen)
 new=fixed Screen Share freezes and crashes when audio devices change or disconnect (like VB-Audio Cable), added safer shutdown locking, and guaranteed held keys and hooks always release cleanly
 n2=12.9.93|fixed Screen Share freezes and crashes when audio devices change or disconnect (like VB-Audio Cable), added safer shutdown locking, and guaranteed held keys and hooks always release cleanly
 new=Screen Share now passes Windows key and mouse side buttons straight to the other PC, uses TopBar's rounded window with traffic light buttons, and fixes fullscreen
