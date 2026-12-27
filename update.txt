@@ -1,9 +1,11 @@
-version=12.9.98
+version=12.9.99
 mandatory=0
-exe=https://raw.githubusercontent.com/jesse-delman/topbar/0751757563536721c442bb6900ec87a02454adee/TopBar.exe
-sha256=e862571e63cbec56a2536c33bce1c0d67c97cbde622f7c057ab2482287c7f100
-sig=94c698951b16e0b10dbbf896bf39f9a8eb1ad57219fc69b4d0a353b31869488c00bad02e91e9b9bb1c0a53273074e2b9d78bfaf59dda2fa01d9fbcea090d43bc
-notes=Developer Tools: fixed F11 true fullscreen in Screen Share so it sits cleanly above your menu bar and taskbar (with the draggable Exit Fullscreen pill on top)
+exe=https://raw.githubusercontent.com/jesse-delman/topbar/3fc95baa7603d5e0accfba30c356a011ff733a54/TopBar.exe
+sha256=2fe0c84a9629a7fcd4bd203c9422154b169e5d9dac433cb3398a42b3475eff5a
+sig=2a6debcc57dcacc620968c327ac0b8fd1749e462b81597b55209cc8a86adeab63d4ae741b6e293021fd5435fb9c4194a19ed721283567f12f22fb4d8f94c6550
+notes=Developer Tools: Screen Share now waits up to 30 seconds and shows Reconnecting during brief Wi-Fi drops, pings faster to recover, and uses the stable Windows hardware encoder to prevent host crashes
+new=Screen Share now waits up to 30 seconds and shows Reconnecting during brief Wi-Fi drops, pings faster to recover, and uses the stable Windows hardware encoder to prevent host crashes
+n2=12.9.99|Screen Share now waits up to 30 seconds and shows Reconnecting during brief Wi-Fi drops, pings faster to recover, and uses the stable Windows hardware encoder to prevent host crashes
 new=fixed F11 true fullscreen in Screen Share so it sits cleanly above your menu bar and taskbar (with the draggable Exit Fullscreen pill on top)
 n2=12.9.98|fixed F11 true fullscreen in Screen Share so it sits cleanly above your menu bar and taskbar (with the draggable Exit Fullscreen pill on top)
 new=restored Screen Share's original bitrate, pacing, keyframe spacing, and congestion recovery curve so streaming stays smooth and lag-free
