@@ -1,9 +1,11 @@
-version=12.9.91
+version=12.9.92
 mandatory=0
-exe=https://raw.githubusercontent.com/jesse-delman/topbar/eb5c783ab39b677fd01ccae9428eef1d144e00b8/TopBar.exe
-sha256=07dc36f38dd5b909e6b946768a526c56ac6cf2f8db454d1e2ff98bebcb2eea8f
-sig=93b72f38ffbce715c92605e2fe677d2029656fda2852e6b731a2ca6dd9a7e6abcec1a4591860564c0541ba72dfc0726105ababdc8baaec9557e9f78fdd7095c5
-notes=Developer Tools: Screen Share now yields control to the host for about 1.2 seconds when they use their mouse or keyboard, and uses Screen Recorder's encoder and bitrate curve for smoother 1:1 quality controls
+exe=https://raw.githubusercontent.com/jesse-delman/topbar/05213840f306663a953192ad619b1983ca913b46/TopBar.exe
+sha256=728c6963ffac0e4dba0e391233b0e2796b9db5cae282f137cd5894b9c48ad151
+sig=ceae5dc7085d27ba27986a60bf8f6b3f8baa9ee82df1e433120fa9b230f32f8de954676941cd6113e1a53a328cb14b6a2be83397c13372f7da2017890518d098
+notes=Developer Tools: Screen Share now passes Windows key and mouse side buttons straight to the other PC, uses TopBar's rounded window with traffic light buttons, and fixes fullscreen
+new=Screen Share now passes Windows key and mouse side buttons straight to the other PC, uses TopBar's rounded window with traffic light buttons, and fixes fullscreen
+n2=12.9.92|Screen Share now passes Windows key and mouse side buttons straight to the other PC, uses TopBar's rounded window with traffic light buttons, and fixes fullscreen
 new=Screen Share now yields control to the host for about 1.2 seconds when they use their mouse or keyboard, and uses Screen Recorder's encoder and bitrate curve for smoother 1:1 quality controls
 n2=12.9.91|Screen Share now yields control to the host for about 1.2 seconds when they use their mouse or keyboard, and uses Screen Recorder's encoder and bitrate curve for smoother 1:1 quality controls
 new=A new editor with your clips, sounds and text on the left, cropping by dragging the corners, videos on top of videos and smoother keyframes
