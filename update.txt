@@ -1,9 +1,11 @@
-version=12.9.94
+version=12.9.95
 mandatory=0
-exe=https://raw.githubusercontent.com/jesse-delman/topbar/0f94dd50fb83dc5421bd6f5deceff201a607dd09/TopBar.exe
-sha256=0750f45bd091a0719d46220d56864b648406df5b5a7439c44f0f81fa53304ca2
-sig=00facc0b0c73887cdb7bd9be8f8c20be42c8b4ecf8c8a9e1a9684cdaae8bf4a524e029409897ea180b8fc26c749d0dccb2f6b84665b29e13fdafa4bacc2b06dd
-notes=Developer Tools: fixed TopBar flickering on Screen Share for the viewer (paused temporary hide-from-capture backdrop snapshots while sharing your screen)
+exe=https://raw.githubusercontent.com/jesse-delman/topbar/977992d933fe3a4bcbfb9062d8c514e90abe55b3/TopBar.exe
+sha256=6fa928341d3b737131e8323849dba8353f48f061fdfb3adc9f9fa52e837df738
+sig=0da31db6a85e2dda06038efce8994028241f3cc5daad5e5e69c5bb0daee041d5cd28a4c717beeadfbf9c45addc6f3ecad136c0cf50bd69febd098ab8d4f600f6
+notes=Developer Tools: Screen Share fullscreen now fits cleanly between your menu bar and taskbar, shows a draggable translucent Exit Fullscreen button, and raises starting bitrate and recovery speed for a sharper picture
+new=Screen Share fullscreen now fits cleanly between your menu bar and taskbar, shows a draggable translucent Exit Fullscreen button, and raises starting bitrate and recovery speed for a sharper picture
+n2=12.9.95|Screen Share fullscreen now fits cleanly between your menu bar and taskbar, shows a draggable translucent Exit Fullscreen button, and raises starting bitrate and recovery speed for a sharper picture
 new=fixed TopBar flickering on Screen Share for the viewer (paused temporary hide-from-capture backdrop snapshots while sharing your screen)
 n2=12.9.94|fixed TopBar flickering on Screen Share for the viewer (paused temporary hide-from-capture backdrop snapshots while sharing your screen)
 new=fixed Screen Share freezes and crashes when audio devices change or disconnect (like VB-Audio Cable), added safer shutdown locking, and guaranteed held keys and hooks always release cleanly
