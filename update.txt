@@ -1,9 +1,11 @@
-version=12.9.92
+version=12.9.93
 mandatory=0
-exe=https://raw.githubusercontent.com/jesse-delman/topbar/05213840f306663a953192ad619b1983ca913b46/TopBar.exe
-sha256=728c6963ffac0e4dba0e391233b0e2796b9db5cae282f137cd5894b9c48ad151
-sig=ceae5dc7085d27ba27986a60bf8f6b3f8baa9ee82df1e433120fa9b230f32f8de954676941cd6113e1a53a328cb14b6a2be83397c13372f7da2017890518d098
-notes=Developer Tools: Screen Share now passes Windows key and mouse side buttons straight to the other PC, uses TopBar's rounded window with traffic light buttons, and fixes fullscreen
+exe=https://raw.githubusercontent.com/jesse-delman/topbar/7bce79a798c8af6048abf87537b7ac1fcc6c9468/TopBar.exe
+sha256=962405541b22269b2fc36ece5b823e7b1ea4f0857eacefc9a0ac3d0e599f0603
+sig=72d877a5887a8af8f0c6407d1f3df48f87b4c4d973690eb9b59732cae481a538d48e1c65d5dcd6853ef79ae86477b37789b155037803fcfaf7b49e2b24c2ec4d
+notes=Developer Tools: fixed Screen Share freezes and crashes when audio devices change or disconnect (like VB-Audio Cable), added safer shutdown locking, and guaranteed held keys and hooks always release cleanly
+new=fixed Screen Share freezes and crashes when audio devices change or disconnect (like VB-Audio Cable), added safer shutdown locking, and guaranteed held keys and hooks always release cleanly
+n2=12.9.93|fixed Screen Share freezes and crashes when audio devices change or disconnect (like VB-Audio Cable), added safer shutdown locking, and guaranteed held keys and hooks always release cleanly
 new=Screen Share now passes Windows key and mouse side buttons straight to the other PC, uses TopBar's rounded window with traffic light buttons, and fixes fullscreen
 n2=12.9.92|Screen Share now passes Windows key and mouse side buttons straight to the other PC, uses TopBar's rounded window with traffic light buttons, and fixes fullscreen
 new=Screen Share now yields control to the host for about 1.2 seconds when they use their mouse or keyboard, and uses Screen Recorder's encoder and bitrate curve for smoother 1:1 quality controls
