@@ -1,9 +1,11 @@
-version=12.9.99
+version=12.9.100
 mandatory=0
-exe=https://raw.githubusercontent.com/jesse-delman/topbar/3fc95baa7603d5e0accfba30c356a011ff733a54/TopBar.exe
-sha256=2fe0c84a9629a7fcd4bd203c9422154b169e5d9dac433cb3398a42b3475eff5a
-sig=2a6debcc57dcacc620968c327ac0b8fd1749e462b81597b55209cc8a86adeab63d4ae741b6e293021fd5435fb9c4194a19ed721283567f12f22fb4d8f94c6550
-notes=Developer Tools: Screen Share now waits up to 30 seconds and shows Reconnecting during brief Wi-Fi drops, pings faster to recover, and uses the stable Windows hardware encoder to prevent host crashes
+exe=https://raw.githubusercontent.com/jesse-delman/topbar/8409220505a355647784b9daec2db670da82677f/TopBar.exe
+sha256=30f5c02adf351f67c7e9e17514e9cda820144c8f09fb1dfec55e4a61a097bca2
+sig=d96d0ca3e872786dc53c0307f56a080704fa6854429d85b19b12fbe389c0794a57a14d7b8b0c4dec75e906867d3ab20e6aa3bbe984162c55613fea62af66bd63
+notes=Developer Tools: fixed a Screen Share crash while controlling another PC by synchronizing video window close with frame drawing and handling decoder open failures cleanly
+new=fixed a Screen Share crash while controlling another PC by synchronizing video window close with frame drawing and handling decoder open failures cleanly
+n2=12.9.100|fixed a Screen Share crash while controlling another PC by synchronizing video window close with frame drawing and handling decoder open failures cleanly
 new=Screen Share now waits up to 30 seconds and shows Reconnecting during brief Wi-Fi drops, pings faster to recover, and uses the stable Windows hardware encoder to prevent host crashes
 n2=12.9.99|Screen Share now waits up to 30 seconds and shows Reconnecting during brief Wi-Fi drops, pings faster to recover, and uses the stable Windows hardware encoder to prevent host crashes
 new=fixed F11 true fullscreen in Screen Share so it sits cleanly above your menu bar and taskbar (with the draggable Exit Fullscreen pill on top)
