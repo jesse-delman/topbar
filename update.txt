@@ -1,9 +1,11 @@
-version=12.9.90
+version=12.9.91
 mandatory=0
-exe=https://raw.githubusercontent.com/jesse-delman/topbar/c482e4728d85bb72ece357bd469b38a26186cd34/TopBar.exe
-sha256=f487a6c3bf48b3b2429c8fb47dc702e7c63dd682ca7992f5ccdda0c88aeb681d
-sig=81bce71286db8b1c61f948561e1b718b8afdb92c1083bfce949ea5eaaf627de7f3ee8af7c0e9d8daf5942267763de1413b8274f5d7fe1e0ac10d47ed85e9efd8
-notes=Clips: A new editor with your clips, sounds and text on the left, cropping by dragging the corners, videos on top of videos and smoother keyframes; TopBar: Opens again even if an old copy got stuck
+exe=https://raw.githubusercontent.com/jesse-delman/topbar/eb5c783ab39b677fd01ccae9428eef1d144e00b8/TopBar.exe
+sha256=07dc36f38dd5b909e6b946768a526c56ac6cf2f8db454d1e2ff98bebcb2eea8f
+sig=93b72f38ffbce715c92605e2fe677d2029656fda2852e6b731a2ca6dd9a7e6abcec1a4591860564c0541ba72dfc0726105ababdc8baaec9557e9f78fdd7095c5
+notes=Developer Tools: Screen Share now yields control to the host for about 1.2 seconds when they use their mouse or keyboard, and uses Screen Recorder's encoder and bitrate curve for smoother 1:1 quality controls
+new=Screen Share now yields control to the host for about 1.2 seconds when they use their mouse or keyboard, and uses Screen Recorder's encoder and bitrate curve for smoother 1:1 quality controls
+n2=12.9.91|Screen Share now yields control to the host for about 1.2 seconds when they use their mouse or keyboard, and uses Screen Recorder's encoder and bitrate curve for smoother 1:1 quality controls
 new=A new editor with your clips, sounds and text on the left, cropping by dragging the corners, videos on top of videos and smoother keyframes
 n2=12.9.90|A new editor with your clips, sounds and text on the left, cropping by dragging the corners, videos on top of videos and smoother keyframes
 new=Opens again even if an old copy got stuck
