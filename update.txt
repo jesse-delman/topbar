@@ -1,9 +1,11 @@
-version=12.9.101
+version=12.9.102
 mandatory=0
-exe=https://raw.githubusercontent.com/jesse-delman/topbar/090032de157d9286b064d532b7e8e7352607ec18/TopBar.exe
-sha256=8014a9981dbb584530d52ab0d94ed11f0c3bb31e816347dad6f3431eff0932c3
-sig=0ccfdd2157ed9f874d4c009a33769d8f1be89859e61c72767f8d0086c9ee8f3a31dc9a93af959a37a22c7e7f212dc01801445e412f28f0b521b04868bef76379
-notes=Developer Tools: added an optional Restart as Administrator button on Screen Share so a host can approve Windows permission once and let a helper control elevated apps like Task Manager
+exe=https://raw.githubusercontent.com/jesse-delman/topbar/14a50aa0185adb864c8106e81e537e959e965a6c/TopBar.exe
+sha256=5451c3d5fe683f2edffae8ef553bd7c058727fbe9c83be7e5bd33c6324ad3ef6
+sig=218e36d2e230151aba100426f69db11128320ec41fabf42d35eac2c7f438b3bfedeee3a3986af4686f440b1e5aa8f430e98c7cd2adbaf68cd63143e2102c8612
+notes=Developer Tools: added a clear Choose Files button (with Videos, Photos, Audio, and All files filters) next to Choose a Folder in Share Files
+new=added a clear Choose Files button (with Videos, Photos, Audio, and All files filters) next to Choose a Folder in Share Files
+n2=12.9.102|added a clear Choose Files button (with Videos, Photos, Audio, and All files filters) next to Choose a Folder in Share Files
 new=added an optional Restart as Administrator button on Screen Share so a host can approve Windows permission once and let a helper control elevated apps like Task Manager
 n2=12.9.101|added an optional Restart as Administrator button on Screen Share so a host can approve Windows permission once and let a helper control elevated apps like Task Manager
 new=fixed a Screen Share crash while controlling another PC by synchronizing video window close with frame drawing and handling decoder open failures cleanly
