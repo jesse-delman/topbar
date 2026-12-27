@@ -1,9 +1,11 @@
-version=12.9.97
+version=12.9.98
 mandatory=0
-exe=https://raw.githubusercontent.com/jesse-delman/topbar/da468359f71dcc6c05138366255a9d9ecd6a46c0/TopBar.exe
-sha256=dab3dd0d7e47fc190c0c79a316b30785ff2fbfac1b9d712c7f26879d94156463
-sig=915ad39a607c9cfc2dd0380feb699c64c8d55394e942b163ac21c4bbfb6c77241c6ea8f6d8c30f4a39e27bbb430825bfda9f31eac499f2cd3a43ffe3718aaa7a
-notes=Developer Tools: restored Screen Share's original bitrate, pacing, keyframe spacing, and congestion recovery curve so streaming stays smooth and lag-free
+exe=https://raw.githubusercontent.com/jesse-delman/topbar/0751757563536721c442bb6900ec87a02454adee/TopBar.exe
+sha256=e862571e63cbec56a2536c33bce1c0d67c97cbde622f7c057ab2482287c7f100
+sig=94c698951b16e0b10dbbf896bf39f9a8eb1ad57219fc69b4d0a353b31869488c00bad02e91e9b9bb1c0a53273074e2b9d78bfaf59dda2fa01d9fbcea090d43bc
+notes=Developer Tools: fixed F11 true fullscreen in Screen Share so it sits cleanly above your menu bar and taskbar (with the draggable Exit Fullscreen pill on top)
+new=fixed F11 true fullscreen in Screen Share so it sits cleanly above your menu bar and taskbar (with the draggable Exit Fullscreen pill on top)
+n2=12.9.98|fixed F11 true fullscreen in Screen Share so it sits cleanly above your menu bar and taskbar (with the draggable Exit Fullscreen pill on top)
 new=restored Screen Share's original bitrate, pacing, keyframe spacing, and congestion recovery curve so streaming stays smooth and lag-free
 n2=12.9.97|restored Screen Share's original bitrate, pacing, keyframe spacing, and congestion recovery curve so streaming stays smooth and lag-free
 new=clicking the Screen Share top bar keeps shortcuts on your own PC (including F11 for true fullscreen over the whole monitor), while clicking inside the screen sends keys to the other PC
