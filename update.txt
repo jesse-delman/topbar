@@ -1,9 +1,11 @@
-version=12.9.109
+version=12.9.110
 mandatory=0
-exe=https://raw.githubusercontent.com/jesse-delman/topbar/ad042447c0b58a90e2094c0e1bec2100b1de2c1c/TopBar.exe
-sha256=774606a093aaee935fe3446937cfc2529d686f41e6f9c11fdd134519ad8e131c
-sig=eb9700ced1bbcec83e0e1c314105dd0df6875a1885050573a75f4571fec626b85ed6305b2eb830e60dfd7c6341aa69891e1f5cdd1c3ee64d849984a3760a22aa
-notes=Screen Recorder: click Use as Camera, then pick TopBar Camera in your call or browser. It shows exactly what the recorder shows and turns off when you close the recorder
+exe=https://raw.githubusercontent.com/jesse-delman/topbar/8514007d70b8e8a0015dde0ff67db764eecb81b1/TopBar.exe
+sha256=975ec46f9c4dfed1796e552dfafb69c9be3df28d7c247d195f0ef8f49bad6831
+sig=d4e005b2a551ca83d69bd6c83907c40ac05a55dbbcf8e297916ecf1f531fc46cd12b933d28d310be698bdd7b9ec2f7a07b74207b79c97cd0f69e00bac362c09c
+notes=Apps: every app icon is redrawn in the colorful layered style of the Wallpapers icon, in light and dark
+new=every app icon is redrawn in the colorful layered style of the Wallpapers icon, in light and dark
+n2=12.9.110|every app icon is redrawn in the colorful layered style of the Wallpapers icon, in light and dark
 new=click Use as Camera, then pick TopBar Camera in your call or browser. It shows exactly what the recorder shows and turns off when you close the recorder
 n2=12.9.109|click Use as Camera, then pick TopBar Camera in your call or browser. It shows exactly what the recorder shows and turns off when you close the recorder
 new=completely new. The game you are on fills the window with its own picture and logo, what you played last is right under it, and all your games are below
