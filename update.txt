@@ -1,9 +1,11 @@
-version=12.9.112
+version=12.9.113
 mandatory=0
-exe=https://raw.githubusercontent.com/jesse-delman/topbar/57cf1319e41048fdd8ad85f05c046000cd557d3f/TopBar.exe
-sha256=aea76bdec3f43acdace0386f1964864425824539efbd0a92a55dd3d90b4c0310
-sig=c34052b50919fc9a78e93eb29ed1b0fdbdfc368bc6d982e07ec67a4d665ffae8b97b7b96a7be1fa6d6949cf4d1be1447988660c9aafac03808fae2eadad3f9cc
-notes=Search: do several things from one sentence, like open Spotify then set volume to 30 and lock the screen; Search: restart any app by typing restart and its name; Search: 1 hour and 30 minutes counts as one timer
+exe=https://raw.githubusercontent.com/jesse-delman/topbar/8e9014613d5a4a537f1bf771b4a3383e2c4173b8/TopBar.exe
+sha256=58975137c7ec234068ea1a71dd9f01c21ea785f0ba8d3fc5a05e68fc2ef1c009
+sig=63d72044946f6de48befaa091c429e29f5b647611ceaefdc4fad96af83af0021bbe93dad3f73c3faebdcaae480ff1e62de63b3f5b796d932739e5b065435924e
+notes=Game Library: finds your itch.io games, and leaves out deleted games, add-ons and engines
+new=finds your itch.io games, and leaves out deleted games, add-ons and engines
+n2=12.9.113|finds your itch.io games, and leaves out deleted games, add-ons and engines
 new=do several things from one sentence, like open Spotify then set volume to 30 and lock the screen
 n2=12.9.112|do several things from one sentence, like open Spotify then set volume to 30 and lock the screen
 new=restart any app by typing restart and its name
