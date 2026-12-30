@@ -18,15 +18,15 @@
 
 <p align="center">
   <picture>
-    <source type="image/avif" srcset="https://jesse-delman.github.io/topbar/p/film-11.avif">
-    <img src="https://jesse-delman.github.io/topbar/p/film-11.webp" width="100%" alt="Meet TopBar. A black screen turns into a real desktop. Spotlight opens and types: play drake. It becomes nine desktops, all typing something different: dinner with sam friday 7pm, days until christmas, 20 miles in km. One bar. Every app: its menus in a browser and in File Explorer, music, Control Center and the calendar. Make it yours: sliders move in Settings and the whole desktop changes with them, then seven different desktops fly by. 24 apps. Built in. New things almost every day. Ask for a feature: requests come in and each one is added. TopBar. It just works.">
+    <source type="image/avif" srcset="https://jesse-delman.github.io/topbar/p/film-12.avif">
+    <img src="https://jesse-delman.github.io/topbar/p/film-12.webp" width="100%" alt="Meet TopBar. A black screen turns into a real desktop. Spotlight opens and types: play drake. It becomes nine desktops, all typing something different: dinner with sam friday 7pm, days until christmas, 20 miles in km. One bar. Every app: its menus in a browser and in File Explorer, music, Control Center and the calendar. Make it yours: sliders move in Settings and the whole desktop changes with them, then seven different desktops fly by. 24 apps. Built in. New things almost every day. Ask for a feature: requests come in and each one is added. TopBar. It just works.">
   </picture>
 </p>
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://jesse-delman.github.io/topbar/p/looks-5-dark.webp">
-    <img src="https://jesse-delman.github.io/topbar/p/looks-5-light.webp" width="100%" alt="Make it yours. Your bar, your widgets, your wallpaper. Nine real desktops that each look completely different, and every one of them is TopBar.">
+    <source media="(prefers-color-scheme: dark)" srcset="https://jesse-delman.github.io/topbar/p/looks-6-dark.webp">
+    <img src="https://jesse-delman.github.io/topbar/p/looks-6-light.webp" width="100%" alt="Make it yours. Your bar, your widgets, your wallpaper. Nine real desktops that each look completely different, and every one of them is TopBar.">
   </picture>
 </p>
 
