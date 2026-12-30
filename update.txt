@@ -1,9 +1,11 @@
-version=12.9.104
+version=12.9.105
 mandatory=0
-exe=https://raw.githubusercontent.com/jesse-delman/topbar/f177115e116241ee11c8c673e0695879d093ca59/TopBar.exe
-sha256=74ed801acf06eaee698d949c7cab5fc32291ee0dea0ea69a159d633a990b1f59
-sig=92da6dc99cd250500547da2f4770cb362f1a226e4bd558effdff0e9cae8ca9af5ea463d95ad23d46b4bda3ab7c7abea21c457550e90334a8a430e4912aab5ea9
-notes=Network: stays smooth offline with no freeze popups; Clips: fixed crash, ultrawide encoder errors, stuck 0%, and fullscreen clipping; Mic & Sound: added Mic Cleaning toggle and reduced static; Widgets: fixed ultrawide clock centering; Screenshots: fixed fullscreen and added Game Overlay close button
+exe=https://raw.githubusercontent.com/jesse-delman/topbar/7f5009b24eb7a9c444061e6357fac2e4f71c3b9b/TopBar.exe
+sha256=d1ae0b61da51802a4caf3664e5a3455a7a503b5a11fa5ca7149d60c401a65c69
+sig=adb4c81a0e7b8c97b5ee31e5a9979f3a5c7f6edd8c37318b758477e9f4f44df5ac088f84bdf47fa19123e7e82416995f1795c75d48df43c1f2bb31f9dc50bc3e
+notes=Announcements: replies sent from an announcement now show as Reply to your announcement instead of Answer to your reply
+new=replies sent from an announcement now show as Reply to your announcement instead of Answer to your reply
+n2=12.9.105|replies sent from an announcement now show as Reply to your announcement instead of Answer to your reply
 new=stays smooth offline with no freeze popups
 n2=12.9.104|stays smooth offline with no freeze popups
 new=fixed crash, ultrawide encoder errors, stuck 0%, and fullscreen clipping
