@@ -1,9 +1,11 @@
-version=12.9.108
+version=12.9.109
 mandatory=0
-exe=https://raw.githubusercontent.com/jesse-delman/topbar/f1825860915b60a95c840833b915034ace5de92b/TopBar.exe
-sha256=6ee5b933aa72a082aa8d922beba30a53d60441991321be2715bd11c33c8a2d69
-sig=951d67ca66b499e05ccac63964c7750f09e8d34f7b097f1dbef46527527f41b21cd2647cb96082bc4c8a4da61ad17927c70658b64976c05dd67b6b2d82731492
-notes=Game Library: completely new. The game you are on fills the window with its own picture and logo, what you played last is right under it, and all your games are below
+exe=https://raw.githubusercontent.com/jesse-delman/topbar/ad042447c0b58a90e2094c0e1bec2100b1de2c1c/TopBar.exe
+sha256=774606a093aaee935fe3446937cfc2529d686f41e6f9c11fdd134519ad8e131c
+sig=eb9700ced1bbcec83e0e1c314105dd0df6875a1885050573a75f4571fec626b85ed6305b2eb830e60dfd7c6341aa69891e1f5cdd1c3ee64d849984a3760a22aa
+notes=Screen Recorder: click Use as Camera, then pick TopBar Camera in your call or browser. It shows exactly what the recorder shows and turns off when you close the recorder
+new=click Use as Camera, then pick TopBar Camera in your call or browser. It shows exactly what the recorder shows and turns off when you close the recorder
+n2=12.9.109|click Use as Camera, then pick TopBar Camera in your call or browser. It shows exactly what the recorder shows and turns off when you close the recorder
 new=completely new. The game you are on fills the window with its own picture and logo, what you played last is right under it, and all your games are below
 n2=12.9.108|completely new. The game you are on fills the window with its own picture and logo, what you played last is right under it, and all your games are below
 new=numbers and clocks stay perfectly still while they change, and never nudge what is next to them
