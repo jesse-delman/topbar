@@ -1,9 +1,11 @@
-version=12.9.105
+version=12.9.106
 mandatory=0
-exe=https://raw.githubusercontent.com/jesse-delman/topbar/7f5009b24eb7a9c444061e6357fac2e4f71c3b9b/TopBar.exe
-sha256=d1ae0b61da51802a4caf3664e5a3455a7a503b5a11fa5ca7149d60c401a65c69
-sig=adb4c81a0e7b8c97b5ee31e5a9979f3a5c7f6edd8c37318b758477e9f4f44df5ac088f84bdf47fa19123e7e82416995f1795c75d48df43c1f2bb31f9dc50bc3e
-notes=Announcements: replies sent from an announcement now show as Reply to your announcement instead of Answer to your reply
+exe=https://raw.githubusercontent.com/jesse-delman/topbar/99ffe8db9b3728ae8ca0e6da1bb6d95a454f34ad/TopBar.exe
+sha256=f0130d3966fbd7aff6bf9d372882935c2e6845b445b1014d5b9433d66bf27bee
+sig=3e8f5156fc308cbcf44bc810930ac063f0a0831336d0a77e889963e75feccf409cd4b7be56426af3752994a79092d09b106bd2542ff9311ce68012439c79a446
+notes=Clips: uses less memory while it keeps your last moments
+new=uses less memory while it keeps your last moments
+n2=12.9.106|uses less memory while it keeps your last moments
 new=replies sent from an announcement now show as Reply to your announcement instead of Answer to your reply
 n2=12.9.105|replies sent from an announcement now show as Reply to your announcement instead of Answer to your reply
 new=stays smooth offline with no freeze popups
