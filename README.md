@@ -18,15 +18,15 @@
 
 <p align="center">
   <picture>
-    <source type="image/avif" srcset="https://jesse-delman.github.io/topbar/p/film-10.avif">
-    <img src="https://jesse-delman.github.io/topbar/p/film-10.webp" width="100%" alt="Meet TopBar. Just type: remind me to call mom at 6pm, and it reminds you. Days until christmas, time in tokyo: it knows. Dinner with Sam friday 7pm lands in your calendar. Add eggs to my note, and it writes it down. All in one place: a timer in the menu bar, the next song, and the volume of just one app. Make it yours: your apps, your weather, your music, and five completely different desktops. Just ask: shake the mouse and ask for a feature. TopBar. It just works.">
+    <source type="image/avif" srcset="https://jesse-delman.github.io/topbar/p/film-11.avif">
+    <img src="https://jesse-delman.github.io/topbar/p/film-11.webp" width="100%" alt="Meet TopBar. A black screen turns into a real desktop. Spotlight opens and types: play drake. It becomes nine desktops, all typing something different: dinner with sam friday 7pm, days until christmas, 20 miles in km. One bar. Every app: its menus in a browser and in File Explorer, music, Control Center and the calendar. Make it yours: sliders move in Settings and the whole desktop changes with them, then seven different desktops fly by. 24 apps. Built in. New things almost every day. Ask for a feature: requests come in and each one is added. TopBar. It just works.">
   </picture>
 </p>
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://jesse-delman.github.io/topbar/p/looks-4-dark.webp">
-    <img src="https://jesse-delman.github.io/topbar/p/looks-4-light.webp" width="100%" alt="Make it yours. The bar, the taskbar, the glass, the widgets, the wallpaper. Change all of it, or none of it. Six desktops that each look completely different.">
+    <source media="(prefers-color-scheme: dark)" srcset="https://jesse-delman.github.io/topbar/p/looks-5-dark.webp">
+    <img src="https://jesse-delman.github.io/topbar/p/looks-5-light.webp" width="100%" alt="Make it yours. Your bar, your widgets, your wallpaper. Nine real desktops that each look completely different, and every one of them is TopBar.">
   </picture>
 </p>
 
@@ -53,8 +53,8 @@
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://jesse-delman.github.io/topbar/p/memory-7-dark.webp">
-    <img src="https://jesse-delman.github.io/topbar/p/memory-7-light.webp" width="100%" alt="Barely there. The memory all of TopBar uses while that app works, next to an app that does only that one job. Text Editor, open: 16 MB, VS Code 1,055 MB. Clips, saving the last 30 seconds: 135 MB, Medal 600 MB. Wallpapers, playing a 4K video: 65 MB, Lively Wallpaper with a simple rain scene 246 MB. Screen Recorder, recording at 1080p and 60 FPS: 200 MB, OBS Studio 290 MB. Auto Presser, open: 29 MB, OP Auto Clicker 12 MB.">
+    <source media="(prefers-color-scheme: dark)" srcset="https://jesse-delman.github.io/topbar/p/memory-8-dark.webp">
+    <img src="https://jesse-delman.github.io/topbar/p/memory-8-light.webp" width="100%" alt="Barely there. The memory all of TopBar uses while that app works, next to an app that does only that one job. Text Editor, open: 7 MB, VS Code 1,055 MB. Clips, saving the last 30 seconds: 97 MB, Medal 600 MB. Wallpapers, playing a 4K video: 58 MB, Lively Wallpaper with a simple rain scene 246 MB. Screen Recorder, recording at 1080p and 60 FPS: 108 MB, OBS Studio with x264 692 MB. Auto Presser, open: 5 MB, OP Auto Clicker 12 MB.">
   </picture>
 </p>
 
@@ -125,10 +125,10 @@ It updates by itself while you’re away from your PC. You can turn that off in 
 <b>Memory</b>
 <ul>
   <li>The other apps are only here to compare, too. None of them come with TopBar.</li>
-  <li>Measured again from scratch on December 25, 2026, on an AMD Ryzen 5 7430U with 16 GB of memory and Windows 11. Some older numbers here were too low, because they left out graphics memory or were taken while an app was waiting.</li>
-  <li>TopBar, OBS Studio, VS Code and OP Auto Clicker are measured the same way: normal memory plus graphics memory, after about half a minute of real use. TopBar’s number is the whole app, without widgets on the desktop. Widgets add more.</li>
+  <li>TopBar and OBS Studio were measured again on December 30, 2026, on an AMD Ryzen 5 7430U with 16 GB of memory and Windows 11. VS Code and OP Auto Clicker are from December 25, on the same PC.</li>
+  <li>TopBar, OBS Studio, VS Code and OP Auto Clicker are measured the same way: normal memory plus graphics memory, after about half a minute of real use. TopBar’s number is the whole app, after the clean-up it does by itself, and without widgets on the desktop. Widgets add more.</li>
   <li>Clips is measured while saving the last 30 seconds of a moving window at 1080p and 60 frames a second. Wallpapers plays a 4K video at 60 frames a second. The first time you use a video, TopBar needs about 500 MB for under a minute to make a lighter copy of it.</li>
-  <li>Screen Recorder and OBS Studio recorded the same moving screen at 1080p and 60 frames a second. OBS had one screen and no extras. With more scenes and sources it uses more.</li>
+  <li>Screen Recorder and OBS Studio recorded the same moving screen at 1080p and 60 frames a second. OBS had one screen, its window open, and x264, which records with the processor. The older number here, about 290 MB, was OBS set to record with the graphics card, its lightest way. TopBar records with the graphics card.</li>
   <li>VS Code had one small file open and no extensions.</li>
   <li>Medal is what <a href="https://support.medal.tv/support/discussions/topics/48000566594">Medal’s own team</a> says it uses.</li>
   <li>Lively Wallpaper is <a href="https://www.windowscentral.com/software-apps/wallpaper-engine-vs-lively-wallpaper">Windows Central’s test</a> with a simple rain wallpaper. With a YouTube video it used 800 MB.</li>
@@ -141,6 +141,7 @@ It updates by itself while you’re away from your PC. You can turn that off in 
 <br>
 <ul>
   <li>Game footage, shortened and cropped, from these videos: “Forza Horizon 6 - Native 4k Ray Tracing RTX 5090 Graphics!”, “North Korea Invades South Korea - Call of Duty: Modern Warfare 4”, “RDR2 PC - Attacking the Braithwaite Manor”, “The Last of Us: DLSS 5 Gameplay &amp; Cinematics” and “The Unluckiest NPC You’ll Ever See”. The videos and games belong to their owners, who aren’t connected to TopBar.</li>
+  <li>The browser in the film shows this page.</li>
   <li>Mountain photo, turned black and white: <a href="https://commons.wikimedia.org/wiki/File:Rainier20200906.jpg">Mount Rainier</a> by Caleb Riston (CC0).</li>
   <li>TopBar uses <a href="https://rsms.me/inter/">Inter</a> (SIL Open Font License 1.1), <a href="https://github.com/spotify/basic-pitch">Basic Pitch</a> by Spotify (Apache License 2.0) and Demucs. Wallpapers come from <a href="https://wallhaven.cc">Wallhaven</a>, <a href="https://motionbgs.com">MotionBGs</a>, <a href="https://images.nasa.gov">NASA</a>, <a href="https://commons.wikimedia.org">Wikimedia Commons</a>, the <a href="https://archive.org">Internet Archive</a>, Bing and your own Wallpaper Engine library. Clock Store skins belong to their authors.</li>
 </ul>
