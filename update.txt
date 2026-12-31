@@ -1,9 +1,11 @@
-version=12.9.118
+version=12.9.119
 mandatory=0
-exe=https://raw.githubusercontent.com/jesse-delman/topbar/d99e1403f52e259fab5fba2712d12cc801122d75/TopBar.exe
-sha256=7df1ed9483319d448df871a8d2577febe91280eaee1976ad6840feacc9b4f58f
-sig=09690ca2bd9c1fea1ad3fd407b502fd60737adcfd251a6d2aef61eefadd63c3f3a269771af8137900f319511865e88ea588fde0eb965235f4ae767a76b0d8f7a
-notes=Menu Bar: numbers look normal again; Widgets: App Launcher is symmetrical; Mic: clearer, truer voices, fewer dropouts; Taskbar: Windows key shows it when hidden; Developer Tools: Downloader has an Install button and reads more music links; TopBar: fixed a freeze
+exe=https://raw.githubusercontent.com/jesse-delman/topbar/59fdd5efe38be2ff93510cd3317df539d7064429/TopBar.exe
+sha256=ec6ccb216e12027f503be17b6b25de1de60fbd3723510d46f6e55091b42772dd
+sig=3b58d44431486c3537c871254f0e7951ac4b3c99794301f3dd68e22978e20fb191a0ed5a4f6e5e284454510fe455262cb6f5b89f7c8a5c801ae97adad252ee1b
+notes=Mic: the soundboard now takes almost any sound or video file, up to 5 minutes long
+new=the soundboard now takes almost any sound or video file, up to 5 minutes long
+n2=12.9.119|the soundboard now takes almost any sound or video file, up to 5 minutes long
 new=numbers look normal again
 n2=12.9.118|numbers look normal again
 new=App Launcher is symmetrical
