@@ -1,9 +1,11 @@
-version=12.9.114
-mandatory=0
-exe=https://raw.githubusercontent.com/jesse-delman/topbar/60551ab39e52a10e97b8834b6f9ebbe862e870ff/TopBar.exe
-sha256=6ec2e5e7c324ccf798d463da3e586428f8646a6173a25cc381c679ed92c00536
-sig=d5e08bc818e5e6deddc3bddb16a4f7b56813b32cc0e18bd31bfc4d22fe7c299a911c102c3d27f0868f6dd7bb169794d30847ffe6bdfe72d57bfc3b4030d2263a
-notes=Search: understands what to do with your windows in any words, like fill all apps; Speed: the menu bar and taskbar keep working when memory runs short; TopBar: checked longer by antivirus before each update
+version=12.9.115
+mandatory=1
+exe=https://raw.githubusercontent.com/jesse-delman/topbar/e816499be335320112b100aa86bac1730075eeb9/TopBar.exe
+sha256=b709ede3c88389734881c9c9319f7b138cf470852977e6567bba955d77e0b648
+sig=fc0beea211fd02f2005b4d432eb5e9b1cce7cd451e0b89124ca641741564840e7e8a830ab98d063b1e7db72920fd3eec42ee7ffc704ba1a600d3f60a24aa72f6
+notes=Apps: the clean app icons are back everywhere, and the redrawn set is gone
+new=the clean app icons are back everywhere, and the redrawn set is gone
+n2=12.9.115|the clean app icons are back everywhere, and the redrawn set is gone
 new=understands what to do with your windows in any words, like fill all apps
 n2=12.9.114|understands what to do with your windows in any words, like fill all apps
 new=the menu bar and taskbar keep working when memory runs short
