@@ -1,9 +1,11 @@
-version=12.9.119
+version=12.9.120
 mandatory=0
-exe=https://raw.githubusercontent.com/jesse-delman/topbar/59fdd5efe38be2ff93510cd3317df539d7064429/TopBar.exe
-sha256=ec6ccb216e12027f503be17b6b25de1de60fbd3723510d46f6e55091b42772dd
-sig=3b58d44431486c3537c871254f0e7951ac4b3c99794301f3dd68e22978e20fb191a0ed5a4f6e5e284454510fe455262cb6f5b89f7c8a5c801ae97adad252ee1b
-notes=Mic: the soundboard now takes almost any sound or video file, up to 5 minutes long
+exe=https://raw.githubusercontent.com/jesse-delman/topbar/01d16677107a151e304301a1b31b0a3a8fa6ba29/TopBar.exe
+sha256=bec9095fbb6641dd5b070388c0f2be9e7b68fb8e6fa60d278721e64da6c95920
+sig=62c4d236ef359127c422c394bae8c7c82b5b39b937eeca03408447757bea191b9e0783e74510a7d4e5cffc635ed2fdb20b0d57950cf960aabc1f67c01c1f84e7
+notes=Developer Tools: new Misc section with the Downloader and Dorm Studio, which draws photos in a game and cuts songs into clips
+new=new Misc section with the Downloader and Dorm Studio, which draws photos in a game and cuts songs into clips
+n2=12.9.120|new Misc section with the Downloader and Dorm Studio, which draws photos in a game and cuts songs into clips
 new=the soundboard now takes almost any sound or video file, up to 5 minutes long
 n2=12.9.119|the soundboard now takes almost any sound or video file, up to 5 minutes long
 new=numbers look normal again
