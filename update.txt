@@ -1,9 +1,11 @@
-version=12.9.120
+version=12.9.121
 mandatory=0
-exe=https://raw.githubusercontent.com/jesse-delman/topbar/01d16677107a151e304301a1b31b0a3a8fa6ba29/TopBar.exe
-sha256=bec9095fbb6641dd5b070388c0f2be9e7b68fb8e6fa60d278721e64da6c95920
-sig=62c4d236ef359127c422c394bae8c7c82b5b39b937eeca03408447757bea191b9e0783e74510a7d4e5cffc635ed2fdb20b0d57950cf960aabc1f67c01c1f84e7
-notes=Developer Tools: new Misc section with the Downloader and Dorm Studio, which draws photos in a game and cuts songs into clips
+exe=https://raw.githubusercontent.com/jesse-delman/topbar/2a0eaa0c1518cea392d66427b7f5e565440b031e/TopBar.exe
+sha256=dd289723305330b85da91f5b54155b7531dd7ef2d54a553a09c34ce3ae5029a0
+sig=0830accb921c1faf9ff1abe5d0c2df5dde00cb1c64eec0bead20ae4d8b99cf6ef2082a60a2a81cc690a81d8880ec23ad993e18c699cc3a4f6849d5d9a9e18869
+notes=Developer Tools: Dorm Studio draws much faster, has new looks, fixes spots it missed and stops if the game goes black. Misc is now folded away
+new=Dorm Studio draws much faster, has new looks, fixes spots it missed and stops if the game goes black. Misc is now folded away
+n2=12.9.121|Dorm Studio draws much faster, has new looks, fixes spots it missed and stops if the game goes black. Misc is now folded away
 new=new Misc section with the Downloader and Dorm Studio, which draws photos in a game and cuts songs into clips
 n2=12.9.120|new Misc section with the Downloader and Dorm Studio, which draws photos in a game and cuts songs into clips
 new=the soundboard now takes almost any sound or video file, up to 5 minutes long
