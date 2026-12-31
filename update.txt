@@ -1,9 +1,11 @@
-version=12.9.121
+version=12.9.122
 mandatory=0
-exe=https://raw.githubusercontent.com/jesse-delman/topbar/2a0eaa0c1518cea392d66427b7f5e565440b031e/TopBar.exe
-sha256=dd289723305330b85da91f5b54155b7531dd7ef2d54a553a09c34ce3ae5029a0
-sig=0830accb921c1faf9ff1abe5d0c2df5dde00cb1c64eec0bead20ae4d8b99cf6ef2082a60a2a81cc690a81d8880ec23ad993e18c699cc3a4f6849d5d9a9e18869
-notes=Developer Tools: Dorm Studio draws much faster, has new looks, fixes spots it missed and stops if the game goes black. Misc is now folded away
+exe=https://raw.githubusercontent.com/jesse-delman/topbar/9e95780263e164e09fcfbb53f1de1d3594563d02/TopBar.exe
+sha256=58cff6e4075dff67c9016814c9d7f3a57ce9a6f4593cf5630f59467ca75e21be
+sig=e431014374a05eb2e3028200c0d0cab40247720a30fc0e608f5142accb1893a2f1e19b581a347983904407676cb8e85092c0fd3b68fad4f9a1f532bc4e7e7798
+notes=Developer Tools: Dorm Studio has a new Fastest quality, leaves no gaps, keeps see-through parts empty and tries again when the marker misses a color
+new=Dorm Studio has a new Fastest quality, leaves no gaps, keeps see-through parts empty and tries again when the marker misses a color
+n2=12.9.122|Dorm Studio has a new Fastest quality, leaves no gaps, keeps see-through parts empty and tries again when the marker misses a color
 new=Dorm Studio draws much faster, has new looks, fixes spots it missed and stops if the game goes black. Misc is now folded away
 n2=12.9.121|Dorm Studio draws much faster, has new looks, fixes spots it missed and stops if the game goes black. Misc is now folded away
 new=new Misc section with the Downloader and Dorm Studio, which draws photos in a game and cuts songs into clips
