@@ -1,9 +1,11 @@
-version=12.9.126
+version=12.9.127
 mandatory=0
-exe=https://raw.githubusercontent.com/jesse-delman/topbar/42af5fadbcc6446aa64b424f613456b8fab213cd/TopBar.exe
-sha256=b1e3d12b908ab67e6e8767a6600797088784edd72b7afb6df9596537767e7d0c
-sig=e1384c56f26f451f61f554f03067e420dd09f311b4ecb4a19426364dfdf60daee4c9437b8c6094fb636a09a155ed0176f5c871f99eb6a903c4972766831038d5
-notes=Developer Tools: Screen Share no longer gets stuck on waiting for their screen, and it is clearer that running as administrator is optional
+exe=https://raw.githubusercontent.com/jesse-delman/topbar/07691986082b0d983a7712c3d0db8125bb44e33e/TopBar.exe
+sha256=f8f2e9795e708059e63b6eefb8dbc42ba4c7ec810bd5ff45df5e0332261459a2
+sig=06846fcba3b1a691502c29b76de9e8304537953ba8e285864c129b565dd91e1f1e5f0bd351aaae525554f598354e6dc62daabba63ffa0bbbcaae0531f44b0109
+notes=Developer Tools: Screen Share now shows the picture on slow or shaky internet instead of waiting forever, and lowers the quality by itself when needed
+new=Screen Share now shows the picture on slow or shaky internet instead of waiting forever, and lowers the quality by itself when needed
+n2=12.9.127|Screen Share now shows the picture on slow or shaky internet instead of waiting forever, and lowers the quality by itself when needed
 new=Screen Share no longer gets stuck on waiting for their screen, and it is clearer that running as administrator is optional
 n2=12.9.126|Screen Share no longer gets stuck on waiting for their screen, and it is clearer that running as administrator is optional
 new=Dorm Studio waits when another window pops up, checks the canvas spot first and draws a bit faster
