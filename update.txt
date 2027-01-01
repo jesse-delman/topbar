@@ -1,9 +1,11 @@
-version=12.9.132
+version=12.9.133
 mandatory=0
-exe=https://raw.githubusercontent.com/jesse-delman/topbar/69c7305720426648ead3a2c6391d42c8da30ef2a/TopBar.exe
-sha256=4e4015851ba6bed1719807ba56f21c68868f68981a4f5ec9c20b3479c81bc291
-sig=d4fb31a25971d46f353b7d307b70ab3bf2e743e8d289fdc174e71280775a5cc8205d9a36e3bbf1ac2417bf9eaa39530e7a0cdee963dae0b5ee1494b61631de77
-notes=Mic: TopBar no longer freezes when a microphone or headset gets stuck, and the mic starts again by itself
+exe=https://raw.githubusercontent.com/jesse-delman/topbar/247e8dcfecd8a3c81d6916d183f7102bae45cadd/TopBar.exe
+sha256=01effaf4b00661abead719aa827f464bd3f6a6d74416dac79503891a3fc2c663
+sig=996ffb80df98d38048450980efa3348cb3ff84d3190250ce16c8cb700cbd305e631cefe4d28381a26f80352cb840de6b4456461c061e012090030f05abaee5e4
+notes=Developer Tools: Misc has two new tools, Wireless Keyboard types on your Quest or phone over Bluetooth and Phone Speaker plays your PC's sound on your iPhone or any other phone
+new=Misc has two new tools, Wireless Keyboard types on your Quest or phone over Bluetooth and Phone Speaker plays your PC's sound on your iPhone or any other phone
+n2=12.9.133|Misc has two new tools, Wireless Keyboard types on your Quest or phone over Bluetooth and Phone Speaker plays your PC's sound on your iPhone or any other phone
 new=TopBar no longer freezes when a microphone or headset gets stuck, and the mic starts again by itself
 n2=12.9.132|TopBar no longer freezes when a microphone or headset gets stuck, and the mic starts again by itself
 new=Dorm Studio sound steps are corrected to match the real game, only two wires now, and a song of up to 5 minutes goes in as one recording
