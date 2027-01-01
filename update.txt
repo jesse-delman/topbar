@@ -1,9 +1,11 @@
-version=12.9.130
+version=12.9.131
 mandatory=0
-exe=https://raw.githubusercontent.com/jesse-delman/topbar/f1e5ac31184579818f792e129cee7ec8bbc69b12/TopBar.exe
-sha256=38295533d6276cdb1188c5fe02b0634b6c475280d303fb3d68afa78079b3809e
-sig=8c41f67dfc8a8ddac4de2c11a4c9308a598e4938a8e8d17650d0abce0eaa23184d93d686ab7ee40a9778dfd60a04beacb46a4f920910a09f29a2dd868f897506
-notes=Developer Tools: Dorm Studio now shows how to put a song on a button one step at a time, with a big picture for every step
+exe=https://raw.githubusercontent.com/jesse-delman/topbar/2c81a009f233459d654c6489f1bffaafda7f1a9d/TopBar.exe
+sha256=624d27d297cd210e2abb7c1b1ba18f8b82469d4ceba99d91dbe7304968536a98
+sig=1f8cb9cd98a2240e079aab4e6b231a4ffad60fabe6512442d1ca17f3883f7cea9fb6107f9348adea7597e2116141ffad83dfa64ccafc0876e0498fddeec192d6
+notes=Developer Tools: Dorm Studio sound steps are corrected to match the real game, only two wires now, and a song of up to 5 minutes goes in as one recording
+new=Dorm Studio sound steps are corrected to match the real game, only two wires now, and a song of up to 5 minutes goes in as one recording
+n2=12.9.131|Dorm Studio sound steps are corrected to match the real game, only two wires now, and a song of up to 5 minutes goes in as one recording
 new=Dorm Studio now shows how to put a song on a button one step at a time, with a big picture for every step
 n2=12.9.130|Dorm Studio now shows how to put a song on a button one step at a time, with a big picture for every step
 new=Dorm Studio has a much clearer sound tutorial with pictures of the wires and how to add a button, and Squeeze fits up to 4 times as much of a song in one recording
