@@ -1,9 +1,11 @@
-version=12.9.135
+version=12.9.136
 mandatory=0
-exe=https://raw.githubusercontent.com/jesse-delman/topbar/4645bd1709426976604864fbeeee20876d920043/TopBar.exe
-sha256=889d9b8f1f2e15cbda6ba7c88462601133a5c5d4d833ac08c90647708d928d8a
-sig=ae0321b6eec912a0d702727f721e129b4f0f56c40a68bbeb7416751df159fc4eb072484991467c2f9cb47e1e76165ad0fa0eb4a92a97015d21e02ed2e9d5a52b
-notes=Developer Tools: Misc has Phone Mic, so your phone can be this PC's microphone over your own Wi-Fi; Recorder: it can record your voice from your phone
+exe=https://raw.githubusercontent.com/jesse-delman/topbar/6ba39d7731df8658502d33346e037ec0545d5d13/TopBar.exe
+sha256=cd3fb42c63c40e3cb07df559949bacbfb18c2ea8f7c4b061f42bb54ecc6790b5
+sig=78c81361e08692e7b35deb7110b97cce4ffdd6be8b128e27488b72cb820e5687b6e8592d63b5484e3fa4c3e27be217f40f4eadec845eb656027f53936c3b8d97
+notes=Developer Tools: Misc has a Dodgeball Live page, which needs its own file to work
+new=Misc has a Dodgeball Live page, which needs its own file to work
+n2=12.9.136|Misc has a Dodgeball Live page, which needs its own file to work
 new=Misc has Phone Mic, so your phone can be this PC's microphone over your own Wi-Fi
 n2=12.9.135|Misc has Phone Mic, so your phone can be this PC's microphone over your own Wi-Fi
 new=it can record your voice from your phone
