@@ -1,9 +1,11 @@
-version=12.9.129
+version=12.9.130
 mandatory=0
-exe=https://raw.githubusercontent.com/jesse-delman/topbar/900f6515f5739a0c9189b733a3c578b6369d461d/TopBar.exe
-sha256=ade3725740b8c333147de780f150ba78d8ce48bfc7685c26efcf6233355a8255
-sig=98ea6b15d152f7575aad16d4d90a716644cd36a5f2cd2d17a178e9557e5f991d9f6213130f7a70173b329725ea880f49a72cf78bae55fcdf422f367fd00681f2
-notes=Developer Tools: Dorm Studio has a much clearer sound tutorial with pictures of the wires and how to add a button, and Squeeze fits up to 4 times as much of a song in one recording
+exe=https://raw.githubusercontent.com/jesse-delman/topbar/f1e5ac31184579818f792e129cee7ec8bbc69b12/TopBar.exe
+sha256=38295533d6276cdb1188c5fe02b0634b6c475280d303fb3d68afa78079b3809e
+sig=8c41f67dfc8a8ddac4de2c11a4c9308a598e4938a8e8d17650d0abce0eaa23184d93d686ab7ee40a9778dfd60a04beacb46a4f920910a09f29a2dd868f897506
+notes=Developer Tools: Dorm Studio now shows how to put a song on a button one step at a time, with a big picture for every step
+new=Dorm Studio now shows how to put a song on a button one step at a time, with a big picture for every step
+n2=12.9.130|Dorm Studio now shows how to put a song on a button one step at a time, with a big picture for every step
 new=Dorm Studio has a much clearer sound tutorial with pictures of the wires and how to add a button, and Squeeze fits up to 4 times as much of a song in one recording
 n2=12.9.129|Dorm Studio has a much clearer sound tutorial with pictures of the wires and how to add a button, and Squeeze fits up to 4 times as much of a song in one recording
 new=Dorm Studio now says exactly what it is doing, also while it looks for gaps and fills them, and Sounds shows step by step how to record in the game
