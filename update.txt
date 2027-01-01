@@ -1,9 +1,11 @@
-version=12.9.139
+version=12.9.140
 mandatory=0
-exe=https://raw.githubusercontent.com/jesse-delman/topbar/5bedb61c38edf6865eb35b3b03c1107fcdad11a5/TopBar.exe
-sha256=2fa583a35d546302d2220643ea410250b18efecfb320a695ef95988b787518b3
-sig=fad0e25a2bb51b72627fcb04b55bbb3dae90f688b05832ae1f16284f7417adb4a2500471227c43516874303f5ff5ca5157ba034c63f7706510c5ccb6ebcfe138
-notes=Developer Tools: the Dodgeball Live page keeps its file after you add it once, and shows everything inside the page instead of a separate window
+exe=https://raw.githubusercontent.com/jesse-delman/topbar/b1f0a98995a15873c484f8cec7eb597ecb550f46/TopBar.exe
+sha256=2bfe859b7596005ef4b6cb8df3207333ce65a0ca383542697ee2f291fb14d018
+sig=d66786ca9f65c491690c179df65652bf2da366a23341c4067f8f42b5d63e16281ca093bbd813d0c20ffbd8cc44e830fb7de5bb4a5a75d82abc6ac5659552c940
+notes=Developer Tools: Wireless Keyboard has its own way for a Quest, over a cable or Wi-Fi, with a free helper you download with a button
+new=Wireless Keyboard has its own way for a Quest, over a cable or Wi-Fi, with a free helper you download with a button
+n2=12.9.140|Wireless Keyboard has its own way for a Quest, over a cable or Wi-Fi, with a free helper you download with a button
 new=the Dodgeball Live page keeps its file after you add it once, and shows everything inside the page instead of a separate window
 n2=12.9.139|the Dodgeball Live page keeps its file after you add it once, and shows everything inside the page instead of a separate window
 new=Wireless Keyboard sends every shortcut, like Ctrl+A and Alt+Tab, and matches them to iPhone by itself
