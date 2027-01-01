@@ -1,9 +1,11 @@
-version=12.9.131
+version=12.9.132
 mandatory=0
-exe=https://raw.githubusercontent.com/jesse-delman/topbar/2c81a009f233459d654c6489f1bffaafda7f1a9d/TopBar.exe
-sha256=624d27d297cd210e2abb7c1b1ba18f8b82469d4ceba99d91dbe7304968536a98
-sig=1f8cb9cd98a2240e079aab4e6b231a4ffad60fabe6512442d1ca17f3883f7cea9fb6107f9348adea7597e2116141ffad83dfa64ccafc0876e0498fddeec192d6
-notes=Developer Tools: Dorm Studio sound steps are corrected to match the real game, only two wires now, and a song of up to 5 minutes goes in as one recording
+exe=https://raw.githubusercontent.com/jesse-delman/topbar/69c7305720426648ead3a2c6391d42c8da30ef2a/TopBar.exe
+sha256=4e4015851ba6bed1719807ba56f21c68868f68981a4f5ec9c20b3479c81bc291
+sig=d4fb31a25971d46f353b7d307b70ab3bf2e743e8d289fdc174e71280775a5cc8205d9a36e3bbf1ac2417bf9eaa39530e7a0cdee963dae0b5ee1494b61631de77
+notes=Mic: TopBar no longer freezes when a microphone or headset gets stuck, and the mic starts again by itself
+new=TopBar no longer freezes when a microphone or headset gets stuck, and the mic starts again by itself
+n2=12.9.132|TopBar no longer freezes when a microphone or headset gets stuck, and the mic starts again by itself
 new=Dorm Studio sound steps are corrected to match the real game, only two wires now, and a song of up to 5 minutes goes in as one recording
 n2=12.9.131|Dorm Studio sound steps are corrected to match the real game, only two wires now, and a song of up to 5 minutes goes in as one recording
 new=Dorm Studio now shows how to put a song on a button one step at a time, with a big picture for every step
