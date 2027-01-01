@@ -1,9 +1,11 @@
-version=12.9.140
+version=12.9.141
 mandatory=0
-exe=https://raw.githubusercontent.com/jesse-delman/topbar/b1f0a98995a15873c484f8cec7eb597ecb550f46/TopBar.exe
-sha256=2bfe859b7596005ef4b6cb8df3207333ce65a0ca383542697ee2f291fb14d018
-sig=d66786ca9f65c491690c179df65652bf2da366a23341c4067f8f42b5d63e16281ca093bbd813d0c20ffbd8cc44e830fb7de5bb4a5a75d82abc6ac5659552c940
-notes=Developer Tools: Wireless Keyboard has its own way for a Quest, over a cable or Wi-Fi, with a free helper you download with a button
+exe=https://raw.githubusercontent.com/jesse-delman/topbar/3eab90a4643715c1c880f49b0c3f4107c32146e0/TopBar.exe
+sha256=1bd76dac790ccab0aaa5c1bf73bae7f66c78041e68519e5ed5a1f1f8984dc098
+sig=6af35862abb58dd8fedc09edbbb969e53280a606c8f70544d0afe10701104300a8c4f84c97935b296a9f3eec755cc1d83a75478767c2f8a998f3881d9d0a9df7
+notes=Developer Tools: Wireless Keyboard goes wireless on a Quest by itself after you plug it in once, and tells you when to unplug the cable
+new=Wireless Keyboard goes wireless on a Quest by itself after you plug it in once, and tells you when to unplug the cable
+n2=12.9.141|Wireless Keyboard goes wireless on a Quest by itself after you plug it in once, and tells you when to unplug the cable
 new=Wireless Keyboard has its own way for a Quest, over a cable or Wi-Fi, with a free helper you download with a button
 n2=12.9.140|Wireless Keyboard has its own way for a Quest, over a cable or Wi-Fi, with a free helper you download with a button
 new=the Dodgeball Live page keeps its file after you add it once, and shows everything inside the page instead of a separate window
