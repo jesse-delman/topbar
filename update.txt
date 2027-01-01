@@ -1,9 +1,11 @@
-version=12.9.141
+version=12.9.142
 mandatory=0
-exe=https://raw.githubusercontent.com/jesse-delman/topbar/3eab90a4643715c1c880f49b0c3f4107c32146e0/TopBar.exe
-sha256=1bd76dac790ccab0aaa5c1bf73bae7f66c78041e68519e5ed5a1f1f8984dc098
-sig=6af35862abb58dd8fedc09edbbb969e53280a606c8f70544d0afe10701104300a8c4f84c97935b296a9f3eec755cc1d83a75478767c2f8a998f3881d9d0a9df7
-notes=Developer Tools: Wireless Keyboard goes wireless on a Quest by itself after you plug it in once, and tells you when to unplug the cable
+exe=https://raw.githubusercontent.com/jesse-delman/topbar/f1347487801477839684b5c8d67719e106161f9d/TopBar.exe
+sha256=6816729ad8768edd5bb9bbc93709c8b5d2f5716d3f0b2dfe351c34e9a0b7ab09
+sig=2070126d1921ec53943a26a9a0e179b5bbfed9a5b64264b787a726d1b2a492cfa406b1a0830901ddeeadb1e2c62a0fd81aead0fbd930cde50c67902a5c547451
+notes=Developer Tools: Wireless Keyboard can use your mouse on a Quest too, and Ctrl+Alt gives it back
+new=Wireless Keyboard can use your mouse on a Quest too, and Ctrl+Alt gives it back
+n2=12.9.142|Wireless Keyboard can use your mouse on a Quest too, and Ctrl+Alt gives it back
 new=Wireless Keyboard goes wireless on a Quest by itself after you plug it in once, and tells you when to unplug the cable
 n2=12.9.141|Wireless Keyboard goes wireless on a Quest by itself after you plug it in once, and tells you when to unplug the cable
 new=Wireless Keyboard has its own way for a Quest, over a cable or Wi-Fi, with a free helper you download with a button
