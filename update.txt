@@ -1,9 +1,11 @@
-version=12.9.128
+version=12.9.129
 mandatory=0
-exe=https://raw.githubusercontent.com/jesse-delman/topbar/c83e38baf956fec4e4c4bfa2e2c5c26fc73b51cb/TopBar.exe
-sha256=592144483d7a6048260e0303651b72cc155363a611dcbc687715e6fb3f10af90
-sig=325fc1ea5b600a02c201c89acf1a9371925e66d238bce28255db56d1b0323824fae10d5a4c64b2470aeb06d158210614514e935c1931fac3b06a90756830c42e
-notes=Developer Tools: Dorm Studio now says exactly what it is doing, also while it looks for gaps and fills them, and Sounds shows step by step how to record in the game
+exe=https://raw.githubusercontent.com/jesse-delman/topbar/900f6515f5739a0c9189b733a3c578b6369d461d/TopBar.exe
+sha256=ade3725740b8c333147de780f150ba78d8ce48bfc7685c26efcf6233355a8255
+sig=98ea6b15d152f7575aad16d4d90a716644cd36a5f2cd2d17a178e9557e5f991d9f6213130f7a70173b329725ea880f49a72cf78bae55fcdf422f367fd00681f2
+notes=Developer Tools: Dorm Studio has a much clearer sound tutorial with pictures of the wires and how to add a button, and Squeeze fits up to 4 times as much of a song in one recording
+new=Dorm Studio has a much clearer sound tutorial with pictures of the wires and how to add a button, and Squeeze fits up to 4 times as much of a song in one recording
+n2=12.9.129|Dorm Studio has a much clearer sound tutorial with pictures of the wires and how to add a button, and Squeeze fits up to 4 times as much of a song in one recording
 new=Dorm Studio now says exactly what it is doing, also while it looks for gaps and fills them, and Sounds shows step by step how to record in the game
 n2=12.9.128|Dorm Studio now says exactly what it is doing, also while it looks for gaps and fills them, and Sounds shows step by step how to record in the game
 new=Screen Share now shows the picture on slow or shaky internet instead of waiting forever, and lowers the quality by itself when needed
