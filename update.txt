@@ -1,9 +1,11 @@
-version=12.9.127
+version=12.9.128
 mandatory=0
-exe=https://raw.githubusercontent.com/jesse-delman/topbar/07691986082b0d983a7712c3d0db8125bb44e33e/TopBar.exe
-sha256=f8f2e9795e708059e63b6eefb8dbc42ba4c7ec810bd5ff45df5e0332261459a2
-sig=06846fcba3b1a691502c29b76de9e8304537953ba8e285864c129b565dd91e1f1e5f0bd351aaae525554f598354e6dc62daabba63ffa0bbbcaae0531f44b0109
-notes=Developer Tools: Screen Share now shows the picture on slow or shaky internet instead of waiting forever, and lowers the quality by itself when needed
+exe=https://raw.githubusercontent.com/jesse-delman/topbar/c83e38baf956fec4e4c4bfa2e2c5c26fc73b51cb/TopBar.exe
+sha256=592144483d7a6048260e0303651b72cc155363a611dcbc687715e6fb3f10af90
+sig=325fc1ea5b600a02c201c89acf1a9371925e66d238bce28255db56d1b0323824fae10d5a4c64b2470aeb06d158210614514e935c1931fac3b06a90756830c42e
+notes=Developer Tools: Dorm Studio now says exactly what it is doing, also while it looks for gaps and fills them, and Sounds shows step by step how to record in the game
+new=Dorm Studio now says exactly what it is doing, also while it looks for gaps and fills them, and Sounds shows step by step how to record in the game
+n2=12.9.128|Dorm Studio now says exactly what it is doing, also while it looks for gaps and fills them, and Sounds shows step by step how to record in the game
 new=Screen Share now shows the picture on slow or shaky internet instead of waiting forever, and lowers the quality by itself when needed
 n2=12.9.127|Screen Share now shows the picture on slow or shaky internet instead of waiting forever, and lowers the quality by itself when needed
 new=Screen Share no longer gets stuck on waiting for their screen, and it is clearer that running as administrator is optional
