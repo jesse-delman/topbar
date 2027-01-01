@@ -1,9 +1,11 @@
-version=12.9.143
+version=12.9.144
 mandatory=0
-exe=https://raw.githubusercontent.com/jesse-delman/topbar/33504ef56cfa1e5eee5731dfffe8207bd620574c/TopBar.exe
-sha256=3c8950913013965bcbcc10e207cc866d2016e8dedfc3f5a7d28cead542bb2a90
-sig=8f7f2f5da656ebcf34302b498ca4d8e882b99e33b06271e30006a3269b0e3b26312aa24e3118cf20959c947915a881c1b37bdae0f55218ce5bc2c32ccca03d5f
-notes=Developer Tools: Wireless Keyboard is now called Wireless Inputs, and its button for using your mouse on a Quest works
+exe=https://raw.githubusercontent.com/jesse-delman/topbar/15ea97d272392dcfeec6a53ff387a182aa6dd8eb/TopBar.exe
+sha256=8708fd924fb84a5e370ccf77b92e517138ca2bd2f006fede5c1a6cccbce248e1
+sig=4980a56a3ffdef08b57571d0354265db11b065f7c879ed08865afabb5c351703510a7b85b3b230d04bd8ed257c59aa0d382c6a4244cd8c86cf52e7970664e4da
+notes=Developer Tools: Wireless Inputs sends fast typing to a Quest one letter at a time, so letters stay in order, and capitals land on the right letter
+new=Wireless Inputs sends fast typing to a Quest one letter at a time, so letters stay in order, and capitals land on the right letter
+n2=12.9.144|Wireless Inputs sends fast typing to a Quest one letter at a time, so letters stay in order, and capitals land on the right letter
 new=Wireless Keyboard is now called Wireless Inputs, and its button for using your mouse on a Quest works
 n2=12.9.143|Wireless Keyboard is now called Wireless Inputs, and its button for using your mouse on a Quest works
 new=Wireless Keyboard can use your mouse on a Quest too, and Ctrl+Alt gives it back
