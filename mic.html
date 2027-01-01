@@ -1,0 +1,26 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="robots" content="noindex"><meta name="referrer" content="no-referrer"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-status-bar-style" content="black"><meta name="apple-mobile-web-app-title" content="TopBar Mic"><title>TopBar Mic</title><style>
+*{box-sizing:border-box;-webkit-tap-highlight-color:transparent}html,body{height:100%;margin:0}body{background:#0b0b0d;color:#f5f5f7;font:17px -apple-system,system-ui,sans-serif;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:34px;padding:24px;text-align:center;user-select:none;-webkit-user-select:none}
+button{width:176px;height:176px;border-radius:50%;border:0;background:#f5f5f7;display:grid;place-items:center;position:relative;cursor:pointer}#r{position:absolute;inset:0;border-radius:50%;background:#fff;opacity:.16}svg{width:70px;height:70px;position:relative;fill:none;stroke:#0b0b0d;stroke-width:1.9;stroke-linecap:round;stroke-linejoin:round}.on{background:#30d158}h1{font-size:26px;margin:0 0 8px;letter-spacing:-.02em}p{margin:0 auto;color:#98989d;line-height:1.45;max-width:310px}</style></head><body>
+<button id="b" aria-label="Microphone"><span id="r"></span><svg viewBox="0 0 24 24"><rect x="9" y="3" width="6" height="11.5" rx="3" fill="#0b0b0d"/><path d="M5.5 11.5a6.5 6.5 0 0 0 13 0M12 18v3M8.5 21h7"/></svg></button><div><h1 id="t">Tap to talk</h1><p id="s">This phone becomes your PC's microphone.</p></div>
+<script>
+const $=i=>document.getElementById(i);let on=false,gen=0,pc,mic,lvl=0,an,ctx,lock;
+try{if(location.hash.length>20)localStorage.pc=location.hash;else if(localStorage.pc)history.replaceState(null,'',localStorage.pc)}catch(e){}
+const P=location.hash.slice(1).split(','),[IP,PORT,KEY,FP,NAME]=P;
+function say(t,s){$('t').textContent=t;$('s').textContent=s;$('b').className=on?'on':''}
+if(P.length<4)say('Scan the code','Open Phone Mic in TopBar on your PC and scan the code there.');
+const nap=m=>new Promise(r=>setTimeout(r,m));
+function answer(){const fp=atob(FP.replace(/-/g,'+').replace(/_/g,'/')).split('').map(c=>c.charCodeAt(0).toString(16).padStart(2,'0').toUpperCase()).join(':');
+ return ['v=0','o=- 1 1 IN IP4 127.0.0.1','s=-','t=0 0','a=ice-lite','a=group:BUNDLE 0','m=audio 9 UDP/TLS/RTP/SAVPF '+pt,'c=IN IP4 0.0.0.0','a=mid:0','a=recvonly','a=rtcp-mux','a=ice-ufrag:tbmic','a=ice-pwd:'+KEY,'a=fingerprint:sha-256 '+fp,'a=setup:passive','a=rtpmap:'+pt+' opus/48000/2','a=fmtp:'+pt+' minptime=10;useinbandfec=0;maxaveragebitrate=96000','a=ptime:10','a=candidate:1 1 udp 2130706431 '+IP+' '+PORT+' typ host',...(NAME?['a=candidate:2 1 udp 2130706175 '+NAME+'.local '+PORT+' typ host']:[]),'a=end-of-candidates',''].join('\r\n')}
+let pt=111;
+async function link(g){pc=new RTCPeerConnection({bundlePolicy:'max-bundle'});const me=pc;me.addTransceiver(mic.getAudioTracks()[0],{direction:'sendonly',streams:[mic]});const o=await me.createOffer();pt=(o.sdp.match(/a=rtpmap:(\d+) opus/i)||[0,111])[1];await me.setLocalDescription(o);await me.setRemoteDescription({type:'answer',sdp:answer()});
+ return new Promise(r=>{const end=setTimeout(()=>r('late'),9000);me.onconnectionstatechange=()=>{const s=me.connectionState;if(s==='connected'){clearTimeout(end);say('Your mic is on','Talk normally. Keep this page open.')}else if(s==='failed'||s==='closed'||s==='disconnected'){clearTimeout(end);r(s)}};setTimeout(function look(){if(g!==gen){clearTimeout(end);r('stop')}else setTimeout(look,300)},300)})}
+async function go(){const g=++gen;on=true;say('Connecting\u2026','');
+ try{mic=await navigator.mediaDevices.getUserMedia({audio:{echoCancellation:false,noiseSuppression:true,autoGainControl:true,channelCount:1}})}catch(e){on=false;say('The microphone is off','Allow the microphone for this page, then tap again.');return}
+ if(g!==gen){mic.getTracks().forEach(t=>t.stop());return}
+ try{ctx=ctx||new (window.AudioContext||window.webkitAudioContext)();ctx.resume();an=ctx.createAnalyser();an.fftSize=512;ctx.createMediaStreamSource(mic).connect(an)}catch(e){}
+ try{lock=await navigator.wakeLock.request('screen')}catch(e){}
+ while(on&&g===gen){try{await link(g)}catch(e){console.log(e)}try{pc.close()}catch(e){}if(on&&g===gen){say('Looking for your PC\u2026','Is Phone Mic on in TopBar, and is this phone on the same Wi-Fi? If it stays like this, scan the code again.');await nap(600)}}}
+function stop(){on=false;gen++;an=null;try{pc.close()}catch(e){}try{mic.getTracks().forEach(t=>t.stop())}catch(e){}try{lock.release()}catch(e){}say('Tap to talk',"This phone becomes your PC's microphone.")}
+$('b').onclick=()=>{if(P.length>3)on?stop():go()};document.addEventListener('visibilitychange',async()=>{if(!document.hidden&&on)try{lock=await navigator.wakeLock.request('screen')}catch(e){}});
+const B=new Float32Array(512);(function f(){let p=0;if(an){an.getFloatTimeDomainData(B);for(const v of B)p=Math.max(p,Math.abs(v))}lvl=Math.max(p,lvl*.88);$('r').style.transform='scale('+(1+Math.sqrt(lvl)*.5)+')';requestAnimationFrame(f)})();
+</script></body></html>
