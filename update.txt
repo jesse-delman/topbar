@@ -1,9 +1,11 @@
-version=12.9.125
+version=12.9.126
 mandatory=0
-exe=https://raw.githubusercontent.com/jesse-delman/topbar/4e824d6d5d455d18f7f4b6a63cbe2664cddba895/TopBar.exe
-sha256=1faf5d0835cd441c256f713d07f2fee13761b8534543771aa0567ab20bbfae8d
-sig=e555ab773e9b969606ddfcf45bf2af86775c1f4c246c94e3485901d8e4e72fa406f03755ecb3c31fe748d643bdf57a4b8018e929dfb5d4f0183959a43aa24d1e
-notes=Developer Tools: Dorm Studio waits when another window pops up, checks the canvas spot first and draws a bit faster; Game Library: The game overlay lets you choose every line, color, size and layout; Music: Controls work for music in your browser; Notifications: Phone Link shows its real text
+exe=https://raw.githubusercontent.com/jesse-delman/topbar/42af5fadbcc6446aa64b424f613456b8fab213cd/TopBar.exe
+sha256=b1e3d12b908ab67e6e8767a6600797088784edd72b7afb6df9596537767e7d0c
+sig=e1384c56f26f451f61f554f03067e420dd09f311b4ecb4a19426364dfdf60daee4c9437b8c6094fb636a09a155ed0176f5c871f99eb6a903c4972766831038d5
+notes=Developer Tools: Screen Share no longer gets stuck on waiting for their screen, and it is clearer that running as administrator is optional
+new=Screen Share no longer gets stuck on waiting for their screen, and it is clearer that running as administrator is optional
+n2=12.9.126|Screen Share no longer gets stuck on waiting for their screen, and it is clearer that running as administrator is optional
 new=Dorm Studio waits when another window pops up, checks the canvas spot first and draws a bit faster
 n2=12.9.125|Dorm Studio waits when another window pops up, checks the canvas spot first and draws a bit faster
 new=The game overlay lets you choose every line, color, size and layout
