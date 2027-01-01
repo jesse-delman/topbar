@@ -1,9 +1,11 @@
-version=12.9.138
+version=12.9.139
 mandatory=0
-exe=https://raw.githubusercontent.com/jesse-delman/topbar/e1b8c8498079ae93e54245bfee963994ab5114da/TopBar.exe
-sha256=374d7af1ccc764647bf53e05aef1a6266a6a1b133071d22c22f4ac4734401c0a
-sig=b82b46afe786a31fd8d130b798db55ce349802109aa7ffbc7cda152db8e26fe8cdcc981a9ac2af6a9282e01d24db2ef48d399bd565941fc392e4c28ed60a19fd
-notes=Developer Tools: Wireless Keyboard sends every shortcut, like Ctrl+A and Alt+Tab, and matches them to iPhone by itself; Developer Tools: Wireless Keyboard can also pair from this PC
+exe=https://raw.githubusercontent.com/jesse-delman/topbar/5bedb61c38edf6865eb35b3b03c1107fcdad11a5/TopBar.exe
+sha256=2fa583a35d546302d2220643ea410250b18efecfb320a695ef95988b787518b3
+sig=fad0e25a2bb51b72627fcb04b55bbb3dae90f688b05832ae1f16284f7417adb4a2500471227c43516874303f5ff5ca5157ba034c63f7706510c5ccb6ebcfe138
+notes=Developer Tools: the Dodgeball Live page keeps its file after you add it once, and shows everything inside the page instead of a separate window
+new=the Dodgeball Live page keeps its file after you add it once, and shows everything inside the page instead of a separate window
+n2=12.9.139|the Dodgeball Live page keeps its file after you add it once, and shows everything inside the page instead of a separate window
 new=Wireless Keyboard sends every shortcut, like Ctrl+A and Alt+Tab, and matches them to iPhone by itself
 n2=12.9.138|Wireless Keyboard sends every shortcut, like Ctrl+A and Alt+Tab, and matches them to iPhone by itself
 new=Wireless Keyboard can also pair from this PC
