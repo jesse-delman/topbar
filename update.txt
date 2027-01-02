@@ -1,9 +1,11 @@
-version=12.9.154
+version=12.9.155
 mandatory=0
-exe=https://raw.githubusercontent.com/jesse-delman/topbar/9f9df237f5a12d9003fceb6f9b816f367211c772/TopBar.exe
-sha256=2c9ff07c313ff041751fbb1d1d8c2a977497ac4d29a6168fc54b402506efac9b
-sig=20581e4391d38d4d24fb4362c3882d380ad4d5f19073996c2a272ee9881e9172ac6200628480554f01a555373d02605266977c26c13cd0172cb1f6fc801d3e14
-notes=Developer Tools: Dodgeball Live shows total tokens earned on its top bar, opens gift boxes between games, and picks the highest token reward; Dorm Studio saves each debug run in its own folder with a Send Feedback picker for Discord
+exe=https://raw.githubusercontent.com/jesse-delman/topbar/02ef31aec72657277d332224137cdeec88cbdd77/TopBar.exe
+sha256=6747bd95aa60fc43e3bd4a170634c5236f9d0616b1e052428e8fd1f150da526a
+sig=b490d63ddc49799b984a519aee9582472cd5c7c7d4daf11848d240addb948a2174558c728f8c00c8788ec3ef6a1121a57170b774b22b574a20398b67433f3ad4
+notes=Developer Tools: Dorm Studio now recognizes any Rec Room marker menu color theme (including classic gold and orange, not just purple)
+new=Dorm Studio now recognizes any Rec Room marker menu color theme (including classic gold and orange, not just purple)
+n2=12.9.155|Dorm Studio now recognizes any Rec Room marker menu color theme (including classic gold and orange, not just purple)
 new=Dodgeball Live shows total tokens earned on its top bar, opens gift boxes between games, and picks the highest token reward; Dorm Studio saves each debug run in its own folder with a Send Feedback picker for Discord
 n2=12.9.154|Dodgeball Live shows total tokens earned on its top bar, opens gift boxes between games, and picks the highest token reward; Dorm Studio saves each debug run in its own folder with a Send Feedback picker for Discord
 new=Dodgeball Live no longer mistakes floor lines for the scoreboard mid-match, stops getting stuck on Switch Team, picks the best reward card right away, stays steady during countdowns, and updates right after TopBar starts
