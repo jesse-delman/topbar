@@ -1,9 +1,11 @@
-version=12.9.162
+version=12.9.163
 mandatory=0
-exe=https://raw.githubusercontent.com/jesse-delman/topbar/b4157627553dce5db8ead69d04c3517e1df5cd59/TopBar.exe
-sha256=f77702e550cc37d91343406caf01ac79b942707b35b4cb1e592852d7f36ca0f1
-sig=697b0ab457d11e210410e4545f68c7bb85d03c34a5bb736ed2748e388aff9c909ca3709aaa67b819bcc90eca7850f3f00b6f27e4e415a6c44f35d2ffd553130c
-notes=Developer Tools: Songs Without an App is now Mini Player with a clean Spotify controller, your recent 3 playlists, Liked Songs, shuffle, repeat, volume, and an optional ~10 MB background engine so you can stream Spotify with the Spotify app closed
+exe=https://raw.githubusercontent.com/jesse-delman/topbar/b273a021633b8ade8d358170cb7e918443182a80/TopBar.exe
+sha256=c1560f8a79223d6c15fadb2326ddf94a763f9e38da5e1d2ed087b9dc168eb7be
+sig=e3f70b7fbd09e14453bc1ccaeb3788a5b47d30431d8c23e1499592f943d8c8bd70ebee9543c96d02bae17859a95d622a3b82f87f60a1f97dbf641e8631f8db50
+notes=TopBar: Safe Mode (hold Shift at start), backup saves for settings and notes, accurate mic and camera in-use list, unified mic noise slider, hidden recorder timer stop, Search pick ranking for everything, and Xbox and USB controller battery
+new=Safe Mode (hold Shift at start), backup saves for settings and notes, accurate mic and camera in-use list, unified mic noise slider, hidden recorder timer stop, Search pick ranking for everything, and Xbox and USB controller battery
+n2=12.9.163|Safe Mode (hold Shift at start), backup saves for settings and notes, accurate mic and camera in-use list, unified mic noise slider, hidden recorder timer stop, Search pick ranking for everything, and Xbox and USB controller battery
 new=Songs Without an App is now Mini Player with a clean Spotify controller, your recent 3 playlists, Liked Songs, shuffle, repeat, volume, and an optional ~10 MB background engine so you can stream Spotify with the Spotify app closed
 n2=12.9.162|Songs Without an App is now Mini Player with a clean Spotify controller, your recent 3 playlists, Liked Songs, shuffle, repeat, volume, and an optional ~10 MB background engine so you can stream Spotify with the Spotify app closed
 new=Announcements and developer replies now have a cleaner modern glass design, show the real time they were sent, and queue properly so missed ones pop up one by one when you turn your PC back on
