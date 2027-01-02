@@ -1,9 +1,11 @@
-version=12.9.153
+version=12.9.154
 mandatory=0
-exe=https://raw.githubusercontent.com/jesse-delman/topbar/d7772027297d9234a8848d4f6edfa9c8489a05d5/TopBar.exe
-sha256=8203bd588728b19a4490c9b7d9eb6a2181385abf75efdf1774b68d38d59ccbf6
-sig=9bd8705510b79217e2b3a0e7de90808d63cb3cbbac9954d0c7684633da8714c5f17207c7ec164e575d75123c6b194dc7080c10d3d7368466f6d719a3a26e8d57
-notes=Developer Tools: Dodgeball Live no longer mistakes floor lines for the scoreboard mid-match, stops getting stuck on Switch Team, picks the best reward card right away, stays steady during countdowns, and updates right after TopBar starts
+exe=https://raw.githubusercontent.com/jesse-delman/topbar/9f9df237f5a12d9003fceb6f9b816f367211c772/TopBar.exe
+sha256=2c9ff07c313ff041751fbb1d1d8c2a977497ac4d29a6168fc54b402506efac9b
+sig=20581e4391d38d4d24fb4362c3882d380ad4d5f19073996c2a272ee9881e9172ac6200628480554f01a555373d02605266977c26c13cd0172cb1f6fc801d3e14
+notes=Developer Tools: Dodgeball Live shows total tokens earned on its top bar, opens gift boxes between games, and picks the highest token reward; Dorm Studio saves each debug run in its own folder with a Send Feedback picker for Discord
+new=Dodgeball Live shows total tokens earned on its top bar, opens gift boxes between games, and picks the highest token reward; Dorm Studio saves each debug run in its own folder with a Send Feedback picker for Discord
+n2=12.9.154|Dodgeball Live shows total tokens earned on its top bar, opens gift boxes between games, and picks the highest token reward; Dorm Studio saves each debug run in its own folder with a Send Feedback picker for Discord
 new=Dodgeball Live no longer mistakes floor lines for the scoreboard mid-match, stops getting stuck on Switch Team, picks the best reward card right away, stays steady during countdowns, and updates right after TopBar starts
 n2=12.9.153|Dodgeball Live no longer mistakes floor lines for the scoreboard mid-match, stops getting stuck on Switch Team, picks the best reward card right away, stays steady during countdowns, and updates right after TopBar starts
 new=Dorm Studio now saves a detailed painting debug log and screenshots, with Copy Log and Debug Log buttons on the Photos page
