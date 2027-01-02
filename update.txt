@@ -1,9 +1,11 @@
-version=12.9.149
+version=12.9.150
 mandatory=0
-exe=https://raw.githubusercontent.com/jesse-delman/topbar/59565d49cd0a9a1f1e6035c7663756b3192f7a9c/TopBar.exe
-sha256=551e9896ecf6db1377dbb7d5e3c54640913a8da79a66862caccc098fb15696f5
-sig=f65b6ac2451b275c858e2f90f8ec1052e9a842d2123fdc98e72ba5780a39ef252c859083f9033ea5444b3b7632a0b146e7b2b998833f9e124174d718c52bb9d8
-notes=Developer Tools: Dodgeball Live looks for a new version every time you open its page
+exe=https://raw.githubusercontent.com/jesse-delman/topbar/21a0bfbccf3af64e6c1a3320eb92c84b02a24ed6/TopBar.exe
+sha256=3a77c21d51bff4ab7e60f1e32e8d6f2148a69a5ae443ffc5bb098fc7ae3b4f16
+sig=500197981352ce31d3278e0a6a91035be24909794e44fe07e0dff3db90a2d15c734919f57cb409abda0610901694e596223ba53ea37171577b980dce521f8199
+notes=Developer Tools: Dodgeball Live picks a reward even when one is hard to read, keeps starting new games, no longer gets stuck at Start, and gets new versions while its page is open
+new=Dodgeball Live picks a reward even when one is hard to read, keeps starting new games, no longer gets stuck at Start, and gets new versions while its page is open
+n2=12.9.150|Dodgeball Live picks a reward even when one is hard to read, keeps starting new games, no longer gets stuck at Start, and gets new versions while its page is open
 new=Dodgeball Live looks for a new version every time you open its page
 n2=12.9.149|Dodgeball Live looks for a new version every time you open its page
 new=a Dodgeball Live file you added now keeps itself up to date
