@@ -1,9 +1,11 @@
-version=12.9.159
+version=12.9.160
 mandatory=0
-exe=https://raw.githubusercontent.com/jesse-delman/topbar/dcd08ae0b0d5a20f1f6d0dce9d4d1068967115d3/TopBar.exe
-sha256=21755d2ea571ba50b182aa6405f9a39d6b3e186a410a63f8d988a66738d8aeeb
-sig=a8cdbc928a99f7709b84f90b5dc01b6a748e14a08ab1e076d9cd344ebb59c3fae6306fcf805551b166cd41563bef19b2e4c15f161e3a568690e9901ecd143311
-notes=Developer Tools: Dorm Studio Custom mode now supports up to 1,000 dots, 256 colors, and 0.1% to 10.0% marker size with faster button holding and smooth high-detail planning
+exe=https://raw.githubusercontent.com/jesse-delman/topbar/3f7f31a135b35c3e9e11462b3efe20a9c78502ab/TopBar.exe
+sha256=37e308f64a84e5fa5f05996ddde51b74992ea4c73af57f46427a667ccf50332b
+sig=824fed56c77858134a8405ee024f7263b5581c7b3ae8e3469eed1dded37420e23d3ea3140975b2b9ec55d09f43ffac1735f0bbf4892cdfa8db286145c1d6802b
+notes=Developer Tools: Dorm Studio preview and time estimate now update instantly as you change dots, colors, marker size, quality, or look while exact strokes finish quietly in the background
+new=Dorm Studio preview and time estimate now update instantly as you change dots, colors, marker size, quality, or look while exact strokes finish quietly in the background
+n2=12.9.160|Dorm Studio preview and time estimate now update instantly as you change dots, colors, marker size, quality, or look while exact strokes finish quietly in the background
 new=Dorm Studio Custom mode now supports up to 1,000 dots, 256 colors, and 0.1% to 10.0% marker size with faster button holding and smooth high-detail planning
 n2=12.9.159|Dorm Studio Custom mode now supports up to 1,000 dots, 256 colors, and 0.1% to 10.0% marker size with faster button holding and smooth high-detail planning
 new=Dorm Studio lifts cleanly between strokes to stop stray lines without adding gaps, and permanently saves unfinished drawings so you can resume anytime even after closing or updating TopBar until you press Cancel
