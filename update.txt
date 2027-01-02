@@ -1,9 +1,11 @@
-version=12.9.161
+version=12.9.162
 mandatory=0
-exe=https://raw.githubusercontent.com/jesse-delman/topbar/31d25e611c8166a91f729868025956a70ca16fe3/TopBar.exe
-sha256=0ede3f8de8ca6cbbea0cb9ec624cc3bcc5fa2b45f78e8aac2c791cfe61434998
-sig=9d502932e22a0efba904a91a0819ceb44ac981d533eb6c3ddacd793708876f0cef32b91cd2866a81a7e194e7a4feade9a0448d910bcb98ead5f3573b2a42685c
-notes=TopBar: Announcements and developer replies now have a cleaner modern glass design, show the real time they were sent, and queue properly so missed ones pop up one by one when you turn your PC back on
+exe=https://raw.githubusercontent.com/jesse-delman/topbar/b4157627553dce5db8ead69d04c3517e1df5cd59/TopBar.exe
+sha256=f77702e550cc37d91343406caf01ac79b942707b35b4cb1e592852d7f36ca0f1
+sig=697b0ab457d11e210410e4545f68c7bb85d03c34a5bb736ed2748e388aff9c909ca3709aaa67b819bcc90eca7850f3f00b6f27e4e415a6c44f35d2ffd553130c
+notes=Developer Tools: Songs Without an App is now Mini Player with a clean Spotify controller, your recent 3 playlists, Liked Songs, shuffle, repeat, volume, and an optional ~10 MB background engine so you can stream Spotify with the Spotify app closed
+new=Songs Without an App is now Mini Player with a clean Spotify controller, your recent 3 playlists, Liked Songs, shuffle, repeat, volume, and an optional ~10 MB background engine so you can stream Spotify with the Spotify app closed
+n2=12.9.162|Songs Without an App is now Mini Player with a clean Spotify controller, your recent 3 playlists, Liked Songs, shuffle, repeat, volume, and an optional ~10 MB background engine so you can stream Spotify with the Spotify app closed
 new=Announcements and developer replies now have a cleaner modern glass design, show the real time they were sent, and queue properly so missed ones pop up one by one when you turn your PC back on
 n2=12.9.161|Announcements and developer replies now have a cleaner modern glass design, show the real time they were sent, and queue properly so missed ones pop up one by one when you turn your PC back on
 new=Dorm Studio preview and time estimate now update instantly as you change dots, colors, marker size, quality, or look while exact strokes finish quietly in the background
