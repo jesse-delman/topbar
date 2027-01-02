@@ -1,2 +1,3 @@
 # TopBar V2 signed announcements (S2 records only)
 S2|62036cba19cc96c22f084f27307aacb78255d36aaa3c20ea8965f79d8565c0387eb4d56a9d91f3d34f3c9cf91c6e0147b57d945633a70659ab7f7065c7dd9b06|ANN | 1798597671542 | 1798597671 | feedback is restored | i apologize for feedback not working. it is fully fixed.
+S2|cb6c0a198c4a67aa55ed376129500257b9bc3dacd88a97c235bfa155ab26c860add90560ba39757d3a5b4fca8beb6756a69f2e662ac9dbff802a6dd2795a7d0e|ANN | 1798920559498 | 1798920559 | please send feedback | if there are any bugs or things you want in topbar, please report it by shaking your mouse and pressing "send feedback" or by searching for feedback in spotlight (windows key or alt + space). i will add and fix anything very quickly, no hesitation.
