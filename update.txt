@@ -1,9 +1,11 @@
-version=12.9.151
+version=12.9.152
 mandatory=0
-exe=https://raw.githubusercontent.com/jesse-delman/topbar/485408e18591bfd3b880c43d7a5c14ca0cb8ef8e/TopBar.exe
-sha256=6a6076c7c01fcca35b8c7efa3953098644fe76a888dcf64a0606cf8f3d753f79
-sig=7e167c984b088089a4be9678e89393ecea37c25868771011321719b66b62c9402cdcac4938e9e766ad6ceae57c43a543457f4e809c9505192bacc94b0d199a05
-notes=Developer Tools: Dodgeball Live recognizes the rewards screen in more ways, switches teams when everyone is on one side, gets going again when it is stuck, and updates by itself
+exe=https://raw.githubusercontent.com/jesse-delman/topbar/10bc9e16e62443d683fc8d440bd6e6f52692c3bd/TopBar.exe
+sha256=3735ade64d7b8c381a1bf4e85e1e3e937226ef62b7ca2d6dbd326e9a27a3f08b
+sig=df6c92aa984757071ee6b01337bce048029b1c86b3aa463d084e4933dc6afecb4c288cc308fb59ac78375fcc35dd0deeb4768ad68013358404d15eb8ade77e32
+notes=Developer Tools: Dorm Studio now saves a detailed painting debug log and screenshots, with Copy Log and Debug Log buttons on the Photos page
+new=Dorm Studio now saves a detailed painting debug log and screenshots, with Copy Log and Debug Log buttons on the Photos page
+n2=12.9.152|Dorm Studio now saves a detailed painting debug log and screenshots, with Copy Log and Debug Log buttons on the Photos page
 new=Dodgeball Live recognizes the rewards screen in more ways, switches teams when everyone is on one side, gets going again when it is stuck, and updates by itself
 n2=12.9.151|Dodgeball Live recognizes the rewards screen in more ways, switches teams when everyone is on one side, gets going again when it is stuck, and updates by itself
 new=Dodgeball Live picks a reward even when one is hard to read, keeps starting new games, no longer gets stuck at Start, and gets new versions while its page is open
