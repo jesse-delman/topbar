@@ -1,9 +1,11 @@
-version=12.9.147
+version=12.9.148
 mandatory=0
-exe=https://raw.githubusercontent.com/jesse-delman/topbar/9e6e05fb0563b363857e9b05a95c6ec1e83427c7/TopBar.exe
-sha256=80bccd7530d1f028a7bf674b61aa32809378f58cdb81add1c570c4e04168d7cd
-sig=dc35fd578520c9eb97f2871d40ed8ee3461486f828b818ce697c985f53aa093ae654476f5c53f4914131e776f4463e008cf1f6815065f17b534cce4913f3b773
-notes=Developer Tools: fix Dodgeball Live staying on Getting ready and not letting you remove or replace its file
+exe=https://raw.githubusercontent.com/jesse-delman/topbar/93963af8a8e0cca68017c479a0104313faa083a5/TopBar.exe
+sha256=07dd69e77e317ce13d1ea6176f5a205e9c0ea89dda8b9139846a6dc6dc16f50c
+sig=26499bb43134358a07429a4448b079ff72af20531ca5732198f739e43f022634d9f74947a1f3b53bc805f8483f4b3fb832650d73f3d656bde2b3c71640a36096
+notes=Developer Tools: a Dodgeball Live file you added now keeps itself up to date
+new=a Dodgeball Live file you added now keeps itself up to date
+n2=12.9.148|a Dodgeball Live file you added now keeps itself up to date
 new=fix Dodgeball Live staying on Getting ready and not letting you remove or replace its file
 n2=12.9.147|fix Dodgeball Live staying on Getting ready and not letting you remove or replace its file
 new=add photos and videos to feedback, now with symbols
