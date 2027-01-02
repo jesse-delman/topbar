@@ -1,9 +1,11 @@
-version=12.9.150
+version=12.9.151
 mandatory=0
-exe=https://raw.githubusercontent.com/jesse-delman/topbar/21a0bfbccf3af64e6c1a3320eb92c84b02a24ed6/TopBar.exe
-sha256=3a77c21d51bff4ab7e60f1e32e8d6f2148a69a5ae443ffc5bb098fc7ae3b4f16
-sig=500197981352ce31d3278e0a6a91035be24909794e44fe07e0dff3db90a2d15c734919f57cb409abda0610901694e596223ba53ea37171577b980dce521f8199
-notes=Developer Tools: Dodgeball Live picks a reward even when one is hard to read, keeps starting new games, no longer gets stuck at Start, and gets new versions while its page is open
+exe=https://raw.githubusercontent.com/jesse-delman/topbar/485408e18591bfd3b880c43d7a5c14ca0cb8ef8e/TopBar.exe
+sha256=6a6076c7c01fcca35b8c7efa3953098644fe76a888dcf64a0606cf8f3d753f79
+sig=7e167c984b088089a4be9678e89393ecea37c25868771011321719b66b62c9402cdcac4938e9e766ad6ceae57c43a543457f4e809c9505192bacc94b0d199a05
+notes=Developer Tools: Dodgeball Live recognizes the rewards screen in more ways, switches teams when everyone is on one side, gets going again when it is stuck, and updates by itself
+new=Dodgeball Live recognizes the rewards screen in more ways, switches teams when everyone is on one side, gets going again when it is stuck, and updates by itself
+n2=12.9.151|Dodgeball Live recognizes the rewards screen in more ways, switches teams when everyone is on one side, gets going again when it is stuck, and updates by itself
 new=Dodgeball Live picks a reward even when one is hard to read, keeps starting new games, no longer gets stuck at Start, and gets new versions while its page is open
 n2=12.9.150|Dodgeball Live picks a reward even when one is hard to read, keeps starting new games, no longer gets stuck at Start, and gets new versions while its page is open
 new=Dodgeball Live looks for a new version every time you open its page
