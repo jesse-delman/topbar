@@ -1,9 +1,11 @@
-version=12.9.157
+version=12.9.158
 mandatory=0
-exe=https://raw.githubusercontent.com/jesse-delman/topbar/d468969bc8db541f37ba4efcda5ebc4bab1c8196/TopBar.exe
-sha256=340ae3b6726e3beaeb914bbc254d908ff90bb0e38bfbe6cbf8f7ce0081d2ff81
-sig=ec23ff16db164059d907bbd8a8b2ecb4171b53f6e595e331a9a0459d0eeb3efdff5b57a786b1745523bed71dbc6a41d2b3e59f0149731290e42dd7a2b0200885
-notes=Developer Tools: Dorm Studio reliably picks white and dark colors without quitting, and builds photo previews and time estimates much faster without freezing
+exe=https://raw.githubusercontent.com/jesse-delman/topbar/3a819a52920b3434f7e2228a26f54302aca88df6/TopBar.exe
+sha256=45f74345a981b04b0bdbbe843e9cf044f91edd8bc413b23a7d031ca2548d6647
+sig=93ab6b631b32c66cf6645a64e2287c0b2f85373c2fe238027da5f172195cac3f4665b5e9cf637f010b5960651d7fcbbf978d631fd2b5ddc3ed3cf90fdbb415c1
+notes=Developer Tools: Dorm Studio lifts cleanly between strokes to stop stray lines without adding gaps, and permanently saves unfinished drawings so you can resume anytime even after closing or updating TopBar until you press Cancel
+new=Dorm Studio lifts cleanly between strokes to stop stray lines without adding gaps, and permanently saves unfinished drawings so you can resume anytime even after closing or updating TopBar until you press Cancel
+n2=12.9.158|Dorm Studio lifts cleanly between strokes to stop stray lines without adding gaps, and permanently saves unfinished drawings so you can resume anytime even after closing or updating TopBar until you press Cancel
 new=Dorm Studio reliably picks white and dark colors without quitting, and builds photo previews and time estimates much faster without freezing
 n2=12.9.157|Dorm Studio reliably picks white and dark colors without quitting, and builds photo previews and time estimates much faster without freezing
 new=Dorm Studio now works with Rec Room Dark Mode menus, detects the brightness slider on any menu theme, and captures the open menu in debug runs
