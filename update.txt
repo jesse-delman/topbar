@@ -1,9 +1,11 @@
-version=12.9.155
+version=12.9.156
 mandatory=0
-exe=https://raw.githubusercontent.com/jesse-delman/topbar/02ef31aec72657277d332224137cdeec88cbdd77/TopBar.exe
-sha256=6747bd95aa60fc43e3bd4a170634c5236f9d0616b1e052428e8fd1f150da526a
-sig=b490d63ddc49799b984a519aee9582472cd5c7c7d4daf11848d240addb948a2174558c728f8c00c8788ec3ef6a1121a57170b774b22b574a20398b67433f3ad4
-notes=Developer Tools: Dorm Studio now recognizes any Rec Room marker menu color theme (including classic gold and orange, not just purple)
+exe=https://raw.githubusercontent.com/jesse-delman/topbar/ebfd0f7f912e019a78459e36759055d579284750/TopBar.exe
+sha256=9c85681437640da1e3cb2af19a97c76ce1aafcbaf383fd196c1f1bfabcf90551
+sig=c4c5ad620019b3fd8a01d5b8c9b848f419aee932181e224f6fe82f6559ec7f67c30f65147ebfc36217a3ef07aaa8ee379033f1a5280588a48a9a52ea0dde52e6
+notes=Developer Tools: Dorm Studio now works with Rec Room Dark Mode menus, detects the brightness slider on any menu theme, and captures the open menu in debug runs
+new=Dorm Studio now works with Rec Room Dark Mode menus, detects the brightness slider on any menu theme, and captures the open menu in debug runs
+n2=12.9.156|Dorm Studio now works with Rec Room Dark Mode menus, detects the brightness slider on any menu theme, and captures the open menu in debug runs
 new=Dorm Studio now recognizes any Rec Room marker menu color theme (including classic gold and orange, not just purple)
 n2=12.9.155|Dorm Studio now recognizes any Rec Room marker menu color theme (including classic gold and orange, not just purple)
 new=Dodgeball Live shows total tokens earned on its top bar, opens gift boxes between games, and picks the highest token reward; Dorm Studio saves each debug run in its own folder with a Send Feedback picker for Discord
