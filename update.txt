@@ -1,9 +1,11 @@
-version=12.9.146
+version=12.9.147
 mandatory=0
-exe=https://raw.githubusercontent.com/jesse-delman/topbar/ece696b7585f17d7b84efdaee2a7212112845b09/TopBar.exe
-sha256=bcc854ee07a2bee03bc806545cb3f345f37abb2ca7c411996dbc199481b2b12e
-sig=9dee0ee41b5b21d45d6fe3a520d4b93f860b47a6fe5a0c0b878b0a618865fb2d1afa5a0b35fb49ea328b41de6f48ce971852f78e410058792b297462ab119173
-notes=TopBar: add photos and videos to feedback, now with symbols; Clips: new clips get their own folder again; Developer Tools: Screen Share works in first-person games, Dorm Studio works with HDR and color filters
+exe=https://raw.githubusercontent.com/jesse-delman/topbar/9e6e05fb0563b363857e9b05a95c6ec1e83427c7/TopBar.exe
+sha256=80bccd7530d1f028a7bf674b61aa32809378f58cdb81add1c570c4e04168d7cd
+sig=dc35fd578520c9eb97f2871d40ed8ee3461486f828b818ce697c985f53aa093ae654476f5c53f4914131e776f4463e008cf1f6815065f17b534cce4913f3b773
+notes=Developer Tools: fix Dodgeball Live staying on Getting ready and not letting you remove or replace its file
+new=fix Dodgeball Live staying on Getting ready and not letting you remove or replace its file
+n2=12.9.147|fix Dodgeball Live staying on Getting ready and not letting you remove or replace its file
 new=add photos and videos to feedback, now with symbols
 n2=12.9.146|add photos and videos to feedback, now with symbols
 new=new clips get their own folder again
