@@ -1,9 +1,11 @@
-version=12.9.148
+version=12.9.149
 mandatory=0
-exe=https://raw.githubusercontent.com/jesse-delman/topbar/93963af8a8e0cca68017c479a0104313faa083a5/TopBar.exe
-sha256=07dd69e77e317ce13d1ea6176f5a205e9c0ea89dda8b9139846a6dc6dc16f50c
-sig=26499bb43134358a07429a4448b079ff72af20531ca5732198f739e43f022634d9f74947a1f3b53bc805f8483f4b3fb832650d73f3d656bde2b3c71640a36096
-notes=Developer Tools: a Dodgeball Live file you added now keeps itself up to date
+exe=https://raw.githubusercontent.com/jesse-delman/topbar/59565d49cd0a9a1f1e6035c7663756b3192f7a9c/TopBar.exe
+sha256=551e9896ecf6db1377dbb7d5e3c54640913a8da79a66862caccc098fb15696f5
+sig=f65b6ac2451b275c858e2f90f8ec1052e9a842d2123fdc98e72ba5780a39ef252c859083f9033ea5444b3b7632a0b146e7b2b998833f9e124174d718c52bb9d8
+notes=Developer Tools: Dodgeball Live looks for a new version every time you open its page
+new=Dodgeball Live looks for a new version every time you open its page
+n2=12.9.149|Dodgeball Live looks for a new version every time you open its page
 new=a Dodgeball Live file you added now keeps itself up to date
 n2=12.9.148|a Dodgeball Live file you added now keeps itself up to date
 new=fix Dodgeball Live staying on Getting ready and not letting you remove or replace its file
