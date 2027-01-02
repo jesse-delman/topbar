@@ -1,9 +1,11 @@
-version=12.9.152
+version=12.9.153
 mandatory=0
-exe=https://raw.githubusercontent.com/jesse-delman/topbar/10bc9e16e62443d683fc8d440bd6e6f52692c3bd/TopBar.exe
-sha256=3735ade64d7b8c381a1bf4e85e1e3e937226ef62b7ca2d6dbd326e9a27a3f08b
-sig=df6c92aa984757071ee6b01337bce048029b1c86b3aa463d084e4933dc6afecb4c288cc308fb59ac78375fcc35dd0deeb4768ad68013358404d15eb8ade77e32
-notes=Developer Tools: Dorm Studio now saves a detailed painting debug log and screenshots, with Copy Log and Debug Log buttons on the Photos page
+exe=https://raw.githubusercontent.com/jesse-delman/topbar/d7772027297d9234a8848d4f6edfa9c8489a05d5/TopBar.exe
+sha256=8203bd588728b19a4490c9b7d9eb6a2181385abf75efdf1774b68d38d59ccbf6
+sig=9bd8705510b79217e2b3a0e7de90808d63cb3cbbac9954d0c7684633da8714c5f17207c7ec164e575d75123c6b194dc7080c10d3d7368466f6d719a3a26e8d57
+notes=Developer Tools: Dodgeball Live no longer mistakes floor lines for the scoreboard mid-match, stops getting stuck on Switch Team, picks the best reward card right away, stays steady during countdowns, and updates right after TopBar starts
+new=Dodgeball Live no longer mistakes floor lines for the scoreboard mid-match, stops getting stuck on Switch Team, picks the best reward card right away, stays steady during countdowns, and updates right after TopBar starts
+n2=12.9.153|Dodgeball Live no longer mistakes floor lines for the scoreboard mid-match, stops getting stuck on Switch Team, picks the best reward card right away, stays steady during countdowns, and updates right after TopBar starts
 new=Dorm Studio now saves a detailed painting debug log and screenshots, with Copy Log and Debug Log buttons on the Photos page
 n2=12.9.152|Dorm Studio now saves a detailed painting debug log and screenshots, with Copy Log and Debug Log buttons on the Photos page
 new=Dodgeball Live recognizes the rewards screen in more ways, switches teams when everyone is on one side, gets going again when it is stuck, and updates by itself
